@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2026-12-01T10:00:52Z",
- "live_plan_index": 12,
- "low_quota_live_next": true,
+ "last_run": "2026-12-01T11:00:58Z",
+ "live_plan_index": 13,
+ "low_quota_live_next": false,
  "quota": {
   "day": "2026-12-01",
-  "used": 1161
+  "used": 1549
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -9653,6 +9653,7 @@
   "UCPr69CmLYAHnjWdaS37hf5A": "2026-11-24T17:00:55Z",
   "UCPrT7qFR01WkkdYIkkVDbXw": "2026-11-18T03:00:57Z",
   "UCPs681ZKrRAn_PwePZ3CU3Q": "2026-11-08T10:00:45Z",
+  "UCPt03crTrJDGSPJz9GuadRg": "2026-12-01T11:00:58Z",
   "UCPuGLNoC9IT8-GTuxAQMhqA": "2026-11-28T15:00:48Z",
   "UCPueiOoCm_8lxi7C7hu9dUA": "2026-11-07T16:00:43Z",
   "UCPupeQngg8PMrw6QFPjFfTg": "2026-11-21T16:00:51Z",
@@ -14202,7 +14203,7 @@
   "UCCXuVtvLqMX_yXb2Og1yYEQ": "2026-11-22T22:35:53Z",
   "UCCYdypPyGA6RYttRw5Iastg": "2026-11-22T22:35:53Z",
   "UCC_05AwuF8aBOiFiPxNzH6w": "2026-11-24T00:00:54Z",
-  "UCC_C6wITuITsHRPO2jHg3zA": "2026-11-17T11:00:53Z",
+  "UCC_C6wITuITsHRPO2jHg3zA": "2026-12-01T11:00:58Z",
   "UCC_Xg84qaz9qMNiTMguEgKQ": "2026-11-23T21:00:51Z",
   "UCC_m6T2bcvHCFY1PPwiIERA": "2026-11-23T03:48:45Z",
   "UCC_wZOdQ7tk7tdnDVln1CVA": "2026-11-17T23:00:12Z",
@@ -15476,6 +15477,7 @@
   "UCPr69CmLYAHnjWdaS37hf5A": "2026-11-24T17:00:55Z",
   "UCPrT7qFR01WkkdYIkkVDbXw": "2026-11-18T03:00:57Z",
   "UCPs681ZKrRAn_PwePZ3CU3Q": "2026-11-23T23:00:49Z",
+  "UCPt03crTrJDGSPJz9GuadRg": "2026-12-01T11:00:58Z",
   "UCPuGLNoC9IT8-GTuxAQMhqA": "2026-11-28T15:00:48Z",
   "UCPueiOoCm_8lxi7C7hu9dUA": "2026-11-23T23:00:49Z",
   "UCPupeQngg8PMrw6QFPjFfTg": "2026-11-21T16:00:51Z",
@@ -17876,7 +17878,7 @@
   "UCpiGtWUu-AZJBWVmEafmW1Q": "2026-11-27T18:01:01Z",
   "UCpjQbRW8HLs3wOk_DLUxTXA": "2026-11-27T18:01:01Z",
   "UCpjc-Ru-GatVD_ky5NunqZA": "2026-11-30T08:01:03Z",
-  "UCpjypWF_wNRs9_TrjjWngpQ": "2026-11-17T11:00:53Z",
+  "UCpjypWF_wNRs9_TrjjWngpQ": "2026-12-01T11:00:58Z",
   "UCpk2XAgKt8nfRVKCjaeqwyw": "2026-11-27T19:00:53Z",
   "UCpkGzYBfA2RsHKE8cEZw8PA": "2026-11-27T19:00:53Z",
   "UCpkcYnEn0ly_Vc6thbZZCwQ": "2026-11-24T00:00:54Z",
