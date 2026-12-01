@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2026-12-01T02:01:01Z",
+ "last_run": "2026-12-01T02:42:03Z",
  "live_plan_index": 8,
- "low_quota_live_next": false,
+ "low_quota_live_next": true,
  "quota": {
   "day": "2026-11-30",
-  "used": 7363
+  "used": 7613
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -18777,8 +18777,8 @@
  "sweep_blocked": {},
  "sweep_pending": {
   "#新人Vtuber": {
-   "next_page": "CDIQAA",
-   "pages": 1,
+   "next_page": "CGQQAA",
+   "pages": 2,
    "start": "2026-11-30T04:50:52Z",
    "stop": "2026-12-01T00:50:53Z"
   }
