@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2026-12-01T03:00:56Z",
+ "last_run": "2026-12-01T04:00:51Z",
  "live_plan_index": 9,
- "low_quota_live_next": false,
+ "low_quota_live_next": true,
  "quota": {
   "day": "2026-11-30",
-  "used": 7719
+  "used": 8115
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -13536,7 +13536,7 @@
   "UC5BjJqm063jqqcz83aLTXww": "2026-11-30T09:00:53Z",
   "UC5DJL9DiUOXxv2Q1DMZNCUw": "2026-11-22T11:01:03Z",
   "UC5Dfymq-LtDZuhiGgNX6Byw": "2026-11-23T20:00:52Z",
-  "UC5EZavnBI9di1EGMzjjPK7Q": "2026-11-17T04:00:47Z",
+  "UC5EZavnBI9di1EGMzjjPK7Q": "2026-12-01T04:00:51Z",
   "UC5Fd_W5thXEyTaHd3CV2okg": "2026-11-22T11:01:03Z",
   "UC5G2BLvcdLvBwBqgShrag9A": "2026-11-22T11:01:03Z",
   "UC5GpT9pLDMxqFPYqJKJT32g": "2026-11-28T07:00:51Z",
@@ -16977,7 +16977,7 @@
   "UCgC42579fZHCyKLqrg6t3iQ": "2026-11-29T15:00:53Z",
   "UCgEJr16Jh8Xb9Or8zQSwHGg": "2026-11-17T13:00:54Z",
   "UCgEXEwXj-JOIG9N7HyVCMNw": "2026-11-26T06:00:50Z",
-  "UCgEhY2WBS1KoD0dOaCPlIZg": "2026-11-17T04:00:47Z",
+  "UCgEhY2WBS1KoD0dOaCPlIZg": "2026-12-01T04:00:51Z",
   "UCgH7cAawJb5ZJUCa2Gn8_bA": "2026-11-28T14:00:52Z",
   "UCgIfLpQvelloDi8I0Ycbwpg": "2026-11-25T20:00:59Z",
   "UCgJbvinvFBm3xHAEwMIj27g": "2026-11-25T20:00:59Z",
@@ -18387,7 +18387,7 @@
   "UCvreEQyfqX3kyuo7iroy_Aw": "2026-11-29T02:00:52Z",
   "UCvrzbntt5gBo1CgM6hNoK5g": "2026-11-29T02:20:22Z",
   "UCvsjE1LW3lVVF0O0fPDnO7w": "2026-11-29T02:20:22Z",
-  "UCvsuyEYf-4rkE1ijiljZecA": "2026-11-17T04:00:47Z",
+  "UCvsuyEYf-4rkE1ijiljZecA": "2026-12-01T04:00:51Z",
   "UCvu5YTRruX5bsFxRNaBLvhw": "2026-11-29T02:20:22Z",
   "UCvuEXjn8E0AWh3dXt8CdNeQ": "2026-11-29T02:20:22Z",
   "UCvvvp06BNBYpuiT5zKHYLXA": "2026-11-29T02:20:22Z",
@@ -18777,8 +18777,8 @@
  "sweep_blocked": {},
  "sweep_pending": {
   "#新人Vtuber": {
-   "next_page": "CGQQAA",
-   "pages": 2,
+   "next_page": "CJYBEAA",
+   "pages": 3,
    "start": "2026-11-30T04:50:52Z",
    "stop": "2026-12-01T00:50:53Z"
   }
