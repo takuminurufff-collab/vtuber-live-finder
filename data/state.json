@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2026-12-01T05:00:53Z",
+ "last_run": "2026-12-01T06:00:55Z",
  "live_plan_index": 10,
- "low_quota_live_next": false,
+ "low_quota_live_next": true,
  "quota": {
   "day": "2026-11-30",
-  "used": 8512
+  "used": 8909
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -13642,7 +13642,7 @@
   "UC6HF-vcYzwAdUM8CmTrzhJw": "2026-11-22T13:00:52Z",
   "UC6HJYbT0GNuNprm_P7sQ3Pg": "2026-11-22T20:00:56Z",
   "UC6Hv9oqXKyel69SsNKqxwtw": "2026-11-28T11:00:52Z",
-  "UC6I0mmhW6mHBujE9DP_F1SQ": "2026-11-17T06:00:51Z",
+  "UC6I0mmhW6mHBujE9DP_F1SQ": "2026-12-01T06:00:55Z",
   "UC6If_ovSCdXxUnbHQleP2-Q": "2026-11-22T13:00:52Z",
   "UC6IkLjZJL7SDCKDUP23xXOw": "2026-11-23T20:00:52Z",
   "UC6JKjNboT5184EQAUUbLkQQ": "2026-11-28T19:00:56Z",
@@ -14075,7 +14075,7 @@
   "UCBL7O1R5b2CP_BhzhvzFa_g": "2026-11-24T23:07:51Z",
   "UCBL8RRfNcxwRaXHFJ3zF59Q": "2026-11-30T11:00:55Z",
   "UCBM3xxs5Pab47ytA3srGsRQ": "2026-11-30T01:00:52Z",
-  "UCBMRsuyO45R9gFrcpxzO5uQ": "2026-11-17T06:00:51Z",
+  "UCBMRsuyO45R9gFrcpxzO5uQ": "2026-12-01T06:00:55Z",
   "UCBMfYfEOPPS581tw49dGqoQ": "2026-11-22T20:00:56Z",
   "UCBNIFs6PjImfZEpnFHjlNPQ": "2026-11-23T14:00:49Z",
   "UCBNy9nwJr24iCQoRHBUkkHg": "2026-11-25T06:00:47Z",
@@ -14400,7 +14400,7 @@
   "UCEvjWjsR9vV_jhrKTVdyh6w": "2026-11-27T08:00:51Z",
   "UCEw1VUseQIiFi4GzrojNu4A": "2026-11-25T18:00:56Z",
   "UCExuMlHIh4ywVaicsRt2Ypg": "2026-11-30T08:01:03Z",
-  "UCF-O_diC_LPAZmJ09DlKlYg": "2026-11-17T06:00:51Z",
+  "UCF-O_diC_LPAZmJ09DlKlYg": "2026-12-01T06:00:55Z",
   "UCF-S_byc4ZV_kxMWqsgSJ7Q": "2026-11-23T03:00:52Z",
   "UCF089MqyLalNCrfFRa_Zo1Q": "2026-11-23T03:00:52Z",
   "UCF3vgx3E3Q2Mth6pjSW3Opg": "2026-11-23T03:00:52Z",
@@ -18807,8 +18807,8 @@
  "sweep_blocked": {},
  "sweep_pending": {
   "#新人Vtuber": {
-   "next_page": "CJYBEAA",
-   "pages": 3,
+   "next_page": "CMgBEAA",
+   "pages": 4,
    "start": "2026-11-30T04:50:52Z",
    "stop": "2026-12-01T00:50:53Z"
   }
