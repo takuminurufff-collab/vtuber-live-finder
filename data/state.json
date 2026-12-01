@@ -7190,7 +7190,7 @@
  "low_quota_live_next": true,
  "quota": {
   "day": "2026-12-01",
-  "used": 3487
+  "used": 3613
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
