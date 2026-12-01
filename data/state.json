@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2026-12-01T07:00:55Z",
+ "last_run": "2026-12-01T08:01:06Z",
  "live_plan_index": 11,
- "low_quota_live_next": false,
+ "low_quota_live_next": true,
  "quota": {
-  "day": "2026-11-30",
-  "used": 9300
+  "day": "2026-12-01",
+  "used": 388
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -13593,7 +13593,7 @@
   "UC5_Aq4VZLrzZmHq7Dh4xZzw": "2026-11-25T21:00:52Z",
   "UC5_EjSpnIA751F-5KZLcyMA": "2026-11-30T10:00:57Z",
   "UC5_IAqaZkQz6SmEMNY5kXUw": "2026-11-27T08:00:51Z",
-  "UC5_mE94HhBnYGZNUTt3zCfw": "2026-11-17T08:00:54Z",
+  "UC5_mE94HhBnYGZNUTt3zCfw": "2026-12-01T08:01:06Z",
   "UC5cO92gNceuFsO9znE13-ZA": "2026-11-26T05:00:52Z",
   "UC5dJFf4m-mEcoyJRfhBljoA": "2026-11-25T00:00:48Z",
   "UC5f4WK639nVL7CCDFhQWSpA": "2026-11-25T18:00:56Z",
@@ -14167,7 +14167,7 @@
   "UCCOXI6AfWYthjfpE2cOsaBg": "2026-11-30T04:00:52Z",
   "UCCP94P9nF_RjwamPLACobJg": "2026-11-28T01:00:53Z",
   "UCCPfa4HLL8k4s1K7vOPjYcQ": "2026-11-25T17:27:06Z",
-  "UCCQamt5ulIhumrwS7npKK3A": "2026-11-17T08:00:54Z",
+  "UCCQamt5ulIhumrwS7npKK3A": "2026-12-01T08:01:06Z",
   "UCCQhmrNTp59fyaaU-3a2KBQ": "2026-11-23T12:00:51Z",
   "UCCQimjBV-L0J1oHvUcVbAqQ": "2026-11-28T05:00:51Z",
   "UCCQjZPl_OcxLl22ehxdUWMw": "2026-11-25T19:01:00Z",
@@ -14462,7 +14462,7 @@
   "UCF_vVhJkCrT2cDKbbeHJsvw": "2026-11-26T20:18:12Z",
   "UCFaGKEDWe9_jOmWMsyatxSw": "2026-11-30T07:00:51Z",
   "UCFb_zzDgwX36CvpymjPwGkQ": "2026-11-23T03:48:45Z",
-  "UCFbbekX-vrd4iogZRoeKnvw": "2026-11-17T08:00:54Z",
+  "UCFbbekX-vrd4iogZRoeKnvw": "2026-12-01T08:01:06Z",
   "UCFbk20543E1EP9WgfGi98uw": "2026-11-27T15:00:58Z",
   "UCFdpvola9Ee1exf6bY098Xw": "2026-11-28T12:00:51Z",
   "UCFeaYtJmM3qyrHB8fvhwJDg": "2026-11-23T03:48:45Z",
@@ -15214,7 +15214,7 @@
   "UCNI0op3CT3IXCnOAhr9r3Mg": "2026-11-19T21:00:51Z",
   "UCNIP0TiHp4gE9qjuig5nuMw": "2026-11-25T10:00:53Z",
   "UCNIRPGcyDJfxPxM1ujGIGgA": "2026-11-23T17:00:51Z",
-  "UCNIReiVeNsfDslubozhB8mw": "2026-11-17T07:01:01Z",
+  "UCNIReiVeNsfDslubozhB8mw": "2026-12-01T08:01:06Z",
   "UCNIrDbh8yttPsjMCrwKCB-Q": "2026-11-27T22:00:50Z",
   "UCNIsO7c7a3J_4RRLnLyhObg": "2026-11-23T18:01:08Z",
   "UCNJ_7JAsI-qCzH2PRmI0SJg": "2026-11-23T18:01:08Z",
@@ -18819,8 +18819,8 @@
  "sweep_blocked": {},
  "sweep_pending": {
   "#新人Vtuber": {
-   "next_page": "CMgBEAA",
-   "pages": 4,
+   "next_page": "CPoBEAA",
+   "pages": 5,
    "start": "2026-11-30T04:50:52Z",
    "stop": "2026-12-01T00:50:53Z"
   }
