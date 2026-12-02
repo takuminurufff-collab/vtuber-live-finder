@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2026-12-02T16:01:00Z",
+ "last_run": "2026-12-02T17:01:12Z",
  "live_plan_index": 7,
- "low_quota_live_next": false,
+ "low_quota_live_next": true,
  "quota": {
   "day": "2026-12-02",
-  "used": 3487
+  "used": 3876
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -13108,7 +13108,7 @@
   "UC-dphNmfzajY421b3up9SqA": "2026-11-22T06:00:52Z",
   "UC-e1lt8mTbFmpKFfayjOLNA": "2026-11-22T06:00:52Z",
   "UC-gwNC8Htw2sZvxs91wv5QQ": "2026-11-22T06:00:52Z",
-  "UC-hM6YJuNYVAmUWxeIr9FeA": "2026-11-18T17:01:00Z",
+  "UC-hM6YJuNYVAmUWxeIr9FeA": "2026-12-02T17:01:12Z",
   "UC-iT6LnSzFeP0Levw1dbfZg": "2026-11-27T01:00:53Z",
   "UC-iY9D4uf3a-sKu35x9Te_g": "2026-11-26T17:00:57Z",
   "UC-iyI3By1DSnEItTsS-D2Qg": "2026-11-22T06:00:52Z",
@@ -14774,7 +14774,7 @@
   "UCINyVrM81VpdgtpQtQvn65Q": "2026-11-23T07:00:58Z",
   "UCIO2-CsmjCleUH5caLZdF1A": "2026-11-26T11:00:59Z",
   "UCIObKf8Xn_yTIMdNNDwJjpQ": "2026-11-26T16:01:08Z",
-  "UCIPYZHEvSEEpEIQQBt--yNA": "2026-11-18T17:01:00Z",
+  "UCIPYZHEvSEEpEIQQBt--yNA": "2026-12-02T17:01:12Z",
   "UCIPurYwcPLmv_ecrwx_6M6Q": "2026-11-30T02:03:19Z",
   "UCIR_kS-1jwlM3TBsPO1o-Aw": "2026-11-19T17:00:58Z",
   "UCIRlVPtwcFvc5_fdUW2cBOw": "2026-11-23T07:00:58Z",
@@ -15410,7 +15410,7 @@
   "UCOjp7iV6cFUm15K5ZjNOCEQ": "2026-11-23T19:01:05Z",
   "UCOkBk3hTouV6qbUnJ76EHrA": "2026-11-23T19:01:05Z",
   "UCOkd9KtXLE0KXigHY5nIvkw": "2026-11-27T17:00:55Z",
-  "UCOldqwBS71NgjXIEkY5L7IA": "2026-11-18T17:01:00Z",
+  "UCOldqwBS71NgjXIEkY5L7IA": "2026-12-02T17:01:12Z",
   "UCOmfUX7L4S403slinonlp9A": "2026-11-25T18:00:56Z",
   "UCOmn8fKvLqEOtZXcOGPtWwA": "2026-11-23T19:01:05Z",
   "UCOnbaNPaaGqbrhpMRCeR9cg": "2026-11-26T05:00:52Z",
@@ -18894,7 +18894,7 @@
   "#Vtuber準備中": "2026-12-02T14:50:57Z",
   "#個人勢Vtuber": "2026-12-02T12:50:56Z",
   "#新人Vtuber": "2026-12-01T19:51:07Z",
-  "#新人Vtuberを発掘せよ": "2026-12-01T17:51:02Z"
+  "#新人Vtuberを発掘せよ": "2026-12-02T16:51:12Z"
  },
  "sweep_blocked": {},
  "sweep_pending": {}
