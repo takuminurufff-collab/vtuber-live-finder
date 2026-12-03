@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2026-12-03T15:01:10Z",
+ "last_run": "2026-12-03T16:00:59Z",
  "live_plan_index": 19,
- "low_quota_live_next": false,
+ "low_quota_live_next": true,
  "quota": {
   "day": "2026-12-03",
-  "used": 3100
+  "used": 3486
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -19014,7 +19014,7 @@
   "#Vtuber準備中": "2026-12-03T13:50:55Z",
   "#個人勢Vtuber": "2026-12-03T11:50:56Z",
   "#新人Vtuber": "2026-12-02T17:50:57Z",
-  "#新人Vtuberを発掘せよ": "2026-12-02T16:51:12Z"
+  "#新人Vtuberを発掘せよ": "2026-12-03T15:50:59Z"
  },
  "sweep_blocked": {},
  "sweep_pending": {}
