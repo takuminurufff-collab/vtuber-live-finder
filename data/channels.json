@@ -45371,7 +45371,9 @@
 },
 "UC9vpBhEEtdh6k8dUZMqJIQw": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-04T20:00:56Z",
 "first_seen": "2026-12-04T19:19:21Z",
+"shorts": 2,
 "subscribers": 2
 },
 "UC9wq-9ksZy2HOZ7nTEsrRmw": {
@@ -56618,7 +56620,8 @@
 "videos": 5
 },
 "UCCoeCskK1JhyuaWnzyl7Mfg": {
-"counts_at": null,
+"counts_at": "2026-12-04T20:00:56Z",
+"counts_attempt_at": "2026-12-04T20:00:56Z",
 "first_seen": "2026-12-04T19:00:55Z",
 "icon": "https://yt3.ggpht.com/Yddv97dTf5LeZikvnqyNL33RR38ZDSPNuYh2UfmM1qyPviAqHmpunH46TbuJdA4q1pG76kmMhbI=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -56626,8 +56629,11 @@
 "title": "【#deadbydaylight】3000登録ありがとう！鯖で100万BP耐久",
 "video_id": "FCZ28I4OKt0"
 },
+"lives": 100,
 "name": "Yuna Ch. 白咲ゆな",
-"subscribers": 3170
+"shorts": 84,
+"subscribers": 3170,
+"videos": 20
 },
 "UCCogZJHQMyOSk-1vFC7F2tg": {
 "counts_at": null,
@@ -57802,9 +57808,13 @@
 "videos": 6
 },
 "UCD62dk72FC2GyX7Qvwc8S7w": {
-"counts_at": null,
+"counts_at": "2026-12-04T20:00:56Z",
+"counts_attempt_at": "2026-12-04T20:00:56Z",
 "first_seen": "2026-12-04T19:19:21Z",
-"subscribers": 673
+"lives": 68,
+"shorts": 80,
+"subscribers": 673,
+"videos": 3
 },
 "UCD6aOTyzkXUOSmLtMTzIPDQ": {
 "counts_at": null,
@@ -71688,9 +71698,13 @@
 "videos": 22
 },
 "UCGk95VYD9i0AKWLGWj3IHrA": {
-"counts_at": null,
+"counts_at": "2026-12-04T20:00:56Z",
+"counts_attempt_at": "2026-12-04T20:00:56Z",
 "first_seen": "2026-12-04T19:19:21Z",
-"subscribers": 5400
+"lives": 15,
+"shorts": 107,
+"subscribers": 5400,
+"videos": 3
 },
 "UCGkPBAAYH8gBjJs7tnODjXQ": {
 "counts_at": null,
@@ -83980,6 +83994,11 @@
 "subscribers": 4660,
 "via": "snowball",
 "videos": 15
+},
+"UCK41Tq3Uu4hklm4KBGsIZMA": {
+"counts_at": null,
+"first_seen": "2026-12-04T20:00:56Z",
+"subscribers": 222
 },
 "UCK5N7cGh-BryHlxL243Nc9w": {
 "counts_at": null,
@@ -143366,6 +143385,11 @@
 "name": "綿夢めあり / Watayume Meari",
 "shorts": 11,
 "subscribers": 166
+},
+"UCZF8cL8cHbmeNXZkKIhRpYQ": {
+"counts_at": null,
+"first_seen": "2026-12-04T20:00:56Z",
+"subscribers": 225
 },
 "UCZFLfdULvngQhXwBMSswqAg": {
 "counts_at": null,
@@ -207724,6 +207748,11 @@
 "shorts": 6,
 "subscribers": 35,
 "videos": 1
+},
+"UCov8oJlF1JiO9-fhXFDamPA": {
+"counts_at": null,
+"first_seen": "2026-12-04T20:00:56Z",
+"subscribers": 656
 },
 "UCovLYDGpaKHqdSDIl_1xjWg": {
 "counts_at": null,
