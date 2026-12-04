@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2026-12-03T23:00:54Z",
- "live_plan_index": 2,
- "low_quota_live_next": true,
+ "last_run": "2026-12-04T00:01:00Z",
+ "live_plan_index": 3,
+ "low_quota_live_next": false,
  "quota": {
   "day": "2026-12-03",
-  "used": 6190
+  "used": 6580
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -9159,6 +9159,7 @@
   "UCKG6Q81zpf0IVoBHnjWtUeQ": "2026-11-09T23:00:54Z",
   "UCKGbkkPGR9wENnpjtZB6rpA": "2026-11-08T01:00:42Z",
   "UCKJuUDRXYkjcFQi0Ax1YV5g": "2026-11-09T08:00:48Z",
+  "UCKK0mrC4TZD3KR4-k3z5C5A": "2026-12-04T00:01:00Z",
   "UCKK1yxc8yH4VF2I-u--bjEA": "2026-11-22T08:00:50Z",
   "UCKKYu1l7eONSO1n7CaP9T9w": "2026-11-07T14:14:15Z",
   "UCKKckjqhRqJkeJmab70YALQ": "2026-11-11T17:00:50Z",
@@ -11196,6 +11197,7 @@
   "UCfMd2_TBldGyIzLXjvTzFMg": "2026-11-07T15:00:44Z",
   "UCfP4eB1kLdPrJncKHZ7rtaA": "2026-11-08T01:00:42Z",
   "UCfPHNdikx3AvW792dvLKIoA": "2026-11-07T22:00:40Z",
+  "UCfP_JvQY9rc9HspFfC2d1RQ": "2026-12-04T00:01:00Z",
   "UCfPquntQxFYoBzXxe-3Gz_g": "2026-11-07T23:00:43Z",
   "UCfQ58JIexwOD257ch41wGjw": "2026-11-11T06:00:47Z",
   "UCfQBu6MvKs6Ms7EVCrfBW7g": "2026-11-08T08:00:45Z",
@@ -15076,6 +15078,7 @@
   "UCKG6Q81zpf0IVoBHnjWtUeQ": "2026-11-24T22:00:48Z",
   "UCKGbkkPGR9wENnpjtZB6rpA": "2026-11-23T11:00:57Z",
   "UCKJuUDRXYkjcFQi0Ax1YV5g": "2026-11-23T21:00:51Z",
+  "UCKK0mrC4TZD3KR4-k3z5C5A": "2026-12-04T00:01:00Z",
   "UCKK1yxc8yH4VF2I-u--bjEA": "2026-11-22T08:00:50Z",
   "UCKKYu1l7eONSO1n7CaP9T9w": "2026-11-23T11:00:57Z",
   "UCKKckjqhRqJkeJmab70YALQ": "2026-11-27T01:00:53Z",
@@ -17113,6 +17116,7 @@
   "UCfMd2_TBldGyIzLXjvTzFMg": "2026-11-25T15:01:00Z",
   "UCfP4eB1kLdPrJncKHZ7rtaA": "2026-11-25T15:01:00Z",
   "UCfPHNdikx3AvW792dvLKIoA": "2026-11-25T15:01:00Z",
+  "UCfP_JvQY9rc9HspFfC2d1RQ": "2026-12-04T00:01:00Z",
   "UCfPquntQxFYoBzXxe-3Gz_g": "2026-11-25T15:01:00Z",
   "UCfQ58JIexwOD257ch41wGjw": "2026-11-26T13:00:53Z",
   "UCfQBu6MvKs6Ms7EVCrfBW7g": "2026-11-25T15:01:00Z",
