@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2026-12-05T12:00:50Z",
+ "last_run": "2026-12-05T13:00:52Z",
  "live_plan_index": 1,
- "low_quota_live_next": false,
+ "low_quota_live_next": true,
  "quota": {
   "day": "2026-12-05",
-  "used": 1933
+  "used": 2321
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -18696,7 +18696,7 @@
   "UCvRXLcJYksX58Y7LBAKFy5Q": "2026-11-29T00:00:53Z",
   "UCvSD-WoKMCkBMh_izeLA_mA": "2026-12-05T07:00:52Z",
   "UCvT5y8moaX54VWlbUV220Ng": "2026-11-29T00:00:53Z",
-  "UCvTF-kRn3jQjeBk6VgJAMSg": "2026-11-21T12:00:52Z",
+  "UCvTF-kRn3jQjeBk6VgJAMSg": "2026-12-05T13:00:52Z",
   "UCvTvsHWiqNmBmJa2Udd7gTg": "2026-11-29T00:00:53Z",
   "UCvVetdkovfgP41MjrW2vVpg": "2026-11-29T00:00:53Z",
   "UCvW4IwEvhLshGZM12go2IAg": "2026-12-01T05:00:53Z",
@@ -19141,5 +19141,12 @@
   "#新人Vtuberを発掘せよ": "2026-12-04T13:51:06Z"
  },
  "sweep_blocked": {},
- "sweep_pending": {}
+ "sweep_pending": {
+  "#Vtuber準備中": {
+   "next_page": "CDIQAA",
+   "pages": 1,
+   "start": "2026-12-04T11:50:56Z",
+   "stop": "2026-12-05T11:50:56Z"
+  }
+ }
 }
