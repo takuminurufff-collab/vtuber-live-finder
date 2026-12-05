@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2026-12-05T14:00:50Z",
+ "last_run": "2026-12-05T15:00:54Z",
  "live_plan_index": 2,
- "low_quota_live_next": false,
+ "low_quota_live_next": true,
  "quota": {
   "day": "2026-12-05",
-  "used": 2708
+  "used": 3096
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -12884,7 +12884,6 @@
   "UCx6YlJJa3zHiARP14RWSf5w": "2026-11-08T16:06:15Z",
   "UCx6olJ7cXSHjvBJ8K3pkJmQ": "2026-11-07T15:00:44Z",
   "UCx7DjFLDHAiHMCr-vb54VVw": "2026-11-08T05:00:42Z",
-  "UCx7XHU3l1evnAjUW-LKR9Hw": "2026-11-21T14:00:51Z",
   "UCx85rOmyroIShZ12-WSaNAg": "2026-11-10T14:00:50Z",
   "UCx8WFiiu52vuf6tuR1TeDDg": "2026-11-10T09:00:53Z",
   "UCx97wMjpRdHuwrMABD2Tknw": "2026-11-08T05:00:42Z",
@@ -18061,7 +18060,7 @@
   "UCok7tb_-u3SWZ7UnC0RvkWQ": "2026-12-02T03:01:02Z",
   "UCokIciVMs7sxOXqHEb9XdJg": "2026-11-27T11:01:05Z",
   "UCol9sa_fU6gi5TLieVK70AQ": "2026-11-27T11:01:05Z",
-  "UColVH0cqtkIwkJT7tiA9h0g": "2026-11-21T14:00:51Z",
+  "UColVH0cqtkIwkJT7tiA9h0g": "2026-12-05T15:00:54Z",
   "UColfJPz19ChodtbOs18o57A": "2026-12-01T15:00:57Z",
   "UColrINeueqxuoQCN8i066mA": "2026-11-27T12:00:55Z",
   "UCom-gFgRn-_TII3flNIdfiQ": "2026-11-27T12:00:55Z",
@@ -18855,7 +18854,6 @@
   "UCx6YlJJa3zHiARP14RWSf5w": "2026-11-29T05:00:59Z",
   "UCx6olJ7cXSHjvBJ8K3pkJmQ": "2026-11-29T05:00:59Z",
   "UCx7DjFLDHAiHMCr-vb54VVw": "2026-11-29T05:00:59Z",
-  "UCx7XHU3l1evnAjUW-LKR9Hw": "2026-11-21T14:00:51Z",
   "UCx85rOmyroIShZ12-WSaNAg": "2026-11-29T05:00:59Z",
   "UCx8WFiiu52vuf6tuR1TeDDg": "2026-11-29T05:00:59Z",
   "UCx97wMjpRdHuwrMABD2Tknw": "2026-11-29T05:00:59Z",
@@ -19135,18 +19133,11 @@
   "UCzzXrUyDa-GDSVipAwt3N1g": "2026-11-29T19:26:23Z"
  },
  "sweep": {
-  "#Vtuber準備中": "2026-12-04T11:50:56Z",
+  "#Vtuber準備中": "2026-12-05T11:50:56Z",
   "#個人勢Vtuber": "2026-12-05T10:12:35Z",
   "#新人Vtuber": "2026-12-04T17:50:53Z",
   "#新人Vtuberを発掘せよ": "2026-12-04T13:51:06Z"
  },
  "sweep_blocked": {},
- "sweep_pending": {
-  "#Vtuber準備中": {
-   "next_page": "CDIQAA",
-   "pages": 1,
-   "start": "2026-12-04T11:50:56Z",
-   "stop": "2026-12-05T11:50:56Z"
-  }
- }
+ "sweep_pending": {}
 }
