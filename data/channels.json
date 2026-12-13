@@ -47627,7 +47627,8 @@
 "videos": 30
 },
 "UC9a8GZf3ss6KG_3Lw0mZdbg": {
-"counts_at": null,
+"counts_at": "2026-12-13T08:45:30Z",
+"counts_attempt_at": "2026-12-13T08:45:30Z",
 "first_seen": "2026-12-13T08:00:56Z",
 "icon": "https://yt3.ggpht.com/82waIOOYg1U_c49y5eCPY1asvCdf_ZitLONnVUQ1YGWJoDLB4PHB01p6P2O87GVNWf8RP-Vg=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -47635,8 +47636,11 @@
 "title": "【雑談】あ＾＾なゆたピが喋る配信だ＾＾   #vtuber #個人勢vtuber #雑談",
 "video_id": "_xOKkNLJWF0"
 },
+"lives": 290,
 "name": "なゆたピ",
-"subscribers": 511
+"shorts": 116,
+"subscribers": 511,
+"videos": 52
 },
 "UC9a9_mVMbCU6uxPw4BpEcJg": {
 "counts_at": null,
@@ -65391,7 +65395,7 @@
 },
 "UCDgU89LmKoyo06LKbyOUc5g": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-12T08:01:00Z",
+"counts_attempt_at": "2026-12-13T08:45:30Z",
 "done": [
 "Evx6Q7Sd-1M",
 "Xqu0yCR5Ujg"
@@ -66575,7 +66579,7 @@
 },
 "UCDx6lt5n6lDggu9RpnUyLlQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-12T08:01:00Z",
+"counts_attempt_at": "2026-12-13T08:45:30Z",
 "done": [
 "1q5t1x36DeM",
 "Pt9sIz_eLxI",
@@ -74517,6 +74521,7 @@
 },
 "UCFtmF3zzmjWo0x-iAfw97yg": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-13T08:45:30Z",
 "first_seen": "2026-12-13T08:00:56Z",
 "icon": "https://yt3.ggpht.com/YCHt5D2YGJq5poBUEt0TEEnwdfBEwEb2bHWTGPWCMEVLzgDGJmtIGqWcXJzIdsXJ-HsLn3u-tZ0=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -74524,7 +74529,9 @@
 "title": "ガンプラ作成配信(プレ配信)",
 "video_id": "tKwVK3Yi90w"
 },
+"lives": 1,
 "name": "鳳ヶ咲秋葉",
+"shorts": 3,
 "subscribers": 2
 },
 "UCFuG0sAoignf0wTfqRCkGbQ": {
@@ -77445,7 +77452,7 @@
 },
 "UCG_FkrPJxe6c8iNI6YeY9gA": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-12T08:01:00Z",
+"counts_attempt_at": "2026-12-13T08:45:30Z",
 "done": [
 "YAtZfNmuriE",
 "chM2ke8Gllw",
@@ -103265,7 +103272,7 @@
 },
 "UCMtS5owXPxGcQxAH88ZJJ8A": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-12T08:01:00Z",
+"counts_attempt_at": "2026-12-13T08:45:30Z",
 "done": [
 "oZzGL1w030M",
 "fjT9Q-2m1q0",
@@ -125000,6 +125007,11 @@
 "shorts": 343,
 "subscribers": 5770,
 "videos": 57
+},
+"UCRvxD8dH4BiSvJQ5i-2T2yw": {
+"counts_at": null,
+"first_seen": "2026-12-13T08:45:30Z",
+"subscribers": 13300
 },
 "UCRw-lZZXPx8ljveT2mLgC0w": {
 "counts_at": "2026-11-21T17:00:51Z",
@@ -158657,6 +158669,11 @@
 "subscribers": 67,
 "videos": 1
 },
+"UC_3OGt4BDi4jXT1S-OlOM7w": {
+"counts_at": null,
+"first_seen": "2026-12-13T08:45:30Z",
+"subscribers": 26200
+},
 "UC_4Mpk67tIv28qK479YNQPg": {
 "counts_at": "2026-12-10T13:00:56Z",
 "counts_attempt_at": "2026-12-10T13:00:56Z",
@@ -166919,8 +166936,8 @@
 "via": "snowball"
 },
 "UCb0J4RAUV3fbSwB2NggBIPA": {
-"counts_at": null,
-"counts_attempt_at": "2026-12-07T05:00:54Z",
+"counts_at": "2026-12-13T08:45:30Z",
+"counts_attempt_at": "2026-12-13T08:45:30Z",
 "done": [],
 "first_seen": "2026-12-01T01:00:53Z",
 "icon": "https://yt3.ggpht.com/szFOVgRPS-ZDJezIpQM64oDzwBpopEPqBbH5eQJ7lQjmE8ovtzGkGZWoNwAFiq-CSXOi5JZRjQ=s240-c-k-c0x00ffffff-no-rj",
@@ -166930,6 +166947,7 @@
 "title": "お試しヴァロ配信、",
 "video_id": "STrlTcb9f-E"
 },
+"lives": 2,
 "name": "kk_ｹｲ",
 "shorts": 170,
 "subscribers": 121,
@@ -208538,7 +208556,8 @@
 "videos": 9
 },
 "UCkpM4u3fumy5ASqCeuwP0Xg": {
-"counts_at": null,
+"counts_at": "2026-12-13T08:45:30Z",
+"counts_attempt_at": "2026-12-13T08:45:30Z",
 "first_seen": "2026-12-13T08:00:56Z",
 "icon": "https://yt3.ggpht.com/62sgJpf5OFlN_WVSA0vGWzD_nRywHLn6GhiYivwybwoRfbBXEEzUqxmV0jjvto9yEvQxrWv4=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -208546,8 +208565,11 @@
 "title": "それはちがくない？┃スプラトゥーンレイダース　切り抜き  #個人勢vtuber",
 "video_id": "I-DFD4zWJ68"
 },
+"lives": 197,
 "name": "スミレ",
-"subscribers": 719
+"shorts": 6,
+"subscribers": 719,
+"videos": 2
 },
 "UCkpTlgNeDc6SXjBqOgEx6HQ": {
 "counts_at": null,
@@ -222730,7 +222752,7 @@
 },
 "UCoQPWY7hgaFbGDTPNTn3byQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-12T08:01:00Z",
+"counts_attempt_at": "2026-12-13T08:45:30Z",
 "done": [
 "GcFcnqx3FSg",
 "7F5gMNKqbmc",
@@ -244519,7 +244541,7 @@
 },
 "UCtWqIUGvas2QcmeVe4qDNMw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-07T05:00:54Z",
+"counts_attempt_at": "2026-12-13T08:45:30Z",
 "done": [],
 "first_seen": "2026-12-01T01:00:53Z",
 "icon": "https://yt3.ggpht.com/GL4kpXqC9S7on4ySGKJwNjM0k9s0MaxgGekz-Se98HE4PyKJrge2YjyYAGAWZj0U8WuaDi7D=s240-c-k-c0x00ffffff-no-rj",
@@ -244531,7 +244553,8 @@
 },
 "name": "風川ふう",
 "shorts": 1,
-"subscribers": 10
+"subscribers": 10,
+"videos": 1
 },
 "UCtX2hL3vMaFL539br_0_hWw": {
 "counts_at": "2026-11-17T17:00:54Z",
@@ -266810,7 +266833,8 @@
 "videos": 67
 },
 "UCyi2NRTMDR-wQVg1OinxW_A": {
-"counts_at": null,
+"counts_at": "2026-12-13T08:45:30Z",
+"counts_attempt_at": "2026-12-13T08:45:30Z",
 "first_seen": "2026-12-13T08:00:56Z",
 "icon": "https://yt3.ggpht.com/zrXVmX3Try4ep5snH9cKkXAHB0utBBQ71blaAJZ6x9N8r9lqNyOKbUuKGwzCVJKv5Iweb9OmCpk=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -266818,8 +266842,11 @@
 "title": "余計な一言 #男性vtuber #個人勢vtuber #新人vtuber",
 "video_id": "H2j136CNefM"
 },
+"lives": 3,
 "name": "のよひ",
-"subscribers": 2
+"shorts": 2,
+"subscribers": 2,
+"videos": 1
 },
 "UCyiZrTMC9wTqh8zss878Isg": {
 "counts_at": "2026-11-15T22:01:00Z",
