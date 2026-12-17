@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2026-12-17T14:00:47Z",
- "live_plan_index": 3,
- "low_quota_live_next": true,
+ "last_run": "2026-12-17T15:00:43Z",
+ "live_plan_index": 4,
+ "low_quota_live_next": false,
  "quota": {
   "day": "2026-12-17",
-  "used": 2700
+  "used": 3088
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -9600,6 +9600,7 @@
   "UCN07-fbwLhVatcAnAPVKmTA": "2026-11-15T14:00:52Z",
   "UCN0OHQlrNpmjSGrodx1Sjfg": "2026-11-11T08:00:48Z",
   "UCN0xGQqFWaWeA1wPG5DJuFw": "2026-11-09T23:42:33Z",
+  "UCN1_FUAiJVrpM3aAIWc01fg": "2026-12-17T15:00:43Z",
   "UCN2dBbyLJUQHQhAFnGvGaog": "2026-11-07T23:00:43Z",
   "UCN2fpxphe1ODKPHpwSesIHw": "2026-11-12T02:00:43Z",
   "UCN33r-WunnmSp9_VE7b8LYg": "2026-11-23T06:00:51Z",
@@ -15962,6 +15963,7 @@
   "UCN07-fbwLhVatcAnAPVKmTA": "2026-12-15T01:00:51Z",
   "UCN0OHQlrNpmjSGrodx1Sjfg": "2026-12-10T22:00:53Z",
   "UCN0xGQqFWaWeA1wPG5DJuFw": "2026-12-09T01:00:51Z",
+  "UCN1_FUAiJVrpM3aAIWc01fg": "2026-12-17T15:00:43Z",
   "UCN2dBbyLJUQHQhAFnGvGaog": "2026-12-07T20:01:11Z",
   "UCN2fpxphe1ODKPHpwSesIHw": "2026-12-11T20:00:59Z",
   "UCN33r-WunnmSp9_VE7b8LYg": "2026-12-07T10:01:17Z",
@@ -17644,7 +17646,7 @@
   "UCdD8I0uoxeVdUKmKE2X4AEA": "2026-12-09T15:00:58Z",
   "UCdDhN34HKaSUPkFsx-MX9Uw": "2026-12-09T15:00:58Z",
   "UCdE0-7X0bte3AzdKF6BIQJw": "2026-12-14T16:00:54Z",
-  "UCdEFSBd5azdDG_qx4IDhFbg": "2026-12-03T14:00:55Z",
+  "UCdEFSBd5azdDG_qx4IDhFbg": "2026-12-17T15:00:43Z",
   "UCdEV7me7uG6X6nIuPih4Bww": "2026-12-06T09:00:49Z",
   "UCdEz64qW1O0lDTxNfOPpryw": "2026-12-09T15:00:58Z",
   "UCdFtckLJYTbL3fGCI6IZaUA": "2026-12-06T09:00:49Z",
@@ -18092,7 +18094,7 @@
   "UChtiPua1VlhZI9LXDDG3fLw": "2026-12-10T06:00:51Z",
   "UChvytuBtjOmt4k53RlUGxyg": "2026-12-14T13:00:54Z",
   "UChwTse9u0G8fTzwIFNIsENA": "2026-12-08T03:00:53Z",
-  "UChwxafZKDH798SJ5RhaxV6A": "2026-12-03T14:00:55Z",
+  "UChwxafZKDH798SJ5RhaxV6A": "2026-12-17T15:00:43Z",
   "UChzf1j8H-CVGlvgDOGqg5tg": "2026-12-12T18:00:51Z",
   "UCi-ME37tzzxr71Rs9JY5oow": "2026-12-10T06:00:51Z",
   "UCi0WKBdY6-L3fdNby1wVlWw": "2026-12-10T06:00:51Z",
