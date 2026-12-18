@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2026-12-18T21:00:39Z",
+ "last_run": "2026-12-18T22:00:40Z",
  "live_plan_index": 20,
- "low_quota_live_next": false,
+ "low_quota_live_next": true,
  "quota": {
   "day": "2026-12-18",
-  "used": 5444
+  "used": 5830
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -14755,7 +14755,7 @@
   "UCAtI7JcibffplKSIAL9xWlA": "2026-12-08T05:00:53Z",
   "UCAtcDQM3ui1dWdl9rlxb2UQ": "2026-12-10T17:01:04Z",
   "UCAuEuNhQoSW46oG3J1ieZhA": "2026-12-06T22:00:48Z",
-  "UCAuP_XmRYny3RR8VCWpir2A": "2026-12-04T21:00:51Z",
+  "UCAuP_XmRYny3RR8VCWpir2A": "2026-12-18T22:00:40Z",
   "UCAurDuJzwwvlckoBBe03Wiw": "2026-12-06T22:00:48Z",
   "UCAvKb_qcrPbYCXiQFFy_3ig": "2026-12-15T19:00:48Z",
   "UCAwBhNj57giDHDE4_kGFBOA": "2026-12-14T16:00:54Z",
@@ -19991,8 +19991,8 @@
  "sweep_blocked": {},
  "sweep_pending": {
   "#新人Vtuber": {
-   "next_page": "CPoBEAA",
-   "pages": 5,
+   "next_page": "CKwCEAA",
+   "pages": 6,
    "start": "2026-12-17T13:50:47Z",
    "stop": "2026-12-18T12:50:49Z"
   }
