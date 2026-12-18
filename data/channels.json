@@ -358,7 +358,8 @@
 "videos": 65
 },
 "UC-3jdwSoYY9_3M_Ft5YLk2A": {
-"counts_at": null,
+"counts_at": "2026-12-18T02:00:53Z",
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "first_seen": "2026-12-18T01:00:45Z",
 "icon": "https://yt3.ggpht.com/2TB4qtt4429ep7FvG5rcdmarJwryIzghtdcD1uAFbqNVcBUt51NmGDHFbEyP8oTQQ7lNCs1A=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -366,8 +367,11 @@
 "title": "【#めりぃぱめりぃアンバサダー歌枠リレー】むちっと届け🎤💙【幽灯むち子/#新人vtuber 】",
 "video_id": "oxK6MZSk5Jg"
 },
+"lives": 208,
 "name": "幽灯むち子",
-"subscribers": 4350
+"shorts": 114,
+"subscribers": 4350,
+"videos": 1
 },
 "UC-3uO1MP1_LtZlOlhh2KYJw": {
 "counts_at": "2026-12-06T10:00:47Z",
@@ -1727,7 +1731,7 @@
 "name": "瑠璃月るちる",
 "sections_at": "2026-11-10T05:57:15Z",
 "shorts": 75,
-"subscribers": 784,
+"subscribers": 785,
 "via": "snowball"
 },
 "UC-Nxf_T1yjNAcs87qRsILQw": {
@@ -2611,7 +2615,8 @@
 "videos": 36
 },
 "UC-YhPeIEFWRT-L-O3mkzS4A": {
-"counts_at": null,
+"counts_at": "2026-12-18T02:00:53Z",
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "first_seen": "2026-12-18T01:00:45Z",
 "icon": "https://yt3.ggpht.com/oKd6zANqBomf4s_DWIspfelOTK3An0NTfqRNXPQOadhSdzvj1kSm4R3RLig1vBP1He_mThxJ=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -2619,8 +2624,11 @@
 "title": "喋ロケリ★雑談しながらランク回すよ！！Day.22【#ロケットリーグ / #全力ドリーマーズ / #鳴神れあ】",
 "video_id": "ZZBtUYCnq2s"
 },
+"lives": 61,
 "name": "鳴神れあ",
-"subscribers": 7570
+"shorts": 33,
+"subscribers": 7570,
+"videos": 1
 },
 "UC-YnURYZccoBW37aajXaDyQ": {
 "counts_at": null,
@@ -2791,7 +2799,7 @@
 "name": "暮住ちか",
 "sections_at": "2026-11-14T02:00:50Z",
 "shorts": 1,
-"subscribers": 199,
+"subscribers": 200,
 "videos": 1
 },
 "UC-bHkjpJHRC0xiLZ-j2Ci7w": {
@@ -3253,9 +3261,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T05:04:52Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/75yYwmJU54E/hqdefault.jpg",
-"title": "【Japanese Ramen Simulator/コラボ】監修ラーメンの店主ってみんな腕組んでるよね！【#バ美肉】",
-"video_id": "75yYwmJU54E"
+"thumbnail": "https://i4.ytimg.com/vi/CQPurr85gzE/hqdefault.jpg",
+"title": "【Ori and the Blind Forest: Definitive Edition】風の谷で舞い上がれー！【#バ美肉】",
+"video_id": "CQPurr85gzE"
 },
 "lives": 420,
 "name": "ひかげちゃんねる",
@@ -3437,9 +3445,9 @@
 "is_live": false,
 "last_live_at": "2026-11-15T06:56:29Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/_WsycOweIcE/hqdefault.jpg",
+"thumbnail": "https://i4.ytimg.com/vi/sBphaYNanf0/hqdefault.jpg",
 "title": "【 #雑談 】あと6日でクリスマスだってサ。 #個人Vtuber #破茶メルル",
-"video_id": "_WsycOweIcE"
+"video_id": "sBphaYNanf0"
 },
 "lives": 402,
 "name": "破茶メルル",
@@ -3785,7 +3793,7 @@
 "lives": 1,
 "name": " hani hani",
 "shorts": 52,
-"subscribers": 167,
+"subscribers": 168,
 "videos": 19
 },
 "UC-qJKwmWxuA47KfeGsSBIeQ": {
@@ -4396,7 +4404,7 @@
 "lives": 674,
 "name": "Choco Ichigo",
 "shorts": 345,
-"subscribers": 2220,
+"subscribers": 2230,
 "videos": 148
 },
 "UC0-jCfJOqh4Qmo182ZnPCug": {
@@ -4920,9 +4928,9 @@
 "is_live": false,
 "last_live_at": "2026-11-15T15:57:21Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/hT4-XYchyPM/hqdefault.jpg",
-"title": "【#ドラクエモンスターズ4 】脳筋ガールの初ドラクエモンスターズ冒険録 #04",
-"video_id": "hT4-XYchyPM"
+"thumbnail": "https://i1.ytimg.com/vi/XyH37n2Q96U/hqdefault.jpg",
+"title": "【#ドラクエモンスターズ4 】脳筋冒険録【ドラクエ系初プレイ】 #05",
+"video_id": "XyH37n2Q96U"
 },
 "lives": 235,
 "name": "狐火 える",
@@ -6275,9 +6283,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T06:48:06Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/2bPofvpIy58/hqdefault.jpg",
-"title": "【Valheim】Day29 極北探検をしながら、装備品の鋳型をドロップして欲しいぞ！！【幸島梨苑／VTuber】ヴァルヘイム",
-"video_id": "2bPofvpIy58"
+"thumbnail": "https://i1.ytimg.com/vi/PI082huYYJo/hqdefault.jpg",
+"title": "【ノーマンズスカイ】Day18 資源採掘場を作ってサブクエストを進めるぞ！！【幸島梨苑／VTuber】No Man's Sky",
+"video_id": "PI082huYYJo"
 },
 "lives": 645,
 "name": "幸島梨苑(kojima-rion)",
@@ -6397,7 +6405,7 @@
 "name": "久遠ククナ / Quon Kukuna",
 "sections_at": "2026-11-12T06:00:46Z",
 "shorts": 9,
-"subscribers": 227,
+"subscribers": 229,
 "videos": 1
 },
 "UC0Lhhg0fXydBX8Urlk4azkg": {
@@ -6942,14 +6950,14 @@
 "icon": "https://yt3.ggpht.com/2CkWtzl8g6DgVZ9s2Fxy1lxO9b3UVpqheJjCuOcvNIjAgYPawCe7FlL1Va7hzRxkb8f1ospV_A=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/W7ShjONzueg/hqdefault.jpg",
-"title": "【歌枠】初見さん来るまで歌えません！DECO*27さん楽曲縛り【叶方よみ/Vtuber】",
-"video_id": "W7ShjONzueg"
+"thumbnail": "https://i2.ytimg.com/vi/9AJnvTfHcc0/hqdefault.jpg",
+"title": "【耐久】100人集めるまで終わらない！！ゲーム集め！！【叶方よみ/Vtuber】",
+"video_id": "9AJnvTfHcc0"
 },
 "lives": 478,
 "name": "kanata ch.【叶方よみ】",
 "shorts": 275,
-"subscribers": 19100,
+"subscribers": 19200,
 "videos": 34
 },
 "UC0R_5zwELDONf6pD4Dw2Ncg": {
@@ -8787,9 +8795,9 @@
 "icon": "https://yt3.ggpht.com/-VHHyqmKyBuNh3STqiBjdKIQEJa7aJG5LU8AgOCHgFI3_8JcnwJu20BTDvye8kzec8xw7p8S3iE=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/fRpxrhXyE9Q/hqdefault.jpg",
-"title": "【#8】【 DARK SOULS™: REMASTERED 】どっちの鐘もならしたけどこのあとは…？？【#初見さん大歓迎 】【 しゅわ酔いらむね 】",
-"video_id": "fRpxrhXyE9Q"
+"thumbnail": "https://i4.ytimg.com/vi/o4lckgxR7x0/hqdefault.jpg",
+"title": "【 雑談 / #初見さん大歓迎 】来年の目標と大雑把にやりたいことのスケジュール出します！！【 #新人Vtuber  / しゅわ酔いらむね 】",
+"video_id": "o4lckgxR7x0"
 },
 "lives": 55,
 "name": "しゅわ酔い らむね",
@@ -10279,9 +10287,9 @@
 "icon": "https://yt3.ggpht.com/ED8cNiaVnMqjQJt3UJdGNJUPAxD4feQcFl0y3VDoHme6juOkfZrNxtIT_MTHJ6obKB66GYHi_BY=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/biRJ7p9K_hE/hqdefault.jpg",
-"title": "【歌枠】今年あと2週間 初見＆聞く専＆リク◎！【#vtuber /#jpvtuber 】",
-"video_id": "biRJ7p9K_hE"
+"thumbnail": "https://i4.ytimg.com/vi/seN06aoGbGI/hqdefault.jpg",
+"title": "【PATAPON2】空中浮遊を会得しました #５【#vtuber 】",
+"video_id": "seN06aoGbGI"
 },
 "lives": 868,
 "name": "辺見るかい",
@@ -10314,7 +10322,7 @@
 "name": "Ritsu Ch. 依夢りつ",
 "sections_at": "2026-11-07T14:14:15Z",
 "shorts": 33,
-"subscribers": 2360,
+"subscribers": 2370,
 "videos": 6
 },
 "UC14mr-iO1E08rNCWSa8k0wQ": {
@@ -10642,7 +10650,7 @@
 "name": "阿呱呱☆Kui_Frogero",
 "sections_at": "2026-11-13T00:00:53Z",
 "shorts": 9,
-"subscribers": 118,
+"subscribers": 119,
 "via": "snowball",
 "videos": 0
 },
@@ -10951,9 +10959,9 @@
 "is_live": false,
 "last_live_at": "2026-11-28T04:43:20Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/G2wNTjUHLCM/hqdefault.jpg",
-"title": "Unarchived Chrimbo Karaoke - Noob",
-"video_id": "G2wNTjUHLCM"
+"thumbnail": "https://i3.ytimg.com/vi/68EKT9gvKOk/hqdefault.jpg",
+"title": "What was your favorite Christmas gift? 🎄🎁",
+"video_id": "68EKT9gvKOk"
 },
 "lives": 140,
 "name": "CozyTuber",
@@ -13202,7 +13210,7 @@
 },
 "lives": 63,
 "name": "葱天神まかも@鳥取県ご当地VTuber / まかもちゃんねる",
-"subscribers": 858,
+"subscribers": 859,
 "videos": 12
 },
 "UC1lq--iA1qZOpyvebHr_zkQ": {
@@ -13386,7 +13394,7 @@
 "lives": 125,
 "name": "綺妙レイ👻",
 "shorts": 1,
-"subscribers": 417,
+"subscribers": 418,
 "videos": 26
 },
 "UC1oMBYF2Grby6clQ03aXZew": {
@@ -13517,9 +13525,9 @@
 "is_live": false,
 "last_live_at": "2026-11-13T14:14:58Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/nKH7YIkMRdQ/hqdefault.jpg",
-"title": "【Gジェネ】Zガンダムの人間関係、私なら丸く収めます。【新人VTuber】",
-"video_id": "nKH7YIkMRdQ"
+"thumbnail": "https://i3.ytimg.com/vi/ZqfTvmpk8aQ/hqdefault.jpg",
+"title": "12/26",
+"video_id": "ZqfTvmpk8aQ"
 },
 "lives": 5,
 "name": "Runa ch. 真白るな",
@@ -14260,7 +14268,7 @@
 "name": "知見ちら🐭👑Vtuber",
 "sections_at": "2026-11-13T00:00:53Z",
 "shorts": 96,
-"subscribers": 9020,
+"subscribers": 9030,
 "videos": 26
 },
 "UC21DkLrQeAnUVokuiKTYVQg": {
@@ -15557,7 +15565,7 @@
 },
 "name": "白羽める / meru ch.",
 "shorts": 1,
-"subscribers": 209
+"subscribers": 208
 },
 "UC2KpmbIwefScUb6w-ZR34-g": {
 "counts_at": "2026-11-15T17:00:59Z",
@@ -18262,7 +18270,7 @@
 "lives": 23,
 "name": "🐎秋月くれは🍁",
 "shorts": 6,
-"subscribers": 167,
+"subscribers": 166,
 "videos": 4
 },
 "UC2p-PdXpClxziw_Co-5xKkw": {
@@ -18625,9 +18633,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T12:52:40Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/FybC6kUCrBI/hqdefault.jpg",
-"title": "【#パワフルプロ野球2026 】今年もやって行くぞ！Vtubeさんの名前を借りてサクセスモード！#20【サクセスモード/赤狐朱里/個人Vtube】",
-"video_id": "FybC6kUCrBI"
+"thumbnail": "https://i2.ytimg.com/vi/ANNX-6syVB4/hqdefault.jpg",
+"title": "【#ロックマン8 】メタルがヒーローになる時が来たんですって奥様！【#ロックマンシリーズ 】",
+"video_id": "ANNX-6syVB4"
 },
 "lives": 1356,
 "name": "赤狐　朱里",
@@ -18712,9 +18720,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T05:56:57Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/nfoUKx3RtLA/hqdefault.jpg",
-"title": "【ホロじゃん/参加型三麻】登録2000↑記念🎉 ホロ🔰！麻雀頑張り中！学びながら勝つ…！！【個人Vtuber/椛音ぽにゃ】",
-"video_id": "nfoUKx3RtLA"
+"thumbnail": "https://i2.ytimg.com/vi/IDF6VktrXug/hqdefault.jpg",
+"title": "【歌枠/Singing】寒いからゆるゆるオールジャンル🎤カオスセトリ♡リクエスト◎【個人Vtuber/椛音ぽにゃ】",
+"video_id": "IDF6VktrXug"
 },
 "lives": 255,
 "name": "椛音ぽにゃ / Ponya Canon【土星猫Vtuber】",
@@ -18735,9 +18743,9 @@
 "is_live": false,
 "last_live_at": "2026-11-13T01:40:26Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/dmrzmZTOqNw/hqdefault.jpg",
-"title": "【朝活配信】ゆっくりおしゃべりするよ！",
-"video_id": "dmrzmZTOqNw"
+"thumbnail": "https://i4.ytimg.com/vi/wakQI4SOcLo/hqdefault.jpg",
+"title": "【雑談配信】第四回ティーパーティー🫖",
+"video_id": "wakQI4SOcLo"
 },
 "lives": 205,
 "name": "星野花月",
@@ -19566,9 +19574,9 @@
 "icon": "https://yt3.ggpht.com/qNaJZzNpu_5YDbtiA7Fe1B7uXyK4fueTd_89hfpNlxioWj15lT4xYew2hioSBUwHD6_dfT51=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/tr3xnMArpmo/hqdefault.jpg",
-"title": "【歌枠】練習中🌙🐾月詠野あびあ",
-"video_id": "tr3xnMArpmo"
+"thumbnail": "https://i2.ytimg.com/vi/mHXgt0zoSqQ/hqdefault.jpg",
+"title": "【月詠ラジオ】これって自分だけ？｜#あびあと人生巡り",
+"video_id": "mHXgt0zoSqQ"
 },
 "lives": 2,
 "name": "Avia Ch. 月詠野あびあ",
@@ -19671,7 +19679,7 @@
 "name": "白露せつ-HakuroSetu",
 "sections_at": "2026-11-15T04:00:45Z",
 "shorts": 30,
-"subscribers": 344,
+"subscribers": 346,
 "via": "snowball",
 "videos": 12
 },
@@ -19907,14 +19915,14 @@
 "icon": "https://yt3.ggpht.com/u35yleViBF1YfN8cmYMxriH4LnLoGs2y42yN19O5YFfZ5Hp3tawWLNwyae7MTCpx5PSJtDcAyA=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/Y6si6DPNIMM/hqdefault.jpg",
-"title": "【#FF14 #新生 】🔰完全初見🔰いまさら始めるエオルゼア生活 第14歩目 ～伝説のウマウマワインを求めて～【#参加型 】",
-"video_id": "Y6si6DPNIMM"
+"thumbnail": "https://i2.ytimg.com/vi/aeMx8VFnlMo/hqdefault.jpg",
+"title": "【#歌枠 #アニソン #ボカロ 】リクエストOK！初見さん１曲聴いていかれませんか？ #44 【#縦型配信 #shorts 】",
+"video_id": "aeMx8VFnlMo"
 },
 "lives": 580,
 "name": "Momoha*Touji Ch.爆走蛇亜 桃葉*桃爾",
 "shorts": 54,
-"subscribers": 3320,
+"subscribers": 3330,
 "videos": 18
 },
 "UC3BTvsbHvV9iQ752Ev4Vysw": {
@@ -21815,7 +21823,7 @@
 "name": "RegretfullyMine",
 "sections_at": "2026-11-15T05:00:48Z",
 "shorts": 263,
-"subscribers": 727,
+"subscribers": 728,
 "videos": 67
 },
 "UC3blKiOuxzp0cVB03FBMD-Q": {
@@ -21988,7 +21996,7 @@
 "name": "紫荊シダル【ViNET】",
 "sections_at": "2026-11-15T05:00:48Z",
 "shorts": 8,
-"subscribers": 786
+"subscribers": 787
 },
 "UC3f-97uZR79eYxafLYA_eDA": {
 "counts_at": null,
@@ -22083,9 +22091,9 @@
 "is_live": false,
 "last_live_at": "2026-11-25T14:04:08Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/kdM0aZHqdvg/hqdefault.jpg",
-"title": "10億の札束をシュレッダーにかけて億万長者になる【SHRED A BILLION】【 宵桜燐 / #Vtuber 】",
-"video_id": "kdM0aZHqdvg"
+"thumbnail": "https://i2.ytimg.com/vi/iuSHHKAqKh0/hqdefault.jpg",
+"title": "10億からちょっと増えたけどシュレッダーにかけ続ける【SHRED A BILLION】【 宵桜燐 / #Vtuber 】",
+"video_id": "iuSHHKAqKh0"
 },
 "lives": 502,
 "name": "宵桜 燐/Rin Yozakra",
@@ -22385,7 +22393,7 @@
 "name": "るの。Lv3",
 "sections_at": "2026-11-15T05:00:48Z",
 "shorts": 6,
-"subscribers": 349,
+"subscribers": 350,
 "videos": 3
 },
 "UC3kK5ebZw1_rQmNw2nxm53Q": {
@@ -23017,9 +23025,9 @@
 "icon": "https://yt3.ggpht.com/y4eazhO6z9NEEekNu1RidqyQtaOeUFcSLpMZHPkxZ2Idh4i1JIbJeZujOBXAmAXzwuN7TLOF=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/YWAPFDe5Rzo/hqdefault.jpg",
-"title": "【雑談】青森ただいまー！！お土産話ー！！東京楽しかったけど…！？！？？！【方言Vtuber/りとるん】",
-"video_id": "YWAPFDe5Rzo"
+"thumbnail": "https://i1.ytimg.com/vi/hK-TFI59jE4/hqdefault.jpg",
+"title": "【 DbD 】【 Deadbydaylight 】",
+"video_id": "hK-TFI59jE4"
 },
 "lives": 2228,
 "name": "Ritorun Ch.りとるん",
@@ -23339,9 +23347,9 @@
 "icon": "https://yt3.ggpht.com/5vZ93KA34Z5hJuJp-JPxC-GXccvDVAh50VgWPB2tvuNvPRppc_oi_cWhKsdipLSbcHLdI-Tv=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/MYMKeLCRfYY/hqdefault.jpg",
-"title": "The Soviets shooting chimps into space",
-"video_id": "MYMKeLCRfYY"
+"thumbnail": "https://i3.ytimg.com/vi/b1zbqJe7VXE/hqdefault.jpg",
+"title": "palworld @XanKusanagi",
+"video_id": "b1zbqJe7VXE"
 },
 "lives": 64,
 "name": "Ene",
@@ -23568,9 +23576,9 @@
 "first_seen": "2026-12-17T02:00:56Z",
 "icon": "https://yt3.ggpht.com/yUWl5o09bQXuCFyZTZCpELW06-wQRN7qhuYsdl3kXhETzrsfdvedYocYQqGSDYIVe1drO5_WcEk=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/u1qwM6xTK0c/hqdefault.jpg",
-"title": "【Professor Layton and the Unwound Future】Professor Leoton is back in action 🔍🎩",
-"video_id": "u1qwM6xTK0c"
+"thumbnail": "https://i4.ytimg.com/vi/3uWXffcbhZ4/hqdefault.jpg",
+"title": "【God of War: Ragnarok】The gang goes to Alfheim 🪓 First time playing!",
+"video_id": "3uWXffcbhZ4"
 },
 "lives": 639,
 "name": "Leo Lovelace",
@@ -23634,9 +23642,9 @@
 "icon": "https://yt3.ggpht.com/8ua5EOTOQdVLybtRl7ZqlRM4UGiIya29JnpUvuYvPaX5d-TKAxZ474upJNKncMULupCD_zur=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/J-tzzXsHQms/hqdefault.jpg",
+"thumbnail": "https://i3.ytimg.com/vi/reLcRjP_N0I/hqdefault.jpg",
 "title": "my last brain cell is screaming 😵‍💫 | #wewereheretomorrow #vtuber",
-"video_id": "J-tzzXsHQms"
+"video_id": "reLcRjP_N0I"
 },
 "lives": 115,
 "name": "Ryebrat",
@@ -24106,7 +24114,7 @@
 "lives": 21,
 "name": "白狐つくまる",
 "shorts": 4,
-"subscribers": 243
+"subscribers": 244
 },
 "UC48TsEIscwxQK0MsbfYCt3A": {
 "counts_at": "2026-11-27T19:00:53Z",
@@ -24200,9 +24208,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T04:07:16Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/fAyjjzzSv-g/hqdefault.jpg",
-"title": "【ぽこ あ ポケモン】❄31　先週DLC来たらしいのでちょっと遊びたい　【雪下小花】",
-"video_id": "fAyjjzzSv-g"
+"thumbnail": "https://i2.ytimg.com/vi/mbPUlzPvWMI/hqdefault.jpg",
+"title": "【MOTHER】❄4引き続き迷っていく【雪下大芽】",
+"video_id": "mbPUlzPvWMI"
 },
 "lives": 1227,
 "name": "雪下小花【麻雀雪娘VTuber】",
@@ -24309,9 +24317,9 @@
 "icon": "https://yt3.ggpht.com/acbL2iCRHeJkKMayp2bOBuvQc8j02pA1EWua2KWA5zGa3tpqptOnEhKi2cIXc7Yaw6A0Yx7hu64=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/lbJt-PWVTGg/hqdefault.jpg",
-"title": "【バグだらけ研究室】今日はまったりバグを探すのです🔍【新人VTuber】",
-"video_id": "lbJt-PWVTGg"
+"thumbnail": "https://i3.ytimg.com/vi/j_JNi6tCE7E/hqdefault.jpg",
+"title": "サムネ準備中です。でもアフリッサちゃんをお迎えしたいんです･･･‼【アークナイツ】",
+"video_id": "j_JNi6tCE7E"
 },
 "lives": 2,
 "name": "徒然スヱ子 / Tsurezure Sueko",
@@ -24643,7 +24651,7 @@
 "name": "うおた　めろ / 準備中",
 "sections_at": "2026-11-16T06:00:46Z",
 "shorts": 15,
-"subscribers": 113,
+"subscribers": 112,
 "videos": 1
 },
 "UC4EE0d64ZhcwX-wAV9UKlPA": {
@@ -24757,7 +24765,7 @@
 "name": "花咲いおり",
 "sections_at": "2026-11-07T14:12:05Z",
 "shorts": 1,
-"subscribers": 96,
+"subscribers": 95,
 "videos": 1
 },
 "UC4GV7REvG4KXdMqjhDBFBGg": {
@@ -24989,7 +24997,7 @@
 "lives": 162,
 "name": "Neneko Sensei",
 "shorts": 79,
-"subscribers": 337,
+"subscribers": 338,
 "videos": 35
 },
 "UC4LzCxcBhJwczY7PBtuOlFA": {
@@ -25229,7 +25237,7 @@
 "lives": 961,
 "name": "おりさやちゃんねる / ORISAYA Ch.",
 "shorts": 177,
-"subscribers": 3710,
+"subscribers": 3720,
 "videos": 40
 },
 "UC4RESMAlv6lQGemPYpZM-KQ": {
@@ -26294,9 +26302,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T05:31:52Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/ujmpZpHHGgw/hqdefault.jpg",
-"title": "【作業雑談/ゲリラ】初見さんも大歓迎！見つけたらレア！【新人Vtuber/桜狐フェネ】",
-"video_id": "ujmpZpHHGgw"
+"thumbnail": "https://i3.ytimg.com/vi/2tOMDGJQ5HQ/hqdefault.jpg",
+"title": "【雑談/RTA】初見さん大歓迎！助けて！2時間で出身地で47都道府県集めチャレンジ！【新人Vtuber/桜狐フェネ】",
+"video_id": "2tOMDGJQ5HQ"
 },
 "lives": 856,
 "name": "桜狐フェネ",
@@ -26957,9 +26965,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T22:31:25Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/Gc9irjAIH6o/hqdefault.jpg",
-"title": "【歌枠】皆が今日も元気でいられますように！【#Vtuber / 人潟るけ】",
-"video_id": "Gc9irjAIH6o"
+"thumbnail": "https://i1.ytimg.com/vi/LK3l1096rWY/hqdefault.jpg",
+"title": "【作業配信】画像作ったり企画考えたりする【#Vtuber / 人潟るけ】",
+"video_id": "LK3l1096rWY"
 },
 "lives": 27,
 "name": "人潟るけちゃんねる",
@@ -27220,7 +27228,7 @@
 "lives": 34,
 "name": "夜酔宮らぱん",
 "shorts": 9,
-"subscribers": 671,
+"subscribers": 672,
 "videos": 1
 },
 "UC4qEM4h9vVEsZrf6E49T3Jg": {
@@ -27934,9 +27942,9 @@
 "first_seen": "2026-12-17T04:00:35Z",
 "icon": "https://yt3.ggpht.com/8AHsO3M2QVaLHJqIMcW43_Ye_aF5nwfKUUH8wg4KrE4ob8KdKf788njeYCGwEP4mumpdxXvsVAY=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/9RK6jaJVbNQ/hqdefault.jpg",
-"title": "【與鈴偷薪⋆｡·♡】EP02. 陪你們工作的鈴來學習AE會不會變成接案達人，但之後太無聊所以不知道在幹嘛🎐│ Ms.林鈴 #工作台 #初見歡迎 #降落歡迎",
-"video_id": "9RK6jaJVbNQ"
+"thumbnail": "https://i1.ytimg.com/vi/05GD3YVmiP4/hqdefault.jpg",
+"title": "【與鈴遊戲⋆｡·❀】節奏醫生，不知道可以玩到多少劇情呢？節奏遊戲應該是不會失敗的吧🎐│ Ms.林鈴 #Vtuber #節奏醫生",
+"video_id": "05GD3YVmiP4"
 },
 "lives": 71,
 "name": "Ms.林鈴 Ch.",
@@ -28020,7 +28028,7 @@
 },
 "UC5-Fkoy5PiCOg--KgxFgs7A": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-11T18:00:51Z",
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "done": [
 "tewr0aPjA-M",
 "VxbcXn97Z9I",
@@ -28100,7 +28108,7 @@
 "lives": 68,
 "name": "星存なのか",
 "shorts": 70,
-"subscribers": 3560,
+"subscribers": 3570,
 "videos": 2
 },
 "UC516T2Gecu9kZG01yuRKTnA": {
@@ -29071,9 +29079,9 @@
 "first_seen": "2026-12-14T17:00:57Z",
 "icon": "https://yt3.ggpht.com/jn7couDs4lIEMxNwoUAmrBsWEO3x_Uo7V_oiCDMBRZj0pS1DGx_zYp9NUCqtOiGQl5ZgBil7=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/dRYYhcwXMVs/hqdefault.jpg",
-"title": "It's collab day ! lil crime times",
-"video_id": "dRYYhcwXMVs"
+"thumbnail": "https://i1.ytimg.com/vi/pVFiXWSPMrw/hqdefault.jpg",
+"title": "Balls 2 Electric Boogaloo【The playrooms】",
+"video_id": "pVFiXWSPMrw"
 },
 "lives": 700,
 "name": "MoonmeadowV",
@@ -29229,9 +29237,9 @@
 "icon": "https://yt3.ggpht.com/HdAjV99kXDEkGH8DtjzaXbz-HTi1d476CL92TM2rl5iQR1S1x_J1YULBcK-vDgLavSCSysm_=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/NXwj6XpDsyg/hqdefault.jpg",
-"title": "【作業配信】音量設定一緒に手伝ってくれないか？【クルル・オルティ/Re//Nilnis】",
-"video_id": "NXwj6XpDsyg"
+"thumbnail": "https://i1.ytimg.com/vi/LZBoogBKBBs/hqdefault.jpg",
+"title": "【PUKEY GODDESS SHOT TRICK】宇宙人 vs 悪魔の飲み【クルル・オルティ/Re//Nilnis】※ネタバレ注意",
+"video_id": "LZBoogBKBBs"
 },
 "lives": 1,
 "name": "クルル・オルティ / Krul Orti",
@@ -29951,9 +29959,9 @@
 "is_live": false,
 "last_live_at": "2026-11-15T20:35:50Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/G72Lf2hYnt8/hqdefault.jpg",
-"title": "【#白銀の城】遂にリリース❕どんな出逢いがまってるんだ、、❕ #vtuber  #新人vtuber #織原あむ",
-"video_id": "G72Lf2hYnt8"
+"thumbnail": "https://i2.ytimg.com/vi/ITMOuBq0mNA/hqdefault.jpg",
+"title": "【#白銀の城】ストーリー攻略❕謎解き要素がたのしすぎる〜❕❕ #vtuber  #新人vtuber #織原あむ",
+"video_id": "ITMOuBq0mNA"
 },
 "lives": 27,
 "name": "織原あむ",
@@ -30157,7 +30165,7 @@
 },
 "name": "最甘ほぷる / Moama Hopuru",
 "shorts": 2,
-"subscribers": 22
+"subscribers": 23
 },
 "UC5SSy3julTJHzmExQJjLUkw": {
 "counts_at": "2026-11-12T11:00:55Z",
@@ -30323,9 +30331,9 @@
 "first_seen": "2026-12-17T06:00:44Z",
 "icon": "https://yt3.ggpht.com/9dJA3Lk1XOOfVOq_5R_lqEKRtu9J5bOsBGW82TaeDqgopaCXKOar2q4haJDxaw7aQ-uLGkdWwQ=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/x1v_Mu7oaFw/hqdefault.jpg",
-"title": "【YouR’sCraft season1 多世界開拓記】空島とか【#20-2】",
-"video_id": "x1v_Mu7oaFw"
+"thumbnail": "https://i1.ytimg.com/vi/Hx0M98WpQTI/hqdefault.jpg",
+"title": "【YouR’sCraft season1 多世界開拓記】チルく探索でも【#21】",
+"video_id": "Hx0M98WpQTI"
 },
 "lives": 518,
 "name": "曇ひより🐺☁️Hiyori Kumori",
@@ -31485,9 +31493,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T05:04:05Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/4VBgOyz_tdM/hqdefault.jpg",
-"title": "【スト6】12月17日ジュリの調整がアツい！#shorts",
-"video_id": "4VBgOyz_tdM"
+"thumbnail": "https://i3.ytimg.com/vi/rRU4czfbSBI/hqdefault.jpg",
+"title": "【スト6】アプデ後ジュリちゃん少しさわってみる 短めに#20",
+"video_id": "rRU4czfbSBI"
 },
 "lives": 54,
 "name": "カナメの遊び場",
@@ -31762,9 +31770,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T10:07:01Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/Zy0g-aweTIw/hqdefault.jpg",
-"title": "スト6：C.ヴァイパーが使いたい【縦】 #女性vtuber #ヴァイパー #スト6",
-"video_id": "Zy0g-aweTIw"
+"thumbnail": "https://i1.ytimg.com/vi/4XWg-Ee_Crc/hqdefault.jpg",
+"title": "雑談：木曜の夜、お仕事お疲れさま🌸ゆっくり話そう【女性VTuber】",
+"video_id": "4XWg-Ee_Crc"
 },
 "lives": 788,
 "name": "La.キリコネクト@c.ヴァイパー",
@@ -32400,7 +32408,7 @@
 "is_live": false,
 "latest": {
 "thumbnail": "https://i3.ytimg.com/vi/jAqTOpgCxEE/hqdefault.jpg",
-"title": "【#開かない。ランドリー】いいから早く開けて【#実況】#ホラゲー  #ホラーゲーム実況プレイ",
+"title": "【#開かない。ランドリー】いいから早く開けて【#実況】#ホラゲー  #ホラーゲーム実況プレイ ",
 "video_id": "jAqTOpgCxEE"
 },
 "lives": 95,
@@ -32472,9 +32480,9 @@
 "is_live": false,
 "last_live_at": "2026-11-28T06:20:56Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/VY5YQC-Vvmw/hqdefault.jpg",
-"title": "【3周年ありがとう】初見さんを捕まえたい　#新人vtuber 　＃vtuber　＃雑談",
-"video_id": "VY5YQC-Vvmw"
+"thumbnail": "https://i1.ytimg.com/vi/XrJSuMsGskY/hqdefault.jpg",
+"title": "【ハイエルフと過ごそう】　作業雑談　#新人vtuber 　＃vtuber　＃雑談",
+"video_id": "XrJSuMsGskY"
 },
 "lives": 216,
 "name": "蒼瞳のクローディア",
@@ -33055,7 +33063,7 @@
 "name": "セリス・アルテア / Seris Altea",
 "sections_at": "2026-11-07T14:12:05Z",
 "shorts": 16,
-"subscribers": 461,
+"subscribers": 462,
 "videos": 0
 },
 "UC66CcHMYgRSl8iCSEKY9zbw": {
@@ -33750,7 +33758,7 @@
 "lives": 321,
 "name": "月実いのり / Tukimi Inori-ch",
 "shorts": 33,
-"subscribers": 3930,
+"subscribers": 3940,
 "videos": 1
 },
 "UC6GA6v-dHS1ukG_lZWSaKSQ": {
@@ -34282,7 +34290,7 @@
 "lives": 121,
 "name": "つきのけ。",
 "shorts": 81,
-"subscribers": 533,
+"subscribers": 534,
 "videos": 10
 },
 "UC6M1uINEfxgcu7pyRVuAoMg": {
@@ -34315,9 +34323,9 @@
 "icon": "https://yt3.ggpht.com/5kxXwIg9jr5IpdCAZJCaCLH4OeDjHkqGLdsB06B-x9HcS4Uahhe178AFdeMWMRX7gGquRx8mCQ=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/CSsrbVOpTaE/hqdefault.jpg",
-"title": "【 #雑談 】無料！？OBSでニュース風やお知らせ風演出で配信のクオリティを上げてみよう【 #vtuber 】",
-"video_id": "CSsrbVOpTaE"
+"thumbnail": "https://i1.ytimg.com/vi/x0OQl7he7mg/hqdefault.jpg",
+"title": "【あつまれどうぶつの森 】まったりリスナーと雑談しながら川を渡る術を手に入れる【 #vtuber 】",
+"video_id": "x0OQl7he7mg"
 },
 "lives": 473,
 "name": "鍔匠-Takumi Tsuba-",
@@ -35093,7 +35101,7 @@
 "lives": 134,
 "name": "華吹 慶/Kabuki Kei",
 "shorts": 6,
-"subscribers": 312,
+"subscribers": 313,
 "via": "snowball"
 },
 "UC6WFKwYptsxVue56Lx218vg": {
@@ -35482,9 +35490,9 @@
 "first_seen": "2026-12-14T05:00:47Z",
 "icon": "https://yt3.ggpht.com/Y_lFQhporVSts2eJGfP5Cu5y-JaM7njuQg3_PGcHsHZX2RKObp2iRAeElkFH9R1R5XVqSC_4Sw=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/WWEq88vHFpk/hqdefault.jpg",
-"title": "【P5T】ペルソナ５の続編、ペルソナ5 タクティカを初見プレイ！その１【花守乃亜/Vtuber】",
-"video_id": "WWEq88vHFpk"
+"thumbnail": "https://i2.ytimg.com/vi/Il9sKDQ_qqY/hqdefault.jpg",
+"title": "【P5T】ペルソナ５の続編、ペルソナ5 タクティカを初見プレイ！その２【花守乃亜/Vtuber】",
+"video_id": "Il9sKDQ_qqY"
 },
 "lives": 3144,
 "name": "花守乃亜(Hanamori Noa)",
@@ -36392,9 +36400,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T16:09:47Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/5PSO84nlZiA/hqdefault.jpg",
-"title": "【魔獸世界：永恆】又是新的CD再推一次奧妮克西亞 🎀魔法少女花咲🎀",
-"video_id": "5PSO84nlZiA"
+"thumbnail": "https://i3.ytimg.com/vi/bvWS5V2Pyq0/hqdefault.jpg",
+"title": "【歌】來測試新的酷東西｜歌枠｜Singing Stream🎀魔法少女花咲🎀",
+"video_id": "bvWS5V2Pyq0"
 },
 "lives": 822,
 "name": "HanaSaki ch. 花咲",
@@ -37532,9 +37540,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T13:07:20Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/nlRdG7BDdF4/hqdefault.jpg",
-"title": "【 #runefactory5  】#3 プレイ2700時間の農奴がいくリグバース生活【 #Vtuber 】#雑談",
-"video_id": "nlRdG7BDdF4"
+"thumbnail": "https://i1.ytimg.com/vi/HhMLMzMpbk4/hqdefault.jpg",
+"title": "【 #runefactory5  】#4 プレイ2700時間の農奴がいくリグバース生活【 #Vtuber 】#雑談",
+"video_id": "HhMLMzMpbk4"
 },
 "lives": 623,
 "name": "べるこCh. / Beruko Ch.",
@@ -37588,7 +37596,7 @@
 "lives": 717,
 "name": "never0200",
 "shorts": 251,
-"subscribers": 717,
+"subscribers": 716,
 "via": "snowball",
 "videos": 39
 },
@@ -37778,7 +37786,7 @@
 "lives": 78,
 "name": "飛成つぐみ",
 "shorts": 7,
-"subscribers": 9640,
+"subscribers": 9650,
 "videos": 45
 },
 "UC70ODVoyhrviRvIokp3s9wQ": {
@@ -38219,7 +38227,7 @@
 "lives": 41,
 "name": "稲玻こめこ",
 "shorts": 2,
-"subscribers": 265,
+"subscribers": 266,
 "via": "snowball",
 "videos": 12
 },
@@ -38288,9 +38296,9 @@
 "icon": "https://yt3.ggpht.com/WF03s7QLi_0k4Xw1YdjseKe0p1vy2bHWNppIgi1lwGEbeGDSnKOswkzRlD2deWyUdZZOUG4CPA=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/zmTYXeje3IQ/hqdefault.jpg",
-"title": "【FINAL FANTASY XIV】朝活でエオルゼア救済　紅蓮編　＃１３【VTuber/ラクシュミ】",
-"video_id": "zmTYXeje3IQ"
+"thumbnail": "https://i4.ytimg.com/vi/osZe2FoSHL0/hqdefault.jpg",
+"title": "【FINAL FANTASY XIV】リーパー楽しすぎるのですが　紅蓮編　＃１２【VTuber/ラクシュミ】",
+"video_id": "osZe2FoSHL0"
 },
 "lives": 181,
 "name": "ラクシュミ",
@@ -38463,9 +38471,9 @@
 "is_live": false,
 "last_live_at": "2026-12-11T01:01:37Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/w8GOnvxSBF0/hqdefault.jpg",
-"title": "【FF14┃朝活】紅蓮編4.5┃遂に紅蓮編4.5突入！魂の行方は一体！？【 ファイナルファンタジー14 /  和夜カイ / 個人VTuber / ネタバレ禁止 】",
-"video_id": "w8GOnvxSBF0"
+"thumbnail": "https://i3.ytimg.com/vi/z_AWyX7bfPw/hqdefault.jpg",
+"title": "【FF14┃朝活】紅蓮編4.5┃続きが気になりすぎる！！【 ファイナルファンタジー14 /  和夜カイ / 個人VTuber / ネタバレ禁止 】",
+"video_id": "z_AWyX7bfPw"
 },
 "lives": 1889,
 "name": "和夜カイ / Nagoya Kai",
@@ -40277,7 +40285,7 @@
 "lives": 1459,
 "name": "333 -サンケタ-",
 "shorts": 200,
-"subscribers": 2770,
+"subscribers": 2780,
 "via": "snowball",
 "videos": 110
 },
@@ -41127,9 +41135,9 @@
 "is_live": false,
 "last_live_at": "2026-11-24T04:23:47Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/rECDjvUAJzU/hqdefault.jpg",
-"title": "【#プチプラネット】雪見シーズンってなに？【Vtuber/がちょ】",
-"video_id": "rECDjvUAJzU"
+"thumbnail": "https://i1.ytimg.com/vi/0k73QFZYZeI/hqdefault.jpg",
+"title": "【#雑談】さっむ【Vtuber/がちょ】",
+"video_id": "0k73QFZYZeI"
 },
 "lives": 139,
 "name": "がちょ",
@@ -42131,7 +42139,7 @@
 "lives": 150,
 "name": "ろーりん ローリエ・フェンプニル",
 "shorts": 54,
-"subscribers": 442,
+"subscribers": 441,
 "videos": 19
 },
 "UC84WqWN6hwXaewk2eA-Roig": {
@@ -42492,9 +42500,9 @@
 "icon": "https://yt3.ggpht.com/B2bVoxntfm7Ws9NHX0ZSEcqP6AI7gbWuECbhqjbkCzBQbRSESXqWuJJeiUN_1JvJJc8cdd_DOQ=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/n8jWAr5zWgs/hqdefault.jpg",
+"thumbnail": "https://i2.ytimg.com/vi/Yoo9qI8fJnA/hqdefault.jpg",
 "title": "孤独なおじさんソロランク【apex/エーペックス】#shorts  ⁠#ソロランク#apex  #祝おたち",
-"video_id": "n8jWAr5zWgs"
+"video_id": "Yoo9qI8fJnA"
 },
 "lives": 1167,
 "name": "祝おたち",
@@ -43081,7 +43089,7 @@
 "lives": 2,
 "name": "ちまとろ。",
 "shorts": 11,
-"subscribers": 256,
+"subscribers": 257,
 "via": "snowball"
 },
 "UC8L07dTOhR4-uOXTbIDWEnQ": {
@@ -43986,9 +43994,9 @@
 "is_live": false,
 "last_live_at": "2026-12-12T04:45:47Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/4uuEqtGJH2o/hqdefault.jpg",
+"thumbnail": "https://i1.ytimg.com/vi/DwDCmibEoFE/hqdefault.jpg",
 "title": "【テイルズオブアライズ】テイルズ制覇目指した俺の旅路の最後【黒陽ルカ/ハスキーV/朝昼活配信】",
-"video_id": "4uuEqtGJH2o"
+"video_id": "DwDCmibEoFE"
 },
 "lives": 430,
 "name": "黒陽ルカ",
@@ -44070,9 +44078,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T12:38:03Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/tm3BxPPSrXI/hqdefault.jpg",
-"title": "【見るラジオ】崖っぷち3人組VアイドルCottonCandyのうちかわ塾！！#60📻✨【#CottonCandy#vtuber 】",
-"video_id": "tm3BxPPSrXI"
+"thumbnail": "https://i3.ytimg.com/vi/rl_E4NICkHU/hqdefault.jpg",
+"title": "【 恐応研式 恐怖診断 】 怖がりだけど診断を受けることにしました【 CottonCandy / 姫宮ばる 】",
+"video_id": "rl_E4NICkHU"
 },
 "lives": 533,
 "name": "CottonCandy@3人組アイドルVTuber",
@@ -48172,9 +48180,9 @@
 "icon": "https://yt3.ggpht.com/_TaXR7xWSdAZzVlYAtSP9P4YKzEBF2q4xzzD-TRVvaQ5EFKquPfW72KuTCDkpk0j8COBpMCBww=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/fhzRSJ3nAAs/hqdefault.jpg",
-"title": "🍀フォートナイト🍀久方ぶりのフォトナ🍀よかったらゆっくりしていってにゃあ🍀初見さん常連さん大歓迎🍀",
-"video_id": "fhzRSJ3nAAs"
+"thumbnail": "https://i2.ytimg.com/vi/9F6vqvrhi-Q/hqdefault.jpg",
+"title": "🍀VALORANT参加型🍀久々だね🍀よかったらゆっくりしていってにゃあ🍀初見さん常連さん大歓迎🍀",
+"video_id": "9F6vqvrhi-Q"
 },
 "lives": 811,
 "name": "翠葉 クロバ🐈🍀",
@@ -48355,9 +48363,9 @@
 "is_live": false,
 "last_live_at": "2026-11-28T06:07:19Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/B3T9CIcdb3M/hqdefault.jpg",
-"title": "【６時からの蒼真帝国朝活】　#vtuber #おはようvtuber  #雑談  #VTuber配信  #初見さん大歓迎",
-"video_id": "B3T9CIcdb3M"
+"thumbnail": "https://i2.ytimg.com/vi/EIyU-fmhSLo/hqdefault.jpg",
+"title": "【FF10】感動してみんなで泣くファイナルファンタジーX (最終回)#vtuber  #ゲーム配信  #ff10   #ファイナルファンタジー",
+"video_id": "EIyU-fmhSLo"
 },
 "lives": 752,
 "name": "碧井蒼真",
@@ -48439,7 +48447,7 @@
 "lives": 509,
 "name": "西園寺ノエ / Saionzi Noe",
 "shorts": 34,
-"subscribers": 1610,
+"subscribers": 1620,
 "videos": 155
 },
 "UC9Xcc7xCOGm1fMc8XjrLrzg": {
@@ -48813,9 +48821,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T05:26:15Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/9lft3YM2IJs/hqdefault.jpg",
-"title": "冬だしヒロイン歌ってみた‎🤍【白咲べあ】 #vtuber #新人vtuber #shorts #歌ってみた",
-"video_id": "9lft3YM2IJs"
+"thumbnail": "https://i3.ytimg.com/vi/f5i73V7jJ-g/hqdefault.jpg",
+"title": "【歌枠雑談】みんなにこんにちは言いたい！歌枠！【ときめきキャンバス/白咲べあ】",
+"video_id": "f5i73V7jJ-g"
 },
 "lives": 16,
 "name": "白咲べあ",
@@ -49019,9 +49027,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T13:14:07Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/ypYCgPO5SoY/hqdefault.jpg",
-"title": "【#robrun】 DAY7『声だけ一級品 』ザ　ラスト！",
-"video_id": "ypYCgPO5SoY"
+"thumbnail": "https://i1.ytimg.com/vi/dDqPLuUdNZ4/hqdefault.jpg",
+"title": "【#雑談 】初見さんココ！ ZA TU　声だけ一級  　#shorts #shortsfeed #freetalk",
+"video_id": "dDqPLuUdNZ4"
 },
 "lives": 499,
 "name": "Alpha【声だけ1級品】@新人VTuber",
@@ -49142,9 +49150,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T12:31:11Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/_5KCyKKp05M/hqdefault.jpg",
-"title": "【競馬同時視聴＆予想】ホワイトクリスマス賞 2026 ❄芦毛だけが出走するレースが可愛いいいいいいいい【 鳩乃はろん / #新人VTuber】",
-"video_id": "_5KCyKKp05M"
+"thumbnail": "https://i2.ytimg.com/vi/qhrYYrI-SQo/hqdefault.jpg",
+"title": "【ハトダッシュ】鳩がひたすら爆走ババアが飛行する謎のゲームをやるぽ！【 鳩乃はろん / #新人VTuber】",
+"video_id": "qhrYYrI-SQo"
 },
 "lives": 197,
 "name": "鳩乃はろん / Hatono Haron / 新人VTuber",
@@ -49354,7 +49362,7 @@
 "name": "朧夜そな / Oboroyo Sona",
 "sections_at": "2026-11-07T14:12:05Z",
 "shorts": 30,
-"subscribers": 634,
+"subscribers": 632,
 "videos": 3
 },
 "UC9g9PV2zWxLvtIVCvnso56Q": {
@@ -49892,9 +49900,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T14:22:03Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/26N9y2ttbu8/hqdefault.jpg",
-"title": "30分だけ! #寝起き",
-"video_id": "26N9y2ttbu8"
+"thumbnail": "https://i1.ytimg.com/vi/TimWo1vDAog/hqdefault.jpg",
+"title": "今日で鉄拳王目指します!!  Miary Zo Rank【初見大歓迎!!】",
+"video_id": "TimWo1vDAog"
 },
 "lives": 522,
 "name": "夜凪 るか",
@@ -50078,7 +50086,7 @@
 },
 "UC9txvPVNe7Nuwylpa8YptVQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-11T18:00:51Z",
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "done": [
 "WlEc9vJm_L8",
 "-T-LBFZlNpU",
@@ -50447,9 +50455,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T22:04:53Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/Q20GhEiPutA/hqdefault.jpg",
-"title": "【24/7 LIVE ENG/JPN｜12/18(金)】下界の人間を優雅に観察する完全ローカル自律AI「かむちゃん」お嬢様ラウンジ & 作業用BGM【Local LLM VTuber】",
-"video_id": "Q20GhEiPutA"
+"thumbnail": "https://i1.ytimg.com/vi/8L-mBQEUPWM/hqdefault.jpg",
+"title": "【24/7 LIVE ENG/JPN｜12/17(木)】迷える人間の相手をする完全ローカル自律AI「かむちゃん」同時翻訳 & お嬢様ラウンジ【Local LLM VTuber】",
+"video_id": "8L-mBQEUPWM"
 },
 "lives": 53,
 "name": "かむちゃん / Cognitive Debugger",
@@ -51171,9 +51179,9 @@
 "icon": "https://yt3.ggpht.com/1huADsioLnIMhqQnpRcz3qZehD73C3PmNkw_L5d8KXs8XB5wpzAbvaEBlmtQiU2jIaTTUW6g7Q=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/AFuhUuhh8pA/hqdefault.jpg",
-"title": "【MOBILE LEGENDS】Mabar Gratis /VIP Hari Badak Sedunia Vtuber ID W Agista W Klinsen",
-"video_id": "AFuhUuhh8pA"
+"thumbnail": "https://i3.ytimg.com/vi/6UNY8075bLE/hqdefault.jpg",
+"title": "【MOBILE LEGENDS】Mabar Gratis /VIP Hari Badak Sedunia Vtuber ID",
+"video_id": "6UNY8075bLE"
 },
 "lives": 877,
 "name": "RISG GAMING",
@@ -51736,7 +51744,7 @@
 "lives": 33,
 "name": "Hina Imada 今田ひな VTuber行動科学独立研究者",
 "shorts": 122,
-"subscribers": 421,
+"subscribers": 422,
 "videos": 30
 },
 "UCACn3AyDIGMuxnQsTtn81ug": {
@@ -53367,7 +53375,7 @@
 "lives": 31,
 "name": "ガレット",
 "shorts": 9,
-"subscribers": 173,
+"subscribers": 175,
 "videos": 2
 },
 "UCAffbrVu-zWtvUxkbRuOO1Q": {
@@ -53868,7 +53876,7 @@
 "lives": 116,
 "name": "バニラ・オルソドクシア",
 "shorts": 3,
-"subscribers": 754,
+"subscribers": 753,
 "videos": 2
 },
 "UCAoKkBp0Qj0xW0NEOp7G4hw": {
@@ -54169,7 +54177,7 @@
 },
 "lives": 1283,
 "name": "とよぴーGames",
-"subscribers": 6980,
+"subscribers": 6990,
 "via": "snowball",
 "videos": 4
 },
@@ -54632,9 +54640,9 @@
 "icon": "https://yt3.ggpht.com/ljx85vyRih3qyZtt0rFfEn9PZ8d7lorJzFQb4aVcCDyzUox3sitmixOvCsQuxWALNAzsrbYHSQ=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/JKf-p0nDboM/hqdefault.jpg",
-"title": "【第五人格】今日も今日とて…！",
-"video_id": "JKf-p0nDboM"
+"thumbnail": "https://i4.ytimg.com/vi/Gcmt9Jawtes/hqdefault.jpg",
+"title": "【第五人格】みんな体調に気を付けてさん！",
+"video_id": "Gcmt9Jawtes"
 },
 "lives": 94,
 "name": "澪咲りずむ",
@@ -55627,9 +55635,9 @@
 "is_live": false,
 "last_live_at": "2026-11-26T16:21:51Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/2gT8EHVOQbU/hqdefault.jpg",
-"title": "【OF THE WORLD #2】失憶主角拯救世界？💖UT/DR系列繪師Temmie新作【灯里クリオ feat. Enn】 #HKVtuber #AkariCleo",
-"video_id": "2gT8EHVOQbU"
+"thumbnail": "https://i4.ytimg.com/vi/7mG33Mvmxug/hqdefault.jpg",
+"title": "【RG34🍡Enn x Cleo】商品介紹🌸送禮須知【灯里クリオ + @EnnSingsCh 】#HKVtuber #RG34 #AkariCleo",
+"video_id": "7mG33Mvmxug"
 },
 "lives": 331,
 "name": "Akari Cleo Ch. ♥️ 灯里クリオ【HKVtuber】",
@@ -56233,7 +56241,7 @@
 },
 "name": "気合田真世美",
 "shorts": 7,
-"subscribers": 7,
+"subscribers": 8,
 "videos": 9
 },
 "UCBRZxvHq0AYG0XYAfilTEpA": {
@@ -56709,7 +56717,7 @@
 "lives": 98,
 "name": "ほだくん🤧2.5次元Vtuber",
 "shorts": 47,
-"subscribers": 449,
+"subscribers": 448,
 "via": "snowball",
 "videos": 5
 },
@@ -56909,14 +56917,14 @@
 "is_live": false,
 "last_live_at": "2026-11-28T05:51:50Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/7THG60sw-bQ/hqdefault.jpg",
-"title": "リスナーのオジたちはたまたま出たダジャレにも反応せざるを得ない生き物なんだ【煌咲ベル】#新人vtuber #Vsinger #切り抜き",
-"video_id": "7THG60sw-bQ"
+"thumbnail": "https://i1.ytimg.com/vi/H1ORxuV3-PE/hqdefault.jpg",
+"title": "【#雑談】あと4人でチャンネル登録者800人だ！！！初見さん大歓迎！【#歌枠 #新人Vtuber】",
+"video_id": "H1ORxuV3-PE"
 },
 "lives": 88,
 "name": "煌咲ベル - Kisaki Belle",
 "shorts": 43,
-"subscribers": 796,
+"subscribers": 800,
 "videos": 2
 },
 "UCBZhRhyXQSgFy5UZSiJ9jhA": {
@@ -58174,7 +58182,7 @@
 "lives": 114,
 "name": "💛AiSuPix・亜衣川すすっこ💛",
 "shorts": 24,
-"subscribers": 101,
+"subscribers": 103,
 "videos": 3
 },
 "UCBroSxsBtYWhdnxOCQyYt9g": {
@@ -59015,7 +59023,7 @@
 "name": "文月ことね📘🌙",
 "sections_at": "2026-11-07T14:12:05Z",
 "shorts": 17,
-"subscribers": 724,
+"subscribers": 728,
 "videos": 3
 },
 "UCC2DW-SHzabnqVSeRDSiBvg": {
@@ -60150,7 +60158,7 @@
 "lives": 40,
 "name": "せれうすゲームチャンネル",
 "shorts": 24,
-"subscribers": 9260,
+"subscribers": 9270,
 "videos": 6
 },
 "UCCCl9iDRWCYtTTVm7T0diMA": {
@@ -60211,7 +60219,7 @@
 },
 "UCCDq8PdTRzfCot4TQbDFREA": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-11T18:00:51Z",
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "done": [
 "nJ3qo8yt1HE",
 "n3-fiVxskI4"
@@ -61146,7 +61154,7 @@
 "lives": 34,
 "name": "鈴姫ころん / Suzuhime Coron",
 "shorts": 9,
-"subscribers": 258,
+"subscribers": 257,
 "videos": 1
 },
 "UCCPrt8Ypgg9v3rwXdxdrpsw": {
@@ -62096,9 +62104,9 @@
 "is_live": false,
 "last_live_at": "2026-11-15T14:11:30Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/jWxSKizj4-c/hqdefault.jpg",
-"title": "【トリッカル】次元の衝突攻略配信！憂鬱有利次元久々だ～！！18段階くらいから！✊【アトリエぺてねこ】",
-"video_id": "jWxSKizj4-c"
+"thumbnail": "https://i1.ytimg.com/vi/pmvIbZ2Cvho/hqdefault.jpg",
+"title": "【ProjectWinterコラボ】雪山人狼初見！！果たして脱出することはできるのか……！！【アトリエぺてねこ】",
+"video_id": "pmvIbZ2Cvho"
 },
 "lives": 352,
 "name": "しろねーーこ【アトリエぺてねこ】",
@@ -63910,9 +63918,9 @@
 "icon": "https://yt3.ggpht.com/mggk6sx-9mPRl7ulF3V6dHwhVo_9ET3RCGGrrX0NCjPNRYSf3taqhqkHz_Ure9Uxt8OwHn5JZw=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/aQFlN5prmjg/hqdefault.jpg",
-"title": "プラモ好き個人VTuberの積みプラ事情　#vtuber #みりゃち #ガンプラ女子 #個人vtuber",
-"video_id": "aQFlN5prmjg"
+"thumbnail": "https://i1.ytimg.com/vi/0DpCLqgiPiE/hqdefault.jpg",
+"title": "【雑談】小さな個人Vを見つけてくれませんか…！【#個人vtuber  / #みりゃち #みりゃいぶ 】",
+"video_id": "0DpCLqgiPiE"
 },
 "lives": 473,
 "name": "みりゃち‪🎀⚡︎",
@@ -64221,9 +64229,9 @@
 "is_live": false,
 "last_live_at": "2026-11-14T13:24:46Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/RSJBP61r0ig/hqdefault.jpg",
-"title": "【プチプラネット】みんなでまったり過ごそう🌸　【＃新人Vtuber/むにきち】",
-"video_id": "RSJBP61r0ig"
+"thumbnail": "https://i1.ytimg.com/vi/dlLepyeGrus/hqdefault.jpg",
+"title": "【雀魂】参加型　おいらに脱がされてかない？【＃新人Vtuber/むにきち】",
+"video_id": "dlLepyeGrus"
 },
 "lives": 263,
 "name": "むにきち",
@@ -64405,7 +64413,7 @@
 "lives": 319,
 "name": "やなち / Yanachi",
 "shorts": 17,
-"subscribers": 1400,
+"subscribers": 1410,
 "videos": 164
 },
 "UCD9IXLD8Qr2psaSJ9atQq6A": {
@@ -66000,9 +66008,9 @@
 "is_live": false,
 "last_live_at": "2026-12-11T16:10:04Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/wI4-aE-w1-Q/hqdefault.jpg",
-"title": "【ASMR/広告なし】安眠確定♡ごっそり耳かきでたっぷり癒される♡【Ear Cleaning/Binaural】",
-"video_id": "wI4-aE-w1-Q"
+"thumbnail": "https://i2.ytimg.com/vi/mzDKROGAHwM/hqdefault.jpg",
+"title": "【完全初見/FF5】ファイナルファンタジーV、なんかすごそうなダンジョン攻略！#13※ネタバレ注意【若魔雲ふわり/にゃんたじあ！】",
+"video_id": "mzDKROGAHwM"
 },
 "lives": 1231,
 "name": "若魔雲ふわり",
@@ -68187,9 +68195,9 @@
 "is_live": false,
 "last_live_at": "2026-11-15T16:25:30Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/1DhZ8Q7SKns/hqdefault.jpg",
-"title": "【参加型】OW初心者だから優しくして！助けて！",
-"video_id": "1DhZ8Q7SKns"
+"thumbnail": "https://i2.ytimg.com/vi/YVR8mCi6Xsg/hqdefault.jpg",
+"title": "おはまふゆ～。少しだけ朝ののんびり雑談（テスト配信）",
+"video_id": "YVR8mCi6Xsg"
 },
 "lives": 31,
 "name": "星宮 まふゆ",
@@ -68243,9 +68251,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T15:12:42Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/OKJytyq8GUI/hqdefault.jpg",
+"thumbnail": "https://i4.ytimg.com/vi/K-jvdyHbVG4/hqdefault.jpg",
 "title": "【#モンハンワイルズ】ぼっち・ざ・ハンター　ただいま！！禁足地【#個人勢Vtuber】",
-"video_id": "OKJytyq8GUI"
+"video_id": "K-jvdyHbVG4"
 },
 "lives": 1017,
 "name": "Rei　-Reiチャンネル-",
@@ -68280,9 +68288,9 @@
 "is_live": false,
 "last_live_at": "2026-12-11T12:25:58Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/aSMGRAa7qlg/hqdefault.jpg",
+"thumbnail": "https://i2.ytimg.com/vi/YwIoyr0f2Ow/hqdefault.jpg",
 "title": "【#原神 】雑談がメインでやる【#vtuber 】",
-"video_id": "aSMGRAa7qlg"
+"video_id": "YwIoyr0f2Ow"
 },
 "lives": 852,
 "name": "cotone -ことね-",
@@ -68762,9 +68770,9 @@
 "is_live": false,
 "last_live_at": "2026-11-12T13:34:25Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/MqX2cmeFR3U/hqdefault.jpg",
-"title": "【雑談】アーカイブはメンバー限定公開予定【VTuber】【#ヴェロ・ティール】",
-"video_id": "MqX2cmeFR3U"
+"thumbnail": "https://i1.ytimg.com/vi/t9rmqfIdE9E/hqdefault.jpg",
+"title": "【解説】テトリスでまさかのサイバー防御！？｜AIによる攻撃を妨害する実験と防御側が抱える課題【LIVE #168】【VTuber】",
+"video_id": "t9rmqfIdE9E"
 },
 "lives": 372,
 "name": "ヴェロ・ティール / VELOTEAL - InfoSec × Visual Kei -",
@@ -69103,7 +69111,7 @@
 "lives": 217,
 "name": "あぽてらす",
 "shorts": 18,
-"subscribers": 179
+"subscribers": 178
 },
 "UCE7ZanBaqHpUV_ulO8GsnyQ": {
 "counts_at": null,
@@ -69947,9 +69955,9 @@
 "is_live": false,
 "last_live_at": "2026-12-12T03:01:30Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/T_RQ6dy251M/hqdefault.jpg",
-"title": "AI Living Alone in Minecraft | Day 36 · died 199 times | next stop: the Ender Dragon | live daily",
-"video_id": "T_RQ6dy251M"
+"thumbnail": "https://i4.ytimg.com/vi/SIGnrMnNqSA/hqdefault.jpg",
+"title": "My AI said \"I'm out now! Dry land!\" in Minecraft... she was still underwater #shorts",
+"video_id": "SIGnrMnNqSA"
 },
 "lives": 3,
 "name": "Mimicco",
@@ -70270,9 +70278,9 @@
 "is_live": false,
 "last_live_at": "2026-12-11T14:11:07Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/03QJeqpeZyw/hqdefault.jpg",
-"title": "【プラモデル/リアライズゾイド】ゾイド仲間大絶賛のヘルキャットをお迎えしたので組み立てる【#V怪人テイン/Vtuber】",
-"video_id": "03QJeqpeZyw"
+"thumbnail": "https://i4.ytimg.com/vi/CWJgDr_YG60/hqdefault.jpg",
+"title": "【同時視聴】怪人と観る『仮面ライダーエグゼイド』第21話～第22話『SSSS.GRIDMAN』第11回【#V怪人テイン/Vtuber】",
+"video_id": "CWJgDr_YG60"
 },
 "lives": 1434,
 "name": "V怪人テイン / Virtual kaijin Tein",
@@ -72040,7 +72048,7 @@
 "lives": 263,
 "name": "紅鬼いも AI music",
 "shorts": 28,
-"subscribers": 5240,
+"subscribers": 5250,
 "videos": 48
 },
 "UCEqWvOgpHk3Ia8W5oS2T3Lg": {
@@ -72422,11 +72430,11 @@
 "lives": 24,
 "name": "泡乃さらさ",
 "shorts": 32,
-"subscribers": 232
+"subscribers": 233
 },
 "UCEwusBZ1aTJw9oZrFpZGSlQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-11T18:00:51Z",
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "done": [
 "t-JfY69QcSI",
 "La59F2WoGjo",
@@ -72443,7 +72451,7 @@
 },
 "name": "蛇姫ラヴィ🐍👑",
 "shorts": 34,
-"subscribers": 88,
+"subscribers": 89,
 "videos": 13
 },
 "UCEx0S3-MFA5qqJYA0tqB9wA": {
@@ -72743,7 +72751,7 @@
 },
 "UCF-y5FH_8RirvxZFnyJMHMg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-11T18:00:51Z",
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "done": [
 "npG-If6FbTA",
 "X1PWYFXhKIs",
@@ -72808,7 +72816,7 @@
 "lives": 825,
 "name": "小池るう\\(^^.)",
 "shorts": 205,
-"subscribers": 630,
+"subscribers": 631,
 "videos": 12
 },
 "UCF0iiEnTLSSbzr_9Ma9F6BA": {
@@ -74916,9 +74924,9 @@
 "is_live": false,
 "last_live_at": "2026-12-11T13:42:00Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/p7PcS8XVheQ/hqdefault.jpg",
-"title": "【あつ森】12/18配信！雑談しながら朝活をする！【新人VTuber】",
-"video_id": "p7PcS8XVheQ"
+"thumbnail": "https://i2.ytimg.com/vi/aZpDHbJM7Pw/hqdefault.jpg",
+"title": "【※ネタバレ有】無事に配信ができるのかチャレンジ！おねがいしますごますり【KH/DDD】",
+"video_id": "aZpDHbJM7Pw"
 },
 "lives": 79,
 "name": "きのみきあch",
@@ -75435,7 +75443,7 @@
 "lives": 94,
 "name": "JUICE MUSE",
 "shorts": 3,
-"subscribers": 848,
+"subscribers": 849,
 "videos": 8
 },
 "UCFf0G7Ql6sZ7JNEDytTkD6w": {
@@ -77778,9 +77786,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T12:08:06Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/hElIKtReECo/hqdefault.jpg",
-"title": "【あつ森】子どもの部屋ってこんな感じ【猫屋幸海&カイ】＃新人vtuber",
-"video_id": "hElIKtReECo"
+"thumbnail": "https://i3.ytimg.com/vi/2ofwnmhQesY/hqdefault.jpg",
+"title": "【あつ森第35-２回】ジャスティン来てるから釣りしよっか【ROM歓迎】【猫屋幸海＆カイ #新人vtuber】",
+"video_id": "2ofwnmhQesY"
 },
 "lives": 18,
 "name": "猫屋幸海&カイ　 Nekoya_Koukai & Kai",
@@ -77952,7 +77960,7 @@
 },
 "name": "紫月カナ",
 "shorts": 1,
-"subscribers": 227,
+"subscribers": 228,
 "videos": 7
 },
 "UCGHyjXadBFz5yAl-G5UViOw": {
@@ -78455,7 +78463,7 @@
 "lives": 19,
 "name": "白波くえん ",
 "shorts": 5,
-"subscribers": 301,
+"subscribers": 305,
 "videos": 2
 },
 "UCGQXlee6Ch4K4Z48XcwVoHw": {
@@ -78508,7 +78516,7 @@
 "lives": 4,
 "name": "やな🐰Vtuber準備中",
 "shorts": 8,
-"subscribers": 1810,
+"subscribers": 1820,
 "videos": 10
 },
 "UCGRtsMDnFceCxtSV4HCWv4A": {
@@ -78567,7 +78575,7 @@
 "lives": 146,
 "name": "恋風 唄 /Kokaze Uta",
 "shorts": 38,
-"subscribers": 339,
+"subscribers": 338,
 "videos": 2
 },
 "UCGSJd09z4vg-P5f2Na-xBxw": {
@@ -78806,7 +78814,7 @@
 "lives": 29,
 "name": "恋ノ木あもる🏹💗",
 "shorts": 23,
-"subscribers": 829,
+"subscribers": 830,
 "videos": 8
 },
 "UCGWrxRkXucNY6f2a_gPnBEA": {
@@ -79165,7 +79173,7 @@
 },
 "name": "Nino Channel / 泡乃咲にの",
 "shorts": 7,
-"subscribers": 101
+"subscribers": 102
 },
 "UCGZzpYpwtnZcXLXrVBLJyBw": {
 "counts_at": "2026-11-21T14:00:51Z",
@@ -79510,7 +79518,7 @@
 },
 "name": "凛堂 蒼/Rindo_Aoi",
 "shorts": 3,
-"subscribers": 40,
+"subscribers": 39,
 "videos": 2
 },
 "UCGcrWICB0krzqGh8Y8Zn4Zw": {
@@ -80144,7 +80152,7 @@
 "lives": 303,
 "name": "zef",
 "shorts": 1,
-"subscribers": 864
+"subscribers": 863
 },
 "UCGnBpj8pwxDfp4S6wh0rQmw": {
 "counts_at": null,
@@ -81833,9 +81841,9 @@
 "first_seen": "2026-12-16T04:00:35Z",
 "icon": "https://yt3.ggpht.com/8QokSLO0W4s07CTTw8cqamqAqo4-ceQkQAVAFqKEFNA5fKnRGakzaV6oQbAPn0do3NXm_OrZ=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/R0YjuteLJrc/hqdefault.jpg",
-"title": "【OW】ソロランク　モイラを信じる【Twitch同時配信】",
-"video_id": "R0YjuteLJrc"
+"thumbnail": "https://i3.ytimg.com/vi/z8NFvye16MQ/hqdefault.jpg",
+"title": "ハドソンつよすぎて好き #overwatch #overwatch2 #shorts",
+"video_id": "z8NFvye16MQ"
 },
 "lives": 8,
 "name": "獅子琥れう",
@@ -82003,7 +82011,7 @@
 },
 "UCHD9iUMtNK78HbulB0uHq7Q": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-11T18:00:51Z",
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "done": [
 "S67Pfwyr2fo",
 "i2eyHJbnJyI",
@@ -82076,7 +82084,7 @@
 "lives": 2,
 "name": "Arare ch.朝比奈あられ",
 "shorts": 3,
-"subscribers": 6900,
+"subscribers": 6910,
 "via": "snowball",
 "videos": 1
 },
@@ -82591,7 +82599,7 @@
 "lives": 60,
 "name": "Kuromia Channel",
 "shorts": 395,
-"subscribers": 383,
+"subscribers": 384,
 "videos": 30
 },
 "UCHLFrJrid9ziFeOCGFHjfRg": {
@@ -82796,9 +82804,9 @@
 "icon": "https://yt3.ggpht.com/7ANC4Rs3qekbrtziph6Zqa5w774KxNrgd2Qt3fR8XbZgZENVpD2WlRDfh15udq0dEUGuPd-iBA=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/8K1dkJkPI4Q/hqdefault.jpg",
-"title": "【レート戦】DCにむけてひたすら対戦【#遊戯王マスターデュエル VTuber 】",
-"video_id": "8K1dkJkPI4Q"
+"thumbnail": "https://i2.ytimg.com/vi/aQjyEMfBl9A/hqdefault.jpg",
+"title": "【史上最高の闇のゲーム】2026年 DEC DuelistCUP【#遊戯王マスターデュエル VTuber 】",
+"video_id": "aQjyEMfBl9A"
 },
 "lives": 422,
 "name": "真佐まつり-NRの使者-",
@@ -83977,9 +83985,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T22:06:29Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/7maeALnU0qc/hqdefault.jpg",
-"title": "【FGO】ジャンヌダルクオルタサンタ!!!GET!!! #vtuber #新人vtuber #shorts #fgo",
-"video_id": "7maeALnU0qc"
+"thumbnail": "https://i2.ytimg.com/vi/AhrIPOXkrGY/hqdefault.jpg",
+"title": "【FGO】 第四章＆ガチャ　＃祐定配信中　＃FGO　#vtuber",
+"video_id": "AhrIPOXkrGY"
 },
 "lives": 954,
 "name": "スケちゃん【祐定】@サムライ系Vtuber来年あたりに新姿公開予定",
@@ -85022,9 +85030,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T01:18:45Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/LBSIuFDXQeg/hqdefault.jpg",
+"thumbnail": "https://i4.ytimg.com/vi/S41NlJEzXic/hqdefault.jpg",
 "title": "【#雑談 】～じっくりポケモン赤の救助隊～【#ポケモン不思議のダンジョン】",
-"video_id": "LBSIuFDXQeg"
+"video_id": "S41NlJEzXic"
 },
 "lives": 1163,
 "name": "蛇目 欠番@Vtuber",
@@ -85425,9 +85433,9 @@
 "first_seen": "2026-12-17T02:00:56Z",
 "icon": "https://yt3.ggpht.com/oOmLC1UHm-tsxsj-AxsGvEQ5iolAWtOFfUoCbmy_i6sUDC1FPhpsXINDLieniDXB4aOF7FC2hQ=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/JmWbrZN0OqY/hqdefault.jpg",
-"title": "朝活のまなこ326",
-"video_id": "JmWbrZN0OqY"
+"thumbnail": "https://i2.ytimg.com/vi/awb05vSGCRQ/hqdefault.jpg",
+"title": "朝活のまなこ327",
+"video_id": "awb05vSGCRQ"
 },
 "lives": 751,
 "name": "キマイラ・ヘハトコウネ",
@@ -85870,7 +85878,7 @@
 },
 "UCIAkO0fHvw6rgQlkLClEe7A": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-11T18:00:51Z",
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "done": [
 "uDfdb0MTIhI",
 "BlQMd98WOKA",
@@ -86000,7 +86008,7 @@
 },
 "UCICkDHE4SAKd3xTHgUu6RmQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-11T18:00:51Z",
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "done": [
 "d14OS5NWnbk",
 "FHoxHu49WPQ",
@@ -86394,7 +86402,7 @@
 },
 "name": "野楼さぎ【東大数理学科が教える高校の数学・物理・化学】",
 "shorts": 293,
-"subscribers": 50700,
+"subscribers": 50800,
 "videos": 198
 },
 "UCIKFE2FVSwWnUAZeeRzZYfA": {
@@ -87813,7 +87821,7 @@
 "lives": 3,
 "name": "月見なび / Tukimi Nabi",
 "shorts": 4,
-"subscribers": 227,
+"subscribers": 228,
 "videos": 2
 },
 "UCIiNS_mQbzwAuXRBSUuNvag": {
@@ -87873,7 +87881,7 @@
 "lives": 1,
 "name": "迷命ぷゅ_Meimei Puyu",
 "shorts": 16,
-"subscribers": 116,
+"subscribers": 114,
 "videos": 1
 },
 "UCIjvJahMAM_vkaqlx5GKrXw": {
@@ -88513,7 +88521,7 @@
 "lives": 15,
 "name": "Mikoto Ch. 六条ミコト / ウラロジゲームカンパニー",
 "shorts": 18,
-"subscribers": 1640,
+"subscribers": 1660,
 "videos": 11
 },
 "UCIrTkVKC-mRCFdHBZcUiqlw": {
@@ -88910,7 +88918,7 @@
 "last_live_at": "2026-11-15T11:31:14Z",
 "latest": {
 "thumbnail": "https://i4.ytimg.com/vi/_8J5xMXuD0o/hqdefault.jpg",
-"title": "【ダンガンロンパ】#02 初見実況！学園生活楽しみだな～っ✨【山吹ここな】",
+"title": "【ダンガンロンパ】#02 初見実況！ついに起こってしまった…【山吹ここな】",
 "video_id": "_8J5xMXuD0o"
 },
 "lives": 82,
@@ -89062,7 +89070,7 @@
 },
 "name": "秋乃野乃",
 "shorts": 11,
-"subscribers": 35,
+"subscribers": 36,
 "videos": 1
 },
 "UCIzedZaeKQyFdd7EIF1LEHQ": {
@@ -90391,6 +90399,7 @@
 },
 "UCJJ2eocjvVUDbvNZRXZUEew": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "first_seen": "2026-12-18T01:00:45Z",
 "icon": "https://yt3.ggpht.com/IDmib-sDRadq87Uxy2U7YHBzSQMXuN8nHjVsP85djeSqKZ64hR1gk2TPa2x3bQyb0iuutZE-boQ=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -90398,8 +90407,10 @@
 "title": "【#nikke #メガニケ 】朝活NIKKE配信🌟40章を進めるよー！【 勝利の女神:NIKKE  #10  】",
 "video_id": "K4fGZgcHqRg"
 },
+"lives": 27,
 "name": "シエル・リラ・エトワール",
-"subscribers": 261
+"shorts": 13,
+"subscribers": 265
 },
 "UCJJVsQC8hJ-By6M78nlunPA": {
 "counts_at": null,
@@ -90482,7 +90493,7 @@
 },
 "name": "衛ノ生みくる@物語との出会いを届けるVTuber",
 "shorts": 136,
-"subscribers": 72,
+"subscribers": 71,
 "videos": 19
 },
 "UCJLMfV3iAPtdYnV7soWASCQ": {
@@ -91016,7 +91027,7 @@
 "lives": 28,
 "name": "doeremi",
 "shorts": 48,
-"subscribers": 797,
+"subscribers": 796,
 "videos": 76
 },
 "UCJSxR_p4P79v0_QWDi7sVmQ": {
@@ -91768,9 +91779,9 @@
 "icon": "https://yt3.ggpht.com/Eyy4YBjLeb6edN6rk4rvC6bXAEWxxXfGrKiASJiD5bH8jRYGIakdTi6-vj8iaaUNPt8WEmiz2cw=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/UQcwuj6uURA/hqdefault.jpg",
-"title": "【POE2】今天應該不會打到睡著(希望的觀測)🐺 #香港vtuber",
-"video_id": "UQcwuj6uURA"
+"thumbnail": "https://i2.ytimg.com/vi/-JHWQknFK-Y/hqdefault.jpg",
+"title": "及時從睡魔手上被救出🐺",
+"video_id": "-JHWQknFK-Y"
 },
 "lives": 266,
 "name": "WerufuZiggy CH. ウェルフジギー(式祈)",
@@ -91913,9 +91924,9 @@
 "icon": "https://yt3.ggpht.com/S6mnj1z0kUqvQ5MCNOMr9TPcwW3PdW14Kgjlmu8ABu_iBUQbJc01XGcYzUUp0c3PELjs8eWn=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/a4MPToOt1gY/hqdefault.jpg",
-"title": "作業用にどうぞ",
-"video_id": "a4MPToOt1gY"
+"thumbnail": "https://i1.ytimg.com/vi/dL-LE4y8z2g/hqdefault.jpg",
+"title": "雑談配信なんだよね？？？",
+"video_id": "dL-LE4y8z2g"
 },
 "lives": 19,
 "name": "VTuber 結城 桜 個人勢",
@@ -92290,7 +92301,7 @@
 "lives": 17,
 "name": "星守るか",
 "shorts": 31,
-"subscribers": 243,
+"subscribers": 244,
 "videos": 26
 },
 "UCJnvTiqeSKuzEQjM8TMEGyg": {
@@ -92827,7 +92838,7 @@
 "lives": 183,
 "name": "天尽『アマツ』VTuber",
 "shorts": 32,
-"subscribers": 185,
+"subscribers": 184,
 "via": "snowball"
 },
 "UCJwZ7tzmg1rq70ly4zr3_gg": {
@@ -94919,7 +94930,7 @@
 "lives": 290,
 "name": "藤波れいむ",
 "shorts": 26,
-"subscribers": 498,
+"subscribers": 497,
 "via": "snowball",
 "videos": 80
 },
@@ -95145,7 +95156,7 @@
 "lives": 19,
 "name": "RunRunLuna 跑跑璐娜",
 "shorts": 2,
-"subscribers": 1340,
+"subscribers": 1350,
 "videos": 1
 },
 "UCKSjYp1eLjnwUIa5VSeouFg": {
@@ -97015,9 +97026,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T13:16:29Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/8qWX29jsblA/hqdefault.jpg",
-"title": "【誰でも◎】昼活！午後のきみを応援するよ✨お昼に一息♪雑談しませんか？",
-"video_id": "8qWX29jsblA"
+"thumbnail": "https://i4.ytimg.com/vi/s9-1jDeP68Q/hqdefault.jpg",
+"title": "【助けて＞＜】初見さんが来ないと消えちゃう!?入室で消滅を阻止して～!!【現役保育士VTuber】保ノ花めるる",
+"video_id": "s9-1jDeP68Q"
 },
 "lives": 190,
 "name": "保ノ花めるる先生のうさぎ組ちゃんねる",
@@ -97038,9 +97049,9 @@
 "is_live": false,
 "last_live_at": "2026-11-15T20:00:48Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/icI0qNESeOg/hqdefault.jpg",
-"title": "【コミティア158レポ】ラノベの売れ行きは？頒布数・頒布価格・会場の様子を紹介！",
-"video_id": "icI0qNESeOg"
+"thumbnail": "https://i2.ytimg.com/vi/a0tndJZ-mwE/hqdefault.jpg",
+"title": "【Tree Hate You 】クリスマスだ！！ツリーに嫌われる配信者",
+"video_id": "a0tndJZ-mwE"
 },
 "lives": 204,
 "name": "シルベ:シルウモch",
@@ -98966,7 +98977,7 @@
 "lives": 5,
 "name": "爆音がなり",
 "shorts": 2,
-"subscribers": 85,
+"subscribers": 84,
 "videos": 1
 },
 "UCLE0451OYEoTpg-XzNHk0iw": {
@@ -100892,7 +100903,7 @@
 "lives": 1,
 "name": "しゅんせぃ / SHUNSEI",
 "shorts": 30,
-"subscribers": 808,
+"subscribers": 809,
 "videos": 23
 },
 "UCLhGUEAiI5Wd3S77XIQt2ag": {
@@ -101098,7 +101109,7 @@
 },
 "UCLkWelaY7Rm29OkSh64uscg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-11T18:00:51Z",
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "done": [],
 "first_seen": "2026-12-11T17:00:53Z",
 "icon": "https://yt3.ggpht.com/iFk0VC_uRb_nZkMcWEddMvLsVrt8WVCPNz8ZeJyc4b9yi1ys3Jym0rQQwbYtjV2J9cgGlz1lbQ=s240-c-k-c0x00ffffff-no-rj",
@@ -102136,9 +102147,9 @@
 "is_live": false,
 "last_live_at": "2026-11-28T06:03:24Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/nPXLkcL_nuo/hqdefault.jpg",
-"title": "【閲覧注意】ピザは幸せなんだって～ 目指せ30万点！Highscore 220691くらい【Infinity Pizza】【新人Vtuber】 #shorts #新人Vtuber #253",
-"video_id": "nPXLkcL_nuo"
+"thumbnail": "https://i3.ytimg.com/vi/JkkaKR5KQS8/hqdefault.jpg",
+"title": "【パルワールド】新要素、どんな感じなのかみたいじゃないですか！#22【新人Vtuber/マリオン】#初見さん大歓迎  #新人vtuber",
+"video_id": "JkkaKR5KQS8"
 },
 "lives": 1754,
 "name": "マリオン - marion channel -",
@@ -102517,7 +102528,7 @@
 "lives": 167,
 "name": "ルルナ",
 "shorts": 40,
-"subscribers": 3010,
+"subscribers": 3000,
 "videos": 10
 },
 "UCM0sjEoVzzJaaOaYkyBoOyw": {
@@ -103172,6 +103183,18 @@
 "subscribers": 75,
 "videos": 1
 },
+"UCMEh0KePFsklxGX47zz0MJQ": {
+"counts_at": null,
+"first_seen": "2026-12-18T02:00:53Z",
+"icon": "https://yt3.ggpht.com/7oPpw8rRX6TP_MvGjftpWQ3tC_CZWBC1CpoN6o57s6Z3byN69kjE_io62qFI0ZDqBSnEvD6s1g=s240-c-k-c0x00ffffff-no-rj",
+"latest": {
+"thumbnail": "https://i1.ytimg.com/vi/TBZwuZijDQ0/hqdefault.jpg",
+"title": "【#学園アイドルマスター】何億年ぶり？久しぶり！【#新人VTuber】【玉緒ひなた】#shorts",
+"video_id": "TBZwuZijDQ0"
+},
+"name": "玉緒ひなた@新人VTuber",
+"subscribers": 2490
+},
 "UCMElh_FlHyzp_obVe-b3Qrg": {
 "counts_at": "2026-11-10T22:00:49Z",
 "counts_attempt_at": "2026-11-10T22:00:49Z",
@@ -103374,9 +103397,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T11:55:59Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/X0tsAPJ6edM/hqdefault.jpg",
-"title": "【初見歓迎/ROM歓迎】今日もうるさい！かわいい！すずめるい！　#雑談　#縦型配信",
-"video_id": "X0tsAPJ6edM"
+"thumbnail": "https://i1.ytimg.com/vi/8v8R6cxG8Zc/hqdefault.jpg",
+"title": "【初見歓迎/ROM歓迎】上まぶたと下まぶたはマブダチ！マブタだけにｗｗｗ　#雑談　#縦型配信",
+"video_id": "8v8R6cxG8Zc"
 },
 "lives": 235,
 "name": "鈴目涙 / Suzume Rui",
@@ -103637,9 +103660,9 @@
 "icon": "https://yt3.ggpht.com/jUMZXkyFQBgSYgky_n_YRn0PBkPktC4qc-cAVZUoQx7PCBhIwtYNjo2SrEbnUHs9bcw4Yp8OMw=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/rvGbOi1PqrE/hqdefault.jpg",
-"title": "ホラーゲームわけわからなくて体調崩したからVALORANTする",
-"video_id": "rvGbOi1PqrE"
+"thumbnail": "https://i4.ytimg.com/vi/wNCLTOB45xk/hqdefault.jpg",
+"title": "【新人Vtuber】昔、ホラゲーで失神しかけた男がやるホラーゲーム #VISAGE #ホラーゲーム #VTuber #ホラーゲーム実況 #ゲーム実況 #霧崎笑真",
+"video_id": "wNCLTOB45xk"
 },
 "lives": 5,
 "name": "霧崎 笑真",
@@ -106480,9 +106503,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T11:51:40Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/qW7e2Iy5Mc0/hqdefault.jpg",
-"title": "【 オーバーウォッチ 】12/17 新シーズン！久しぶりにソロでちょこっとOWランクマやろ～【 Vtuber / 勇者ユウダイ 】",
-"video_id": "qW7e2Iy5Mc0"
+"thumbnail": "https://i3.ytimg.com/vi/jOBYEU4_phE/hqdefault.jpg",
+"title": "【 WARDOGS 】12/18 わんわんうぉ～！参加〇！最近晴れの日が本当に少ないわﾈ🐶【 Vtuber / 勇者ユウダイ 】",
+"video_id": "jOBYEU4_phE"
 },
 "lives": 1847,
 "name": "BraveUD Ch. 勇者ユウダイ",
@@ -106776,7 +106799,7 @@
 "lives": 815,
 "name": "Noluna Ch. 閃光ノルナ",
 "shorts": 58,
-"subscribers": 8010,
+"subscribers": 8000,
 "via": "snowball",
 "videos": 24
 },
@@ -107164,7 +107187,7 @@
 "lives": 1,
 "name": "夜逢クライ-Yorua Cry-【ViNET】",
 "shorts": 12,
-"subscribers": 958
+"subscribers": 962
 },
 "UCNFO9X8ldVFdp69hcnhsBlg": {
 "counts_at": "2026-11-28T03:01:02Z",
@@ -107418,9 +107441,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T08:05:33Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/XVXAfrJq82o/hqdefault.jpg",
-"title": "【全員参加型】この絵なんだ？イラストクイズ✨【#シャルエ/＃Vtuber】",
-"video_id": "XVXAfrJq82o"
+"thumbnail": "https://i4.ytimg.com/vi/_kyXIePdae0/hqdefault.jpg",
+"title": "【耐久】リスナーさんのお名前５０音集めたい✨爆散あり！【#シャルエ/＃Vtuber】",
+"video_id": "_kyXIePdae0"
 },
 "lives": 426,
 "name": "シャルエ / Charue",
@@ -108618,7 +108641,7 @@
 "lives": 1,
 "name": "ねこたぬ",
 "shorts": 10,
-"subscribers": 418,
+"subscribers": 419,
 "videos": 1
 },
 "UCNXcIXiKfqRXoQgw5H-e1GA": {
@@ -108908,7 +108931,7 @@
 "lives": 8,
 "name": "甘白みる",
 "shorts": 30,
-"subscribers": 892,
+"subscribers": 893,
 "videos": 4
 },
 "UCN_2YJ1ZHFdlPKMVjCZPVaA": {
@@ -109298,9 +109321,9 @@
 "icon": "https://yt3.ggpht.com/Uq1GZOUQk9_EtnmmrVPN4DftnLkhquX7FKyVbP44yrPPGlDmsfkBtk7Xg_l_Wgf8EUkg-4Bt=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/W_5GSEIUbR4/hqdefault.jpg",
-"title": "【#星の翼  : #初見さん大歓迎 】7000目指してランク（RP6341〜）  無知から始めるほしつば成長日誌  part.81【霧嶌けい/  星之翼/Starward】",
-"video_id": "W_5GSEIUbR4"
+"thumbnail": "https://i3.ytimg.com/vi/BASEPIUOY8g/hqdefault.jpg",
+"title": "【SDガンダムバトルアライアンス / #初見さん大歓迎 】歪んだ歴史を修正しあるべき姿を取り戻せ！part.2『SD GUNDAM BATTLE ALLIANCE』",
+"video_id": "BASEPIUOY8g"
 },
 "lives": 734,
 "name": "霧嶌けい〖Kei Kirishima〗よろず屋Vtuber",
@@ -109420,7 +109443,7 @@
 },
 "lives": 3,
 "name": "N8(えぬはち)",
-"subscribers": 1150,
+"subscribers": 1160,
 "videos": 2
 },
 "UCNecg-IbDuWkhREYBiSh1VA": {
@@ -109455,9 +109478,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T12:03:33Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/yPTAZKodZ4k/hqdefault.jpg",
-"title": "〖#piano stream〗ピアノと過ごす夜 リクエスト◎〖和音れと/Vtuber〗",
-"video_id": "yPTAZKodZ4k"
+"thumbnail": "https://i2.ytimg.com/vi/MCtQr16jbH0/hqdefault.jpg",
+"title": "【Silencore】オフィリアとセッション",
+"video_id": "MCtQr16jbH0"
 },
 "lives": 284,
 "name": "和音れと",
@@ -110112,7 +110135,7 @@
 "lives": 18,
 "name": "Mei Ch. 薬師寺メイ / ウラロジゲームカンパニー ",
 "shorts": 10,
-"subscribers": 20000,
+"subscribers": 20200,
 "videos": 13
 },
 "UCNqWNViPFRkmtN4XaHF6Tcw": {
@@ -110297,9 +110320,9 @@
 "is_live": false,
 "last_live_at": "2026-11-14T14:07:59Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/1Spwm1PBUMQ/hqdefault.jpg",
-"title": "【#VRChatボートレース】一般戦 フローズンCUP　実況視点・審判CAM　 2026.12.17",
-"video_id": "1Spwm1PBUMQ"
+"thumbnail": "https://i3.ytimg.com/vi/2nKi5MY61pY/hqdefault.jpg",
+"title": "【パワプロ2026】千葉ロッテでのんびりペナント　#12【麻雀Vtuber・木下レイ】　2026.12.18",
+"video_id": "2nKi5MY61pY"
 },
 "lives": 1323,
 "name": "木下レイ【麻雀Vtuber】",
@@ -110865,7 +110888,7 @@
 "lives": 106,
 "name": "宮村は宮村だよ",
 "shorts": 3,
-"subscribers": 197,
+"subscribers": 198,
 "videos": 11
 },
 "UCNzVYJc6eiEjFydCDp6Hk_A": {
@@ -111974,7 +111997,7 @@
 },
 "name": "甘噛ちゅ〜い【Chiu Ch.】",
 "shorts": 9,
-"subscribers": 92,
+"subscribers": 93,
 "videos": 9
 },
 "UCOEp5BxNe438ZLrmzPxMsrA": {
@@ -112658,9 +112681,9 @@
 "is_live": false,
 "last_live_at": "2026-11-13T03:34:08Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/SO7fLijTVhU/hqdefault.jpg",
-"title": "【MHWs】大剣練習するぜ～～～【新人vtuber/ヘムスライム】 (Portrait)",
-"video_id": "SO7fLijTVhU"
+"thumbnail": "https://i2.ytimg.com/vi/u3kO1ZYLeAU/hqdefault.jpg",
+"title": "【MHWs】大剣練習するぜ～～～【新人vtuber/ヘムスライム】",
+"video_id": "u3kO1ZYLeAU"
 },
 "lives": 872,
 "name": "へムスライムの侵略基地",
@@ -113840,9 +113863,9 @@
 "icon": "https://yt3.ggpht.com/VrF7QYhZDWRCrQ6CMhh7glOhs3XeXeSoA4ZIOF4V0r3jwHwBf5O24j-oC7vZ9reEI1fB3SuDaQ=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/8gPVQ4tGZCQ/hqdefault.jpg",
-"title": "🎅クリスマスまであと10日🎄When Christmas Unites - 音琴ねごと【オリジナル曲】#vtuber #shorts #クリスマスソング",
-"video_id": "8gPVQ4tGZCQ"
+"thumbnail": "https://i4.ytimg.com/vi/wbDKcB9zLgE/hqdefault.jpg",
+"title": "【 #歌枠 】初見さん大歓迎 ✦ リクエストOK！定番ウィンターソングしばり♡ #shorts #vtuber #vsinger",
+"video_id": "wbDKcB9zLgE"
 },
 "lives": 6,
 "name": "音琴ねごと / Negoto Negoto",
@@ -114279,7 +114302,7 @@
 "lives": 16,
 "name": "Lila Ch. 計羽リーラ / ウラロジゲームカンパニー",
 "shorts": 17,
-"subscribers": 1660,
+"subscribers": 1690,
 "videos": 17
 },
 "UCOhik7fdUDq1459wPYAmCdg": {
@@ -116029,7 +116052,7 @@
 "lives": 7,
 "name": "水守たゆ",
 "shorts": 17,
-"subscribers": 42,
+"subscribers": 43,
 "videos": 2
 },
 "UCP8qo3LhQwbO0SvkdNFeU3A": {
@@ -117459,9 +117482,21 @@
 },
 "lives": 202,
 "name": "髙島そら",
-"subscribers": 294,
+"subscribers": 295,
 "via": "snowball",
 "videos": 2
+},
+"UCPSqDhOT3Zbau_aieemP4JQ": {
+"counts_at": null,
+"first_seen": "2026-12-18T02:00:53Z",
+"icon": "https://yt3.ggpht.com/qZCJ5spZ7msiQWGa4lAu-GjkPTRTEJiWMTswCqxCgHZjh-mIxXnLci2DQXgSnh-IukhiGbFaYw=s240-c-k-c0x00ffffff-no-rj",
+"latest": {
+"thumbnail": "https://i1.ytimg.com/vi/dsZrk715y_s/hqdefault.jpg",
+"title": "【新人P】新人VTuber、のんびり色々やっていくぞ～！【#享ライアニブ／#ミリシタ  ／#新人Vtuber】【ネタバレあり】",
+"video_id": "dsZrk715y_s"
+},
+"name": "享楽アニマ",
+"subscribers": 204
 },
 "UCPTPZUSjj2X_0sYdZUupxpg": {
 "counts_at": null,
@@ -117747,7 +117782,7 @@
 "lives": 147,
 "name": "矢神鳴雷亜【 laia ch 】",
 "shorts": 43,
-"subscribers": 849,
+"subscribers": 848,
 "videos": 5
 },
 "UCPZKMnCkPWEPfN_doKKZ3jg": {
@@ -118784,7 +118819,7 @@
 "last_live_at": "2026-11-16T15:29:15Z",
 "latest": {
 "thumbnail": "https://i1.ytimg.com/vi/tEw6ERqB23M/hqdefault.jpg",
-"title": "【VCR STORY4日目】人質のルンルン共々吹っ飛ばす狂蘭メロコに爆笑するエマ【ぶいすぽっ！/ 藍沢エマ】",
+"title": "【VCR STORY4日目】この街でも信じ続けてくれる夢野あかり【ぶいすぽっ！/ 藍沢エマ】",
 "video_id": "tEw6ERqB23M"
 },
 "lives": 1471,
@@ -119526,9 +119561,9 @@
 "icon": "https://yt3.ggpht.com/Ey-Jk2ssdH-8NmM3JkUDji4AUR90j-B78iiIjI-Decq4L_dVATq3cxm6toff16u_AnlQLbM2eQ=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/l3POgZ4y4nE/hqdefault.jpg",
-"title": "【Slay the Spire 2】【A7から】パズル・ポンデマルのスレスパ2アイアンクラッド攻略【AI Vtuber】",
-"video_id": "l3POgZ4y4nE"
+"thumbnail": "https://i3.ytimg.com/vi/BPP1JW5DRqs/hqdefault.jpg",
+"title": "【AI Vtuber パズル・ポンデマル】散歩とオフサイドと謎【雑談】【12/17 深夜〜朝】",
+"video_id": "BPP1JW5DRqs"
 },
 "lives": 161,
 "name": "パズル・ポンデマル | AI Vtuber",
@@ -119780,7 +119815,7 @@
 "lives": 66,
 "name": "紺宮リュミ / Congu Lumi",
 "shorts": 2,
-"subscribers": 386
+"subscribers": 387
 },
 "UCPwSTDwSJKGjnK7TVTPKzpw": {
 "counts_at": "2026-11-12T14:00:48Z",
@@ -120416,7 +120451,7 @@
 "lives": 148,
 "name": "ひるねむい Hirune Mui",
 "shorts": 1,
-"subscribers": 700
+"subscribers": 699
 },
 "UCQ5IYZuvmxmpFyGFsfsRYAA": {
 "counts_at": null,
@@ -121733,7 +121768,7 @@
 "lives": 1,
 "name": "悦園ルスト【ViNET】",
 "shorts": 14,
-"subscribers": 3090
+"subscribers": 3100
 },
 "UCQOwPGwmMtoccJZ4sWxKjag": {
 "counts_at": null,
@@ -124242,7 +124277,7 @@
 "lives": 138,
 "name": "満莉音りま / Rima Marine",
 "shorts": 114,
-"subscribers": 2520,
+"subscribers": 2530,
 "videos": 9
 },
 "UCR0ZOr5DKcLF4UVhxF7O_ZA": {
@@ -124298,9 +124333,9 @@
 "icon": "https://yt3.ggpht.com/_B7p4q6KSTIcR1cEfd1KfRV1SxLnWoz9yVki-NOcwJnVZAJMkVoDuPIyH54idtnqpywkqIQD2XI=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/dyubYOeThp8/hqdefault.jpg",
-"title": "【雑談】もくようびのランチタイム🍓【かとーふれいず/#新人VTuber】",
-"video_id": "dyubYOeThp8"
+"thumbnail": "https://i4.ytimg.com/vi/OCZvNuUAGf4/hqdefault.jpg",
+"title": "【ネタバレ注意】向かう未来【かとーふれいず】",
+"video_id": "OCZvNuUAGf4"
 },
 "lives": 238,
 "name": "かとーふれいず　Kateau Fraise ch.【VTuber】",
@@ -124919,7 +124954,7 @@
 },
 "UCRBmaGfB_ZavwYTGP3dC4oQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-11T18:00:51Z",
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "done": [
 "0V2nxXgidbo",
 "NvCQKtbON8M",
@@ -125311,7 +125346,8 @@
 "videos": 18
 },
 "UCRHyqBBVCyq-XEZfWOq2RkA": {
-"counts_at": null,
+"counts_at": "2026-12-18T02:00:53Z",
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "first_seen": "2026-12-18T01:00:45Z",
 "icon": "https://yt3.ggpht.com/WOP1n-lRblTZCPBiohla6xRly59ZxYqjo1OqRhcffIi60RliGE6ZqV7bpedeGffMiFoPQ7uv7w=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -125319,8 +125355,11 @@
 "title": "#2【ARK:SA / Astraeos】兎生初のワイバーン卵泥棒【ASA/アストレオス】#RozeARK5 #Vtuber #兎雪柊那",
 "video_id": "F1WutePbk9Y"
 },
+"lives": 101,
 "name": "兎雪柊那 -ShunaUpa-",
-"subscribers": 11600
+"shorts": 37,
+"subscribers": 11600,
+"videos": 9
 },
 "UCRI3mTbJORMPo-jEelPMqxQ": {
 "counts_at": null,
@@ -126630,7 +126669,7 @@
 "lives": 287,
 "name": "Kallisto Fraoula_カリストフラウラ",
 "shorts": 281,
-"subscribers": 7470,
+"subscribers": 7510,
 "videos": 16
 },
 "UCR_eON2Ac347dhn2sAf3v-Q": {
@@ -126938,9 +126977,9 @@
 "is_live": null,
 "last_live_at": "2026-11-28T07:00:51Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/GIvBjZBcYmg/hqdefault.jpg",
-"title": "AI Snake ASMR: Ask Pros Then Die #Shorts",
-"video_id": "GIvBjZBcYmg"
+"thumbnail": "https://i2.ytimg.com/vi/agCAmFV6o-M/hqdefault.jpg",
+"title": "ASMR AI VTuber Needs 170 Kills in One Life | slither.io",
+"video_id": "agCAmFV6o-M"
 },
 "live": {
 "started_at": "2026-11-28T02:08:42Z",
@@ -127970,9 +128009,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T04:51:49Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/mDDRW0py164/hqdefault.jpg",
-"title": "MAKING THE ULTIMATE BEEF BACON GIGA RIZALPHA SIGMAMAXING BIG PIPI WRESTLER THATS GUNNA WIN IT ALL🏆",
-"video_id": "mDDRW0py164"
+"thumbnail": "https://i2.ytimg.com/vi/-YN-eu_yoDY/hqdefault.jpg",
+"title": "I'm sorry... they did WHAT in the Dashcon Ballpit??? [🔴Playrooms]",
+"video_id": "-YN-eu_yoDY"
 },
 "lives": 467,
 "name": "PiaPiUFO",
@@ -128846,7 +128885,7 @@
 },
 "name": "ゆらゆらててて",
 "shorts": 2,
-"subscribers": 62,
+"subscribers": 63,
 "videos": 1
 },
 "UCS8Io49LS58OPL4dtIrb7-w": {
@@ -129581,9 +129620,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T11:34:41Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/CU30yY9u1gk/hqdefault.jpg",
-"title": "【ASMR】初心者ASMR♡耳かき/耳ふー/マッサージ/囁き/睡眠導入【#新人VTuber】",
-"video_id": "CU30yY9u1gk"
+"thumbnail": "https://i1.ytimg.com/vi/4TZH9V_oMEk/hqdefault.jpg",
+"title": "【年越しカウントダウン】2026年ありがとう！一緒に2027年迎えよっ【#新人VTuber】",
+"video_id": "4TZH9V_oMEk"
 },
 "lives": 175,
 "name": "有馬 るぺる / Ruperu",
@@ -131656,9 +131695,9 @@
 "is_live": false,
 "last_live_at": "2026-11-14T14:45:38Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/wh0sKdtBlDo/hqdefault.jpg",
-"title": "【 Dumpster Gang 】#犬獅子 でアライグマギャングスターになる🐶🦁ˊ˗【 #Vtuber ┊籠家てる】",
-"video_id": "wh0sKdtBlDo"
+"thumbnail": "https://i4.ytimg.com/vi/385vJczH_yo/hqdefault.jpg",
+"title": "【🟣雑談】デカお知らせ＆年末年始のあーだこーだ🐶💭【Vtuber┊籠家てる】",
+"video_id": "385vJczH_yo"
 },
 "lives": 798,
 "name": "籠家てる / Kagoya Teru ",
@@ -132069,7 +132108,7 @@
 "lives": 234,
 "name": "PeachyyChaos",
 "shorts": 20,
-"subscribers": 689,
+"subscribers": 690,
 "videos": 66
 },
 "UCT-O9f4Ce9VQkEGUopjP-6A": {
@@ -132393,9 +132432,9 @@
 "icon": "https://yt3.ggpht.com/PtrNN0beqyfMQpvbj6RGqYg4DrgzpYEr5b6-drtdU_TpSjeVRbu28RpfkXVwnBUBJz4llm8O=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/iXSnWi9eW3I/hqdefault.jpg",
-"title": "The lights are on, but nobody's home 🎄 #furry #furries #furryfandom #fursuit #fyp",
-"video_id": "iXSnWi9eW3I"
+"thumbnail": "https://i3.ytimg.com/vi/VkRvgtycYPg/hqdefault.jpg",
+"title": "🎉 THE FOX HAS ESCAPED VRCHAT | IRL FURSUIT STREAM | 300+ SUB SPECIAL | JOURNEY TO 10K",
+"video_id": "VkRvgtycYPg"
 },
 "lives": 84,
 "name": "XaiuFox",
@@ -133166,7 +133205,8 @@
 "videos": 4
 },
 "UCTKvTcJ0Ii2MoZcjsKLjf0A": {
-"counts_at": null,
+"counts_at": "2026-12-18T02:00:53Z",
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "first_seen": "2026-12-18T01:00:45Z",
 "icon": "https://yt3.ggpht.com/NQV1ne_7iz5VN-4XvDw97dvoDi1s4EmhNxhR2jzltqHcrXN3PrX6oQke4_ezXgnDWya46_WBjw=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -133174,8 +133214,11 @@
 "title": "【１周年記念配信】たくさんのありがとうを込めて",
 "video_id": "cq9m0pYhX3E"
 },
+"lives": 52,
 "name": "雷獅子-raijishi-CH",
-"subscribers": 448
+"shorts": 12,
+"subscribers": 448,
+"videos": 2
 },
 "UCTLTffEyLPk4QN6k4nobCtg": {
 "counts_at": null,
@@ -133784,9 +133827,9 @@
 "icon": "https://yt3.ggpht.com/dYR_p8IEX39ZE0GTXOoLYqVHvyXeJbx9oNM4Z9gSDIiBjYVTB3IM8ydefgS5231FUHzacDr9hQ=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/sKUAR2H-oZ4/hqdefault.jpg",
-"title": "【GeoGuessr】あっちいったりこっちいったり、しよう！【#グッド奇譚 】",
-"video_id": "sKUAR2H-oZ4"
+"thumbnail": "https://i4.ytimg.com/vi/7LLP1TNaPdg/hqdefault.jpg",
+"title": "【人文学風雑談】「意味のある命」ってなんだろう？ 『ウマ娘』ケイエスミラクルから考える【#グッド奇譚 /#VTuber 】",
+"video_id": "7LLP1TNaPdg"
 },
 "lives": 234,
 "name": "エドモン・グッド / Edmond Good",
@@ -134603,7 +134646,7 @@
 },
 "name": "朧猫チルマ / OboroneChillma",
 "shorts": 5,
-"subscribers": 124
+"subscribers": 127
 },
 "UCTiu8O_zSMwudxol_rg2dpQ": {
 "counts_at": null,
@@ -134652,9 +134695,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T13:37:03Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/FepKm4BUnfk/hqdefault.jpg",
-"title": "【初見さん歓迎】雑談するぞい12/19【#Vtuber】",
-"video_id": "FepKm4BUnfk"
+"thumbnail": "https://i4.ytimg.com/vi/_M-wWKL5zqA/hqdefault.jpg",
+"title": "【ダンジョンズ&ドラゴンズ －ミスタラ英雄戦記－】タワー オブ ドゥーム",
+"video_id": "_M-wWKL5zqA"
 },
 "lives": 2754,
 "name": "鳳梨はぜる",
@@ -134906,9 +134949,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T23:53:43Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/ey-YiMHSeKE/hqdefault.jpg",
-"title": "【 #朝活 #雑談  】今日も元気におはぶんちょ！！【 #VTuber 】",
-"video_id": "ey-YiMHSeKE"
+"thumbnail": "https://i1.ytimg.com/vi/XWcnvVLbcXg/hqdefault.jpg",
+"title": "【 #OneMillionCoins 】コインがたくさんだぁぁぁぁぁぁぁぁ！！【 #VTuber 】",
+"video_id": "XWcnvVLbcXg"
 },
 "lives": 535,
 "name": "文妹妹文[あやせまいふみ]",
@@ -134922,9 +134965,9 @@
 "first_seen": "2026-12-12T17:01:06Z",
 "icon": "https://yt3.ggpht.com/GYWB9NWMuCwiSYKwM6-fUe5NQmaZq4uiV8yzU3LkVxVRGrjAiRVVgeS438JEPbShDY-rFr2bsQ=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/bZVw3GzdDEI/hqdefault.jpg",
-"title": "【 #歌枠】夜ふかし歌枠☆彡　＃Vtuber　＃Vsinger",
-"video_id": "bZVw3GzdDEI"
+"thumbnail": "https://i2.ytimg.com/vi/qaREz5QD5BU/hqdefault.jpg",
+"title": "【 #ライドリクリスマス歌枠リレー 】冬を感じる歌をお届け☆彡【リヒト・ミルヒシュトラーセ/Licht Milchstasse】",
+"video_id": "qaREz5QD5BU"
 },
 "lives": 246,
 "name": "Milch Ch. リヒト・ミルヒシュトラーセ Vsinger",
@@ -135819,7 +135862,7 @@
 "lives": 2,
 "name": "涼波さみゅ",
 "shorts": 1,
-"subscribers": 194
+"subscribers": 193
 },
 "UCTzTHLdfEbc1_J0eT5YNMpA": {
 "counts_at": "2026-11-13T07:00:47Z",
@@ -139178,9 +139221,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T05:53:08Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/YXjQ-VbTMTk/hqdefault.jpg",
-"title": "【ぽこあポケモン】＃20 ゴクリンとゆったりまちづくり　【#煌星むぎ/#vtuber 】",
-"video_id": "YXjQ-VbTMTk"
+"thumbnail": "https://i4.ytimg.com/vi/Wd6U2CCAKCY/hqdefault.jpg",
+"title": "【ぽこあポケモン】＃20.5 ゴクリンとゆったりまちづくり　【#煌星むぎ/#vtuber 】",
+"video_id": "Wd6U2CCAKCY"
 },
 "lives": 103,
 "name": "煌星むぎ【新人VTuber】",
@@ -140837,9 +140880,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T14:49:20Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/bOq76QB5bgM/hqdefault.jpg",
-"title": "【NTE: Neverness to Everness】ここがヘテロシティか～【にじさんじ/鷹宮リオン】",
-"video_id": "bOq76QB5bgM"
+"thumbnail": "https://i1.ytimg.com/vi/xPfZkKPvvXI/hqdefault.jpg",
+"title": "【雑談/talk】朝活成功の世界線、ダウナーな鷹宮とチルい曲(Chill MIX)【にじさんじ/鷹宮リオン】",
+"video_id": "xPfZkKPvvXI"
 },
 "lives": 2841,
 "name": "鷹宮リオン / Rion Takamiya",
@@ -141053,9 +141096,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T06:58:50Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/1I9YIbRcsn4/hqdefault.jpg",
-"title": "【マイクラ統合版】目的もなく街づくり【Vサバ！/汐宮れあ/VTuber】",
-"video_id": "1I9YIbRcsn4"
+"thumbnail": "https://i3.ytimg.com/vi/bX6_VEncKs8/hqdefault.jpg",
+"title": "ごめんごめんごめんごめん",
+"video_id": "bX6_VEncKs8"
 },
 "lives": 790,
 "name": "汐宮れあ-LEA-",
@@ -141473,7 +141516,7 @@
 "lives": 3,
 "name": "笑兎からあげ",
 "shorts": 8,
-"subscribers": 65,
+"subscribers": 67,
 "videos": 14
 },
 "UCVEmejpmpAgxm-cPnV-VxZQ": {
@@ -141593,7 +141636,7 @@
 "lives": 82,
 "name": "ミリア ハート",
 "shorts": 61,
-"subscribers": 2470,
+"subscribers": 2480,
 "videos": 6
 },
 "UCVHfDstx0VJQKFugwKpgM-w": {
@@ -142176,7 +142219,7 @@
 },
 "UCVPo5OCSTT8saL627Yj0uww": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-11T18:00:51Z",
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "done": [],
 "first_seen": "2026-12-05T10:56:16Z",
 "icon": "https://yt3.ggpht.com/rilTcYkdoOiq-sKDIH2lYc2UD7vamcxqYIQwA_Jhddm0sxKKcBEAqUPmq0Bfp2i0TLIIB27k=s240-c-k-c0x00ffffff-no-rj",
@@ -142240,7 +142283,7 @@
 },
 "name": "闇城れと",
 "shorts": 4,
-"subscribers": 194,
+"subscribers": 195,
 "videos": 1
 },
 "UCVR2DKV36RXn9Zp2JegHZ6g": {
@@ -142382,9 +142425,9 @@
 "is_live": false,
 "last_live_at": "2026-11-15T04:34:52Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/MU7HMAfrq1w/hqdefault.jpg",
-"title": "(Balatro) Can I defeat THE Jimbo?",
-"video_id": "MU7HMAfrq1w"
+"thumbnail": "https://i2.ytimg.com/vi/qcmJP11KlaM/hqdefault.jpg",
+"title": "[VTuber ASMR] Comfy co-working before the holidays (keyboard sounds, chatting)",
+"video_id": "qcmJP11KlaM"
 },
 "lives": 31,
 "name": "Endi Monyo",
@@ -143811,9 +143854,9 @@
 "is_live": false,
 "last_live_at": "2026-11-26T22:01:01Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/ACVA2g8eVZ0/hqdefault.jpg",
-"title": "[GIRLS' FRONTLINE 2: EXILIUM] 2nd Anniversary Party With Panko! [BIRTHDAY GALA VTUBER STREAM WEEK] 🎋",
-"video_id": "ACVA2g8eVZ0"
+"thumbnail": "https://i4.ytimg.com/vi/37QhpSKbuJs/hqdefault.jpg",
+"title": "It's that time of the year again... 🎋",
+"video_id": "37QhpSKbuJs"
 },
 "lives": 645,
 "name": "Panko Ch.【Phase Connect】",
@@ -144049,7 +144092,7 @@
 "lives": 41,
 "name": "鬼崎うるう  Kizaki Uruu",
 "shorts": 55,
-"subscribers": 994,
+"subscribers": 993,
 "videos": 4
 },
 "UCVrvuENUVxlOBnXtEVcGeEQ": {
@@ -144089,7 +144132,7 @@
 "lives": 61,
 "name": "夜空みつき",
 "shorts": 9,
-"subscribers": 558,
+"subscribers": 559,
 "videos": 1
 },
 "UCVrwpnVlVkJDIyNjxf0AJzQ": {
@@ -144465,7 +144508,7 @@
 "lives": 3,
 "name": "ハナシ キクネ",
 "shorts": 6,
-"subscribers": 128,
+"subscribers": 129,
 "videos": 9
 },
 "UCVwZHH9J_e5UYdWIEMbcWHg": {
@@ -144557,7 +144600,7 @@
 "lives": 1,
 "name": "天城リゼ Amagi Rize",
 "shorts": 2,
-"subscribers": 287,
+"subscribers": 288,
 "videos": 1
 },
 "UCVxMxeTA7E4UgAZYZr3GQbQ": {
@@ -145555,7 +145598,7 @@
 "lives": 82,
 "name": "でびるちゃんねる",
 "shorts": 35,
-"subscribers": 1540,
+"subscribers": 1530,
 "videos": 3
 },
 "UCWAl1qeArHPZaxD5aoK1nNA": {
@@ -146029,9 +146072,9 @@
 "is_live": false,
 "last_live_at": "2026-11-25T13:04:18Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/ccav1GAYeIk/hqdefault.jpg",
-"title": "【#ゼンゼロ 】完全初見 シーズン2第 6章やっていくぞ！【ゼンレスゾーンゼロ】",
-"video_id": "ccav1GAYeIk"
+"thumbnail": "https://i3.ytimg.com/vi/nmCVRQkZInQ/hqdefault.jpg",
+"title": "【#UNDERTALE】　ReRe:start part4+11　ケリをつける　22時まで耐久！  ※初見プレイ※ネタバレ禁止",
+"video_id": "nmCVRQkZInQ"
 },
 "lives": 365,
 "name": "罪季樹 / Tsumiki Itsuki ",
@@ -146499,9 +146542,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T14:03:37Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/DmBkHygfHgY/hqdefault.jpg",
-"title": "【#雑談】クリスマス1on1説明会！密会する掟！【#甘冠クロネ/#からくり】#新人Vtuber",
-"video_id": "DmBkHygfHgY"
+"thumbnail": "https://i4.ytimg.com/vi/wn6zQBXrLkM/hqdefault.jpg",
+"title": "【#雑談】王帰還したぞっ！ただいま！！【#甘冠クロネ/#からくり】#新人Vtuber",
+"video_id": "wn6zQBXrLkM"
 },
 "lives": 10,
 "name": "甘冠クロネ / AmakamuriKurone",
@@ -147049,7 +147092,7 @@
 "lives": 23,
 "name": "嘲鐘院アビシア@9月デビュー新人VTuber",
 "shorts": 150,
-"subscribers": 912,
+"subscribers": 913,
 "videos": 7
 },
 "UCWVON-ozLJgws1EM_TcbapQ": {
@@ -147834,14 +147877,14 @@
 "is_live": false,
 "last_live_at": "2026-11-17T10:11:31Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/8_tofyDqFDA/hqdefault.jpg",
-"title": "【時オカ】今日は絶対ゲームオーバしたくない人妻のゲーム配信",
-"video_id": "8_tofyDqFDA"
+"thumbnail": "https://i3.ytimg.com/vi/zC18K4eAeGM/hqdefault.jpg",
+"title": "【お勉強会】妊娠糖尿病と診断された個人勢Vtuber",
+"video_id": "zC18K4eAeGM"
 },
 "lives": 11,
 "name": "森庵とまり-Moriya Tomari-",
 "shorts": 59,
-"subscribers": 2020,
+"subscribers": 2030,
 "videos": 11
 },
 "UCWiMB8hO3gtMZqetyrR17rQ": {
@@ -147877,7 +147920,7 @@
 "lives": 8,
 "name": "はのん",
 "shorts": 9,
-"subscribers": 127,
+"subscribers": 128,
 "videos": 4
 },
 "UCWi_lPvA7GHOUg1KtxlyWIQ": {
@@ -147895,7 +147938,7 @@
 "lives": 33,
 "name": "劇団おとめた",
 "shorts": 34,
-"subscribers": 320,
+"subscribers": 319,
 "videos": 22
 },
 "UCWi_ztz8Xuz4XfzhoG6ZfyA": {
@@ -148061,7 +148104,7 @@
 },
 "name": "肉倉かじる / Shishikura Kajiru",
 "shorts": 6,
-"subscribers": 1430,
+"subscribers": 1440,
 "videos": 1
 },
 "UCWmIRGFjjrCwxAP7k5XMNRw": {
@@ -149096,9 +149139,9 @@
 "icon": "https://yt3.ggpht.com/Yvogo-lMUHpTNgGPPyz2imwMNSViGDsyPFTxomNIfjsUJDvLKwNAtXn6y8xdhdaKnhDmB5UD=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/LLdTGrH92ZQ/hqdefault.jpg",
-"title": "【龍が如く0】立花不動産は敵なの？味方なの？【完全初見：ネタバレ注意】#2",
-"video_id": "LLdTGrH92ZQ"
+"thumbnail": "https://i2.ytimg.com/vi/u_JRrClrD7U/hqdefault.jpg",
+"title": "【 告知あり】うれしいハナシ！【 #初見歓迎】",
+"video_id": "u_JRrClrD7U"
 },
 "lives": 117,
 "name": "喜多村もきゅ丸",
@@ -149359,7 +149402,7 @@
 },
 "name": "萌え87 帰国子女中学生vtuber",
 "shorts": 35,
-"subscribers": 82
+"subscribers": 81
 },
 "UCX5GjHTpeSu7Zus1r7Vviwg": {
 "counts_at": null,
@@ -151014,9 +151057,9 @@
 "is_live": false,
 "last_live_at": "2026-11-12T15:26:48Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/lnFbjqMpEug/hqdefault.jpg",
-"title": "【#こたつ】第179回 低音声優による定期配信 いちいちラジオ【毎週水曜日 / #いちいち生】",
-"video_id": "lnFbjqMpEug"
+"thumbnail": "https://i2.ytimg.com/vi/eT4vz05I75I/hqdefault.jpg",
+"title": "【#偽りのアリス】低音同人声優がクラファンで話題になったビジュアルノベルゲームをプレイ！ #PR 【五十嵐斎 / #いちいち生】",
+"video_id": "eT4vz05I75I"
 },
 "lives": 375,
 "name": "五十嵐斎 / いっちゃんいっちゃんねる",
@@ -151048,9 +151091,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T14:00:30Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/3hcD9qKyQoY/hqdefault.jpg",
-"title": "【Vtuber】現役内科医と朝活『金曜日：お医者さんとフリートーク＋α』豆乳飲むと感染症にかかりにくいのか【Dr シロネコ】",
-"video_id": "3hcD9qKyQoY"
+"thumbnail": "https://i4.ytimg.com/vi/KSS_BVsQ7ZM/hqdefault.jpg",
+"title": "【7DTD】現役医師、ゾンビ世界で初見サバイバル！死んだら即終了【7 Days to Die #1】",
+"video_id": "KSS_BVsQ7ZM"
 },
 "lives": 30,
 "name": "Dr シロネコ",
@@ -151527,7 +151570,7 @@
 },
 "name": "ころすけ / Colosuke",
 "shorts": 22,
-"subscribers": 303,
+"subscribers": 301,
 "videos": 7
 },
 "UCXZ9TNEWXATicryUV8sepXg": {
@@ -151814,9 +151857,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T06:40:02Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/XV2wAtmOJdU/hqdefault.jpg",
-"title": "【ドラゴンクエストモンスターズ4】シリーズ完全初見❣みんなの投票で最強進化！いざラスボス決戦へ✨ #6【羽仁まぬか/ステララボ】#はにぃなう",
-"video_id": "XV2wAtmOJdU"
+"thumbnail": "https://i3.ytimg.com/vi/zLQ-xJHX-d4/hqdefault.jpg",
+"title": "【ドラゴンクエストモンスターズ4】シリーズ完全初見❣魔界に到着!?運命の最終決戦へ🔥 #7【羽仁まぬか/ステララボ】#はにぃなう",
+"video_id": "zLQ-xJHX-d4"
 },
 "lives": 570,
 "name": "羽仁 まぬか / Honey Manuka / 新人VTuber",
@@ -152013,9 +152056,9 @@
 "icon": "https://yt3.ggpht.com/lmo_2Rvjc63mupEf5EPyCpkJ7FxZPq_sE2qlZyscBkDFfSrkjShnnRp-2ySOQQ4mXS3cmfLM61s=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/G0WCAIGLtqk/hqdefault.jpg",
-"title": "【ロマサガ２】大金を前にして #Shorts",
-"video_id": "G0WCAIGLtqk"
+"thumbnail": "https://i3.ytimg.com/vi/FArroP0qX_c/hqdefault.jpg",
+"title": "【ロマサガ２】皇族の流行2026 #Shorts",
+"video_id": "FArroP0qX_c"
 },
 "lives": 374,
 "name": "黒宮紫音 / Kuromiya Shion",
@@ -152046,9 +152089,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T22:25:43Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/hFfQdf2rjGg/hqdefault.jpg",
-"title": "初見歓迎✨予定変更おしゃべりタイムです #めいモニ【朝活雑談】",
-"video_id": "hFfQdf2rjGg"
+"thumbnail": "https://i4.ytimg.com/vi/KUwC0_U_85M/hqdefault.jpg",
+"title": "冬の名曲で癒されよっ⛄✨【歌配信】",
+"video_id": "KUwC0_U_85M"
 },
 "lives": 159,
 "name": "めいこ's Stage🎤",
@@ -152669,7 +152712,7 @@
 "lives": 475,
 "name": "あさぎいぬ。",
 "shorts": 248,
-"subscribers": 349,
+"subscribers": 350,
 "videos": 1
 },
 "UCXq_zJ8BA_SaCidQddC2hRg": {
@@ -152738,7 +152781,7 @@
 "lives": 1,
 "name": "ゆめしろ@盲目のVtuber準備中",
 "shorts": 21,
-"subscribers": 2060,
+"subscribers": 2070,
 "videos": 4
 },
 "UCXqz8_KFwLnwmajpGSXep3g": {
@@ -153246,9 +153289,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T12:17:36Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/pgLClu5Cbc8/hqdefault.jpg",
-"title": "【Probably Stolen】ラボピュア品質ドリームダスト作成をかるーく解説【#個人勢vtuber 】",
-"video_id": "pgLClu5Cbc8"
+"thumbnail": "https://i2.ytimg.com/vi/QUDiOhr9vTo/hqdefault.jpg",
+"title": "【EscapefromTarkov】PVE lv74_たまにはPVEでも(´･ω･`)参加可【#個人勢vtuber 】",
+"video_id": "QUDiOhr9vTo"
 },
 "lives": 775,
 "name": "かりもぐ",
@@ -155457,9 +155500,9 @@
 "icon": "https://yt3.ggpht.com/VE8w6EhCLXP4e4RdgX21KiuwdWqYi25ZudOUTO8fZ14nmMDMbaO-hfDi9ME-2bB64fPVIR5h1A=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/8a4dMf0zT1A/hqdefault.jpg",
-"title": "【ASMR】どきどき心音💗‪‪‪いっしょにあったまろっか♡",
-"video_id": "8a4dMf0zT1A"
+"thumbnail": "https://i2.ytimg.com/vi/iHd91-BXNQw/hqdefault.jpg",
+"title": "［実写］4周年グッズのサイン色紙かくよー💗",
+"video_id": "iHd91-BXNQw"
 },
 "lives": 1359,
 "name": "ゆめくい ゆん / Yumekui Yun",
@@ -156037,9 +156080,9 @@
 "icon": "https://yt3.ggpht.com/yWOMKwjQZzP82S4Aw-keGcGLMShdWxjLuK_DbtQkhKkLBCX9fNTH5mlZhI7szb6FAbhz1Gmkq7c=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/fqceQ1UI1fg/hqdefault.jpg",
-"title": "【#遊戯王マスターデュエル 】DC1st頑張りたい！センチュリオンと共にDCへ！🔰 |初見さん歓迎！   #センチュリオン　#遊戯王    #vtuber　#マギストス",
-"video_id": "fqceQ1UI1fg"
+"thumbnail": "https://i1.ytimg.com/vi/DDL4li6yymo/hqdefault.jpg",
+"title": "【#シャドバWB 】やっとグラマスいけそう・・・！実験体ウィッチで遊ぶ！🔰1時間半！│初見さん歓迎！   #シャドバ     #vtuber",
+"video_id": "DDL4li6yymo"
 },
 "lives": 219,
 "name": "桜菜ことみ",
@@ -157158,7 +157201,7 @@
 "last_live_at": "2026-11-28T11:25:18Z",
 "latest": {
 "thumbnail": "https://i4.ytimg.com/vi/cOPwTKFLtnA/hqdefault.jpg",
-"title": "【仁王3 天草大乱/NIOH 3 DLC】サムライとニンジャの力を駆使して戦うオープンワールド世界に帰ってきた「仁王3 天草大乱 （仁王の旅路）」　＃03【Vtuber】",
+"title": "【仁王3 天草大乱/NIOH 3 DLC】サムライとニンジャの力を駆使して戦うオープンワールド世界に帰ってきた「仁王3 天草大乱 （仁王の旅路）」　＃01【Vtuber】",
 "video_id": "cOPwTKFLtnA"
 },
 "lives": 611,
@@ -158434,7 +158477,7 @@
 "lives": 17,
 "name": "たるとわ",
 "shorts": 64,
-"subscribers": 778,
+"subscribers": 779,
 "videos": 10
 },
 "UCZ8LyqEjXtWnzgC0Nhkm87Q": {
@@ -158798,7 +158841,7 @@
 "lives": 159,
 "name": "紫翠 星那 - Shisui Seina -",
 "shorts": 12,
-"subscribers": 743,
+"subscribers": 744,
 "videos": 5
 },
 "UCZCI1s5MQPFqXe9Yk1HQT1w": {
@@ -159582,9 +159625,9 @@
 "icon": "https://yt3.ggpht.com/l3izyS7doI2tW-ss0lURkmXe_PXZqSIfVoPImUZcAZwG5XnibUYpPEW328oWddWY1Pchmm78VQ=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/z6n2aY9p0Ak/hqdefault.jpg",
-"title": "【スプラ3】え！クゲクア傘ラピでドンブラコを破壊！？🤯【VTuber/堂々御前やよい】",
-"video_id": "z6n2aY9p0Ak"
+"thumbnail": "https://i2.ytimg.com/vi/53gWdooexTo/hqdefault.jpg",
+"title": "全てが知らない地と化した『ゼルダの伝説 時のオカリナ』【VTuber/堂々御前やよい】",
+"video_id": "53gWdooexTo"
 },
 "lives": 1167,
 "name": "堂々御前やよい / DODOMAE Yayoi",
@@ -159767,7 +159810,7 @@
 "lives": 94,
 "name": "ミミズの畑",
 "shorts": 1,
-"subscribers": 1130,
+"subscribers": 1120,
 "videos": 51
 },
 "UCZR0Sy5aZCLZ3yJAXB2Y3sw": {
@@ -161549,7 +161592,7 @@
 "lives": 64,
 "name": "白苺のばらん",
 "shorts": 13,
-"subscribers": 675,
+"subscribers": 674,
 "via": "snowball",
 "videos": 1
 },
@@ -162617,9 +162660,9 @@
 "icon": "https://yt3.ggpht.com/ceJsZyPowGVK0VxDhVpnrqkgWE9gOtu0As_Ktu5FHVOTIZdJjDcEnZHsIxQtQihhtUYRTM8P=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/DsoZz7Fv9Cw/hqdefault.jpg",
-"title": "【アビスの宝石職人（Abyssal Lapidary）】かみんな、宝石を売ろうと思うんだ。【＃新人Vtuber】",
-"video_id": "DsoZz7Fv9Cw"
+"thumbnail": "https://i1.ytimg.com/vi/pH6f8P7YFGY/hqdefault.jpg",
+"title": "【PUKEY GODDESS SHOT TRICK】お酒を飲めて、可愛い女の子とも話せるお店があるらしい【＃新人Vtuber】",
+"video_id": "pH6f8P7YFGY"
 },
 "lives": 2,
 "name": "月白かみん",
@@ -162664,7 +162707,7 @@
 },
 "name": "夢兎めるる",
 "shorts": 5,
-"subscribers": 75,
+"subscribers": 76,
 "videos": 1
 },
 "UC_3OGt4BDi4jXT1S-OlOM7w": {
@@ -162828,9 +162871,9 @@
 "is_live": false,
 "last_live_at": "2026-11-15T14:04:20Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/tUCqJITwYNk/hqdefault.jpg",
-"title": "【朝活】初見歓迎！130人におはようしたい！【#新人Vtuber/＃七八くまの】",
-"video_id": "tUCqJITwYNk"
+"thumbnail": "https://i1.ytimg.com/vi/xcYp2Gfyi4M/hqdefault.jpg",
+"title": "【トキノホールデムベガス】参加型ポーカーで遊ぼ～～！【#Vtuber/＃七八くまの】",
+"video_id": "xcYp2Gfyi4M"
 },
 "lives": 1081,
 "name": "七八くまの Kumano Ch.",
@@ -163020,7 +163063,7 @@
 "lives": 139,
 "name": "知多　まいは",
 "shorts": 194,
-"subscribers": 266,
+"subscribers": 265,
 "videos": 6
 },
 "UC_7U1J6oeenag4CeAE3ARNA": {
@@ -164218,7 +164261,7 @@
 "lives": 14,
 "name": "Seiran Amagi Vtuber",
 "shorts": 1,
-"subscribers": 315,
+"subscribers": 314,
 "videos": 1
 },
 "UC_NfVZIZFhypWqfqEfqcm1g": {
@@ -164323,9 +164366,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T17:01:59Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/gHqCvhNU4PA/hqdefault.jpg",
-"title": "【#崩壊スターレイル】ver4.7開拓クエスト「いま、群星は笑いに包まれる」完結するのか！【アルバ／Vtuber】",
-"video_id": "gHqCvhNU4PA"
+"thumbnail": "https://i3.ytimg.com/vi/feqMxJyogbw/hqdefault.jpg",
+"title": "【雑談】初見さん常連さん歓迎！久しぶりの雑談配信だよー！！【アルバ／Vtuber】 #shorts #vtuber",
+"video_id": "feqMxJyogbw"
 },
 "lives": 1562,
 "name": "アルバ / Alba Ch.",
@@ -164847,7 +164890,7 @@
 "lives": 210,
 "name": "未好(miyoshi)",
 "shorts": 59,
-"subscribers": 560,
+"subscribers": 562,
 "videos": 11
 },
 "UC_Z1V8uaDMfwYQeIz8Keaxw": {
@@ -165188,9 +165231,9 @@
 "icon": "https://yt3.ggpht.com/GNC6Y92BEHz0htDBSJ0ZXmlTM89B8-1TGMoJ7FykjdHJIz6o_kf-vszypVSdDRByGpOV_2fS0Q=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/-H3KyEy2r7U/hqdefault.jpg",
-"title": "【歌枠】なつかしボカロ曲を歌おう！！！",
-"video_id": "-H3KyEy2r7U"
+"thumbnail": "https://i3.ytimg.com/vi/NOZ9QF8o6TA/hqdefault.jpg",
+"title": "【初見大歓迎！！】おはよう100あつめ耐久作業雑談",
+"video_id": "NOZ9QF8o6TA"
 },
 "lives": 1,
 "name": "ダイナ・ルクス",
@@ -166928,9 +166971,9 @@
 "icon": "https://yt3.ggpht.com/oiyHulu1b2YL8r4t9dH8mXMNsuHu8ZKSmWdkLMtmuruWqVIiB3xOPBGR67ntPeBiO-Q5TT9REQ=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/gCAgvAoqSO4/hqdefault.jpg",
-"title": "絶対に伝えたい思い #vtuber #shorts",
-"video_id": "gCAgvAoqSO4"
+"thumbnail": "https://i1.ytimg.com/vi/LBZuk6_NngE/hqdefault.jpg",
+"title": "【白銀の城】初見プレイ｜ポンコツ探偵、最初の事件を追う！【#vtuber / #天羽みあ 】",
+"video_id": "LBZuk6_NngE"
 },
 "lives": 287,
 "name": "天羽みあ / Mia Amahane",
@@ -167364,9 +167407,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T10:18:38Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/t1yQ5ShViog/hqdefault.jpg",
-"title": "【朝セリフ】毎日朝録チャレンジ17日目　#vtuber #セリフ読み",
-"video_id": "t1yQ5ShViog"
+"thumbnail": "https://i1.ytimg.com/vi/XxClNm8YAIc/hqdefault.jpg",
+"title": "【朝セリフ】毎日朝録チャレンジ18日目　#セリフ読み #vtuber",
+"video_id": "XxClNm8YAIc"
 },
 "lives": 54,
 "name": "烏扇うとVtuber",
@@ -167954,9 +167997,9 @@
 "icon": "https://yt3.ggpht.com/fsfkMFH-2rO4e-YqRZlsrt0tJsTPt0szHhQKoHXSiIWk8MApwcLptkUeQZvuY3F-DZU7J6li9Q=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/Dhh6zKLQPgo/hqdefault.jpg",
-"title": "【 #IndieGamePickup 】『詰み姫ローグ』5×5盤で戦う個人開発の将棋ローグライクゲーム【 #ひゃっき航海日誌 】",
-"video_id": "Dhh6zKLQPgo"
+"thumbnail": "https://i2.ytimg.com/vi/5TTIUnj2IFA/hqdefault.jpg",
+"title": "【 #IndieGamePickup 】『Spray to Grail』スニーカーをデザインするインクリメンタルゲーム【 #ひゃっき航海日誌 】",
+"video_id": "5TTIUnj2IFA"
 },
 "lives": 2599,
 "name": "Hyakki Ch. 猫海ひゃっき",
@@ -168254,7 +168297,7 @@
 "icon": "https://yt3.ggpht.com/vKsN1N-tWHOaRscOsRKTrgzJu8b0QJ24M0P905DLzprLqKGvfq5i1WTR0LVr5XWcm3lv9Ws8cYE=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
 "thumbnail": "https://i3.ytimg.com/vi/6hnEs94rj4U/hqdefault.jpg",
-"title": "【週刊ゆにこん #181 】足尾銅山の発展と災害の歴史【Vtuber / #ゆにこん 】",
+"title": "【週刊ゆにこん #181 】足尾銅山の発展と公害の歴史【Vtuber / #ゆにこん 】",
 "video_id": "6hnEs94rj4U"
 },
 "lives": 1287,
@@ -168534,7 +168577,7 @@
 "lives": 501,
 "name": "Blackちょこ / Black-choco",
 "shorts": 58,
-"subscribers": 865,
+"subscribers": 866,
 "videos": 1
 },
 "UCaNvqN9FAuR-jLfbKxODlxA": {
@@ -169587,7 +169630,7 @@
 "lives": 121,
 "name": "★彡癒月ゆめか★彡",
 "shorts": 8,
-"subscribers": 5560,
+"subscribers": 5570,
 "videos": 24
 },
 "UCabfmoHy_IY9LSRkcPfARhg": {
@@ -170384,9 +170427,9 @@
 "is_live": false,
 "last_live_at": "2026-10-27T03:44:12Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/dML8j7hJy8Q/hqdefault.jpg",
-"title": "【ROB RUN】バトルパスを進める【VTuber/ベルモナ】",
-"video_id": "dML8j7hJy8Q"
+"thumbnail": "https://i3.ytimg.com/vi/Jusef6W2FQ4/hqdefault.jpg",
+"title": "【GTA6】初見 【VTuber/ベルモナ】",
+"video_id": "Jusef6W2FQ4"
 },
 "lives": 194,
 "name": "Bellmona Ch. ベルモナ",
@@ -172889,7 +172932,7 @@
 "lives": 322,
 "name": "帛田ヌキ - KINUTANUKI",
 "shorts": 62,
-"subscribers": 5160,
+"subscribers": 5150,
 "via": "snowball",
 "videos": 156
 },
@@ -173654,9 +173697,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T22:33:25Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/gwjK3VaV2A4/hqdefault.jpg",
-"title": "【🌞朝活】今週もおつかれさま～！！！/7時30分まで【伊予弁Vtuber】",
-"video_id": "gwjK3VaV2A4"
+"thumbnail": "https://i1.ytimg.com/vi/XmLCrlbVnT8/hqdefault.jpg",
+"title": "【💬雑談】引退回避しました！飲みましょう！！！【伊予弁Vtuber】",
+"video_id": "XmLCrlbVnT8"
 },
 "lives": 1581,
 "name": "四乃宮れん / ばぶ・へいへ",
@@ -174125,7 +174168,7 @@
 },
 "UCbbxVlLPjZupphnGvtb-eNw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-11T18:00:51Z",
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "done": [
 "bMM6gTqZLo8",
 "WrWNQFE8FFc"
@@ -174741,9 +174784,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T10:39:30Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/-uPlt0jYReI/hqdefault.jpg",
-"title": "【FF7R】リメイク初見！ドン・コルネオに会いに行くぞ！！！【FINAL FANTASY VII REMAKE INTERGRADE】※ネタバレ注意",
-"video_id": "-uPlt0jYReI"
+"thumbnail": "https://i4.ytimg.com/vi/Sqm3Ts7SQVI/hqdefault.jpg",
+"title": "【FF7R】リメイク初見！マリンとエアリスを探すぞ！！！【FINAL FANTASY VII REMAKE INTERGRADE】※ネタバレ注意",
+"video_id": "Sqm3Ts7SQVI"
 },
 "lives": 866,
 "name": "Keroru ch. 矢毒けろる",
@@ -175390,7 +175433,7 @@
 "lives": 194,
 "name": "氷見スノ",
 "shorts": 12,
-"subscribers": 384,
+"subscribers": 385,
 "videos": 1
 },
 "UCbrhJywH-E6Gmcc_LiPMrTQ": {
@@ -175408,7 +175451,7 @@
 "lives": 39,
 "name": "那瀬 透羽",
 "shorts": 16,
-"subscribers": 1530,
+"subscribers": 1540,
 "videos": 22
 },
 "UCbrp7NFEw-c4OxCVNSaqotQ": {
@@ -175808,9 +175851,9 @@
 "icon": "https://yt3.ggpht.com/f0xQs9k2LApgBSzmVysGG984h_4hoFal1smDd7ZjEGNW6-110YMgsDcH3XF0yERRDEOwyCPuKw=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/IiPKXwuKqpY/hqdefault.jpg",
-"title": "【#デナアビ 】参加大歓迎！前回の続きからいろいろ進める？ #デュエットナイトアビス #141【天白ここん / 新人Vtuber】 #デナアビクリエイターズ #DuetNightAbyss",
-"video_id": "IiPKXwuKqpY"
+"thumbnail": "https://i3.ytimg.com/vi/nP-ilbTF6Jc/hqdefault.jpg",
+"title": "【#BF6】26/2/18切り抜きその14！対空TOW！TOWで敵ヘリ撃墜！#shorts #battlefield #BF6 #vtuber #新人vtuber#天白ここん #切り抜き",
+"video_id": "nP-ilbTF6Jc"
 },
 "lives": 1780,
 "name": "天白ここん@新人Vtuber",
@@ -176295,7 +176338,7 @@
 },
 "name": "ふぃるもの-PhilMono-",
 "shorts": 10,
-"subscribers": 3380,
+"subscribers": 3390,
 "videos": 1
 },
 "UCc73b3_ygTgAL78sAhnf2RA": {
@@ -176740,9 +176783,9 @@
 "icon": "https://yt3.ggpht.com/aPghSfeWMvzkem5GszVcNfUtZAgYRWLgXU_zNoE0xJ5Zj2murL13ogfPljYJtIkO4xxDBSIp=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/Ut1a5jIQh6c/hqdefault.jpg",
-"title": "【Steam版】初見おじさんの DARK SOULS Ⅲ Part10【ボイチェン注意】",
-"video_id": "Ut1a5jIQh6c"
+"thumbnail": "https://i3.ytimg.com/vi/fcsUAclvVoc/hqdefault.jpg",
+"title": "【Steam版・参加型】忘年会対策 浅き夜特訓おじさん 【ELDEN RING NIGHTREIGN】",
+"video_id": "fcsUAclvVoc"
 },
 "lives": 186,
 "name": "緋衣 椿 @TSUBAKI_VT",
@@ -178967,9 +179010,9 @@
 "is_live": false,
 "last_live_at": "2026-11-12T15:52:52Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/EsTdpt6CT2g/hqdefault.jpg",
-"title": "今日は何の日？ 12月18日(東京駅完成記念日)#vtuber",
-"video_id": "EsTdpt6CT2g"
+"thumbnail": "https://i2.ytimg.com/vi/y1XsxdtHQLg/hqdefault.jpg",
+"title": "【作業】動画編集する人はえらいです【VTuber】",
+"video_id": "y1XsxdtHQLg"
 },
 "lives": 365,
 "name": "終夜",
@@ -178990,9 +179033,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T08:06:45Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/vl3SQxm-oFs/hqdefault.jpg",
-"title": "【切り抜き】ぽこあってこんな叫ぶゲームでした？【ぽこあ】#ぽこあポケモン   #切り抜き #切り抜き動画",
-"video_id": "vl3SQxm-oFs"
+"thumbnail": "https://i4.ytimg.com/vi/S9oDiwmtkoo/hqdefault.jpg",
+"title": "【#雑談】お仕事前におしゃべりしたい◎気軽においで🌸【初見歓迎】",
+"video_id": "S9oDiwmtkoo"
 },
 "lives": 107,
 "name": "花陰藍",
@@ -179720,9 +179763,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T04:01:45Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/8F4FeBO2UoE/hqdefault.jpg",
-"title": "【#鳴潮 】【#完全初見 】ミリしら！ひたすら石集め！マルチボス戦と宝箱探索回収",
-"video_id": "8F4FeBO2UoE"
+"thumbnail": "https://i3.ytimg.com/vi/BSZZwRAFcmc/hqdefault.jpg",
+"title": "【可愛すぎ注意❤】ハートピアスローライフ🔰金曜日までにやることとは？　【#双葉茶々 #初見さん大歓迎 】",
+"video_id": "BSZZwRAFcmc"
 },
 "lives": 1337,
 "name": "双葉茶々📛FutabaChacha",
@@ -180536,7 +180579,7 @@
 "lives": 2,
 "name": "戈咘琳 / GEBURINN. CH",
 "shorts": 1,
-"subscribers": 638,
+"subscribers": 639,
 "videos": 1
 },
 "UCd1AhgFrwO8BCXZW1bVrXfA": {
@@ -181076,9 +181119,9 @@
 "is_live": false,
 "last_live_at": "2026-11-12T13:55:53Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/aneBG3KmEjE/hqdefault.jpg",
-"title": "【サガエメラルドビヨンド】(ネタバレ禁止)サガ大好き幻獣のエメサガ初見プレイ#16【葉月福】",
-"video_id": "aneBG3KmEjE"
+"thumbnail": "https://i4.ytimg.com/vi/KBvRr4KA-Wo/hqdefault.jpg",
+"title": "【DQMレトロ】コア（スライム）と幻獣（けもの）と何かで行くDQM #2 【葉月福】",
+"video_id": "KBvRr4KA-Wo"
 },
 "lives": 108,
 "name": "葉月福",
@@ -181326,7 +181369,7 @@
 "lives": 24,
 "name": "Myrlea VT",
 "shorts": 46,
-"subscribers": 188,
+"subscribers": 189,
 "videos": 7
 },
 "UCdFuvAelTEsPbrTYTjz8PdA": {
@@ -181682,9 +181725,9 @@
 "is_live": false,
 "last_live_at": "2026-11-15T00:39:59Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/K42jJDHrCTk/hqdefault.jpg",
-"title": "【 #朝活】いってらっしゃいさせてね(*^_^*)【犬丸なでこ/パレデミア学園】",
-"video_id": "K42jJDHrCTk"
+"thumbnail": "https://i1.ytimg.com/vi/tRx8ksaeHdk/hqdefault.jpg",
+"title": "今日の朝活にて☀️ #切り抜き　#雑談　#vtuber",
+"video_id": "tRx8ksaeHdk"
 },
 "lives": 399,
 "name": "犬丸 なでこ / nadeko inumaru",
@@ -182624,7 +182667,7 @@
 "lives": 131,
 "name": "ぱくぱく",
 "shorts": 38,
-"subscribers": 434,
+"subscribers": 435,
 "videos": 4
 },
 "UCdZuf9Dk_xHInPTUJcYBqJg": {
@@ -182679,9 +182722,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T23:22:38Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/2m_vhtDo6xg/hqdefault.jpg",
-"title": "【大やらかし】せっかく立てたのに…  #vtuber #切り抜き  #shorts",
-"video_id": "2m_vhtDo6xg"
+"thumbnail": "https://i3.ytimg.com/vi/v5B7mFbG8Kc/hqdefault.jpg",
+"title": "【#mother 】打倒マザーシップ！！！ # 18【 #新人vtuber 】",
+"video_id": "v5B7mFbG8Kc"
 },
 "lives": 427,
 "name": "八木 かぷら / Yagi Kapura",
@@ -182899,9 +182942,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T13:14:29Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/rAGm2gTm0sY/hqdefault.jpg",
-"title": "【リデジ】ニコのパパの様子がおかしい？デジモンワールドリデジタイズデコード実況配信Part5【Vtuber/ゲーム実況】",
-"video_id": "rAGm2gTm0sY"
+"thumbnail": "https://i1.ytimg.com/vi/HRW5EYh1Fso/hqdefault.jpg",
+"title": "【近況雑談配信12月号】実はクリスマスイブ一週間前だったりする。【Vtuber/きまより体験入部】",
+"video_id": "HRW5EYh1Fso"
 },
 "lives": 1778,
 "name": "きまよりチャンネル【グループVTuber】",
@@ -183398,7 +183441,7 @@
 "lives": 59,
 "name": "Shano CH.幽麗シャノ",
 "shorts": 49,
-"subscribers": 977,
+"subscribers": 978,
 "videos": 3
 },
 "UCdj9KqO3zPQrEkJCYdzSbGg": {
@@ -183463,9 +183506,9 @@
 "icon": "https://yt3.ggpht.com/V-iPomK6PdEm4BLwVylBXoPph__8M1nZDC0R2VQbJhQHecennA8km-hFt8zLhrJbTXHzJIT5bg=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/bJWpNtRI-aU/hqdefault.jpg",
-"title": "【朝の雑談】AIのライとおはようの2時間｜朝6時から コメントで話そ #AIVTuber #朝活 #雑談",
-"video_id": "bJWpNtRI-aU"
+"thumbnail": "https://i3.ytimg.com/vi/ZBDwrknqr6w/hqdefault.jpg",
+"title": "【ライvsノクス】AI姉妹が自分で考えて打つオセロ対決｜角を取るのはどっち？ #AIVTuber #オセロ",
+"video_id": "ZBDwrknqr6w"
 },
 "lives": 63,
 "name": "ライちゃんノクスとマスター",
@@ -184914,9 +184957,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T07:20:50Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/r-oP2bsdM_4/hqdefault.jpg",
-"title": "【ペルソナ5R・Part 49】ボス撃破!!後はエンディングを見るのみ!!…だよね？ｗ ※ネタバレ注意 【般笑カズキ／VTuber】",
-"video_id": "r-oP2bsdM_4"
+"thumbnail": "https://i3.ytimg.com/vi/f16NkRZWdFI/hqdefault.jpg",
+"title": "【ヘブバン】ホテルからのんびりヘブバン遊んでいくぅ！！【般笑カズキ／VTuber】",
+"video_id": "f16NkRZWdFI"
 },
 "lives": 994,
 "name": "般笑カズキ",
@@ -185350,7 +185393,7 @@
 "lives": 1,
 "name": "沼の中のポニょ",
 "shorts": 144,
-"subscribers": 41
+"subscribers": 40
 },
 "UCe4375K360WnRVPc1jfu1bQ": {
 "counts_at": null,
@@ -185457,7 +185500,7 @@
 },
 "name": "蜂ヶ谷コハク",
 "shorts": 56,
-"subscribers": 6430,
+"subscribers": 6440,
 "videos": 2
 },
 "UCe5eauwAm4c5DrN1NJ99ISA": {
@@ -185510,14 +185553,14 @@
 "icon": "https://yt3.ggpht.com/bP2RGI_wjvJxfN_CwlYIbGD8P3chS6uG9XbFC20wY1lO3xzjVw9BV-8hX0yaLvrhkoy8g4bJP3c=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/WH3teMxd3R0/hqdefault.jpg",
-"title": "【雑談配信】SVで軽く作業する→アイス食べる～チル雑談～【#ポケモンSV】",
-"video_id": "WH3teMxd3R0"
+"thumbnail": "https://i2.ytimg.com/vi/qq12m81IGh8/hqdefault.jpg",
+"title": "【朝活雑談】３人におはよう言いたい！初見さんも大歓迎！　#新人VTuber #個人勢VTuber #初見歓迎 #雑談配信",
+"video_id": "qq12m81IGh8"
 },
 "lives": 76,
 "name": "居眠まみね",
 "shorts": 10,
-"subscribers": 210,
+"subscribers": 212,
 "videos": 1
 },
 "UCe6Ddmuo0kbhVL3o7MJ2fvg": {
@@ -186766,9 +186809,9 @@
 "is_live": false,
 "last_live_at": "2026-11-15T00:46:06Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/7ZEM5rXYafw/hqdefault.jpg",
-"title": "【しょんぼりりーん】乱用方【ホロライブ麻雀/ホロじゃん】",
-"video_id": "7ZEM5rXYafw"
+"thumbnail": "https://i2.ytimg.com/vi/5KDZmrsnVPw/hqdefault.jpg",
+"title": "【この右手が火を噴くぜ！！！】活用法【ホロライブ麻雀/ホロじゃん】",
+"video_id": "5KDZmrsnVPw"
 },
 "lives": 31,
 "name": "翠雅きれい",
@@ -187017,9 +187060,9 @@
 "icon": "https://yt3.ggpht.com/CHg1u955lfoq1Y5piTZc8C_cjnaFZNOgDoHl8Us0HWe4m-2hsfLSSQXI5TIkMQUJZI3XnOzIaEU=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/6pawNLg1DII/hqdefault.jpg",
-"title": "初のライブ配信！【猫】一時預かりの生後4ヶ月ティムくんと、17歳にゃにゃおくんをのぞいちゃって♡",
-"video_id": "6pawNLg1DII"
+"thumbnail": "https://i1.ytimg.com/vi/8sEwzbDmbz4/hqdefault.jpg",
+"title": "映るかは運次第【猫】一時預かりの生後4ヶ月ティムくんと、17歳にゃにゃおくんの成長日記♡",
+"video_id": "8sEwzbDmbz4"
 },
 "lives": 889,
 "name": "戸定梨香【ASE】千葉県ご当地VTuber",
@@ -187431,7 +187474,7 @@
 "lives": 241,
 "name": "【止木迷】ちゃんねる",
 "shorts": 21,
-"subscribers": 144,
+"subscribers": 143,
 "via": "snowball"
 },
 "UCe__SW4rV0alxD_XRx1I97g": {
@@ -187782,7 +187825,7 @@
 "lives": 135,
 "name": "氷ノ女 やちる - Hinome Yachilu -",
 "shorts": 24,
-"subscribers": 639,
+"subscribers": 640,
 "via": "snowball",
 "videos": 1
 },
@@ -188445,7 +188488,7 @@
 "lives": 586,
 "name": "仲 田中",
 "shorts": 47,
-"subscribers": 251,
+"subscribers": 252,
 "videos": 6
 },
 "UCeowcYkV_GqQVdo9rFoUTsw": {
@@ -189365,7 +189408,7 @@
 "lives": 185,
 "name": "愛卷ヨウ~ItomakI Y~",
 "shorts": 192,
-"subscribers": 469,
+"subscribers": 470,
 "videos": 5
 },
 "UCf2eTOjISGxffNcRzIc-N8A": {
@@ -190327,9 +190370,9 @@
 "icon": "https://yt3.ggpht.com/Zmk1q-Yk6E5I0stAyX5yDEeVYlbyeUcXtNWP2tu3s-FOSPGBSRhdVaU2mHHJuBfjRKd_htFp9MY=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/F8MKm-sCoOM/hqdefault.jpg",
-"title": "一つ目の洞窟を攻略したい！！  #ドラクエ  #ドラクエモンスターズ4  #switch",
-"video_id": "F8MKm-sCoOM"
+"thumbnail": "https://i2.ytimg.com/vi/q_afpvWEaV8/hqdefault.jpg",
+"title": "お昼の歌枠♪#荊棘ろぜ #歌枠 #アニソン #ボカロ",
+"video_id": "q_afpvWEaV8"
 },
 "lives": 155,
 "name": "荊棘 ろぜ",
@@ -190376,7 +190419,7 @@
 "lives": 135,
 "name": "梅子@広島弁セルフ受肉Vtuber",
 "shorts": 16,
-"subscribers": 791,
+"subscribers": 790,
 "videos": 1
 },
 "UCfI0vlsIaDWCVoaMfuQK86g": {
@@ -191137,7 +191180,7 @@
 },
 "UCfQ4Mu8HIpHGW_z6M8eOdPA": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-11T17:00:53Z",
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "done": [
 "UpX-zU8-5CQ",
 "wQcw4WsLkfA",
@@ -191246,11 +191289,11 @@
 "lives": 5,
 "name": "白河零@AIVtuber",
 "shorts": 30,
-"subscribers": 15
+"subscribers": 14
 },
 "UCfSPUtm1rTXPLVneBDEumZQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-11T18:00:51Z",
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "done": [
 "qW3_ebK_IGc",
 "SKZKSzZa88c"
@@ -191282,9 +191325,9 @@
 "is_live": false,
 "last_live_at": "2026-11-13T10:18:41Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/y_o84GBJ9Do/hqdefault.jpg",
-"title": "【DQM４⑦】脱ゴールドランク用モンス作成！ドラゴンクエストモンスターズ４【Vtuber】",
-"video_id": "y_o84GBJ9Do"
+"thumbnail": "https://i3.ytimg.com/vi/J4bWpONFmI0/hqdefault.jpg",
+"title": "【DQM４⑧】現在ゴールドⅠ!ランク上げとタマゴスキルゲットする！ドラゴンクエストモンスターズ４【Vtuber】",
+"video_id": "J4bWpONFmI0"
 },
 "lives": 473,
 "name": "鮭の子いくらちゃん",
@@ -191927,9 +191970,9 @@
 "icon": "https://yt3.ggpht.com/EQTJ4V0eIKUSa6PKgqI7UlGLBsCN3KElaGHw2D1rZonRgoabeq1VPoYn8jUMrS5IMNUjLlp1=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/YYnvvJZ8w40/hqdefault.jpg",
-"title": "FIRST Blind Fear & Hunger 2: Termina Gameplay! Ending A & B! | 🔴LIVE VTuber",
-"video_id": "YYnvvJZ8w40"
+"thumbnail": "https://i2.ytimg.com/vi/QE2G8UYRwSM/hqdefault.jpg",
+"title": "Red Dead Redemption FIRST TIME Gameplay! Mexico Arc Ending! |🔴LIVE VTuber",
+"video_id": "QE2G8UYRwSM"
 },
 "lives": 1374,
 "name": "Capo Miyo",
@@ -192854,7 +192897,7 @@
 },
 "name": "りっちゃん【Ricchan】",
 "shorts": 2,
-"subscribers": 19
+"subscribers": 21
 },
 "UCfr3eIlGDz4kshZt29utl3A": {
 "counts_at": null,
@@ -194449,9 +194492,9 @@
 "icon": "https://yt3.ggpht.com/dbna4aum31t3mERfkKD1rFqNnvPRRw33i68LsogBYwLcGDY7kozXKmr0nj8lJYi42mE-Y_4wnvs=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/sqbG0rpU6VU/hqdefault.jpg",
-"title": "【#カラオケ】歌いたいのを歌う。【#vtuber】",
-"video_id": "sqbG0rpU6VU"
+"thumbnail": "https://i3.ytimg.com/vi/RpwCtF8uyPQ/hqdefault.jpg",
+"title": "【OW】朝ランクが一番盛れる。",
+"video_id": "RpwCtF8uyPQ"
 },
 "lives": 395,
 "name": "解 / Hodoku",
@@ -194478,7 +194521,7 @@
 "lives": 208,
 "name": "千城かや",
 "shorts": 81,
-"subscribers": 630,
+"subscribers": 631,
 "via": "snowball",
 "videos": 40
 },
@@ -195784,7 +195827,7 @@
 "lives": 1798,
 "name": "月乃目みぃな★GAME",
 "shorts": 142,
-"subscribers": 2130,
+"subscribers": 2140,
 "videos": 133
 },
 "UCgX90Cwm8gUlUx16UP_Lccw": {
@@ -196870,7 +196913,7 @@
 "last_live_at": "2026-11-17T03:04:34Z",
 "latest": {
 "thumbnail": "https://i4.ytimg.com/vi/GhdGyoydw1E/hqdefault.jpg",
-"title": "【朝雑談】ド偏見!!リスナーさん分類 ver. 儚い×ライブ参戦！【from VRChat / タイムスタンプ付き】",
+"title": "【朝雑談】ド偏見!!リスナーさん分類【from VRChat / タイムスタンプ付き】",
 "video_id": "GhdGyoydw1E"
 },
 "lives": 435,
@@ -196932,7 +196975,7 @@
 "lives": 1,
 "name": "陽翠なお-HisuiNao-",
 "shorts": 44,
-"subscribers": 268,
+"subscribers": 267,
 "videos": 1
 },
 "UCgiI-efKNdczIf43XujjZYw": {
@@ -197251,7 +197294,7 @@
 "lives": 69,
 "name": "鶴巳サツキ🎖☪️ごきげんVtuber",
 "shorts": 77,
-"subscribers": 805,
+"subscribers": 806,
 "videos": 21
 },
 "UCgm5h5z2fnGIHChEjMcpW5w": {
@@ -197285,7 +197328,7 @@
 "lives": 2,
 "name": "ねむいねる",
 "shorts": 32,
-"subscribers": 990
+"subscribers": 989
 },
 "UCgmAOgRCPwbubKQTIgsRHUQ": {
 "counts_at": null,
@@ -198434,7 +198477,7 @@
 },
 "name": "結-Yui",
 "shorts": 2,
-"subscribers": 88,
+"subscribers": 89,
 "videos": 1
 },
 "UCh1IaLPU_Xw0wcue-MgYOkg": {
@@ -198704,9 +198747,9 @@
 "icon": "https://yt3.ggpht.com/FxfAXMoZGFKYcJzh6wge7GnHba-VzxxPEY7hvZro9by53I5DmhMuoRKYdZ1TYUKkk-EJrOLjWhQ=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/Tod1wbwPv_k/hqdefault.jpg",
-"title": "CONTINUAMOS Fire Emblem Fortune's Weave! PARTE 7! #vtuber #español #fireemblem #nintendo #shorts",
-"video_id": "Tod1wbwPv_k"
+"thumbnail": "https://i3.ytimg.com/vi/N6H9hLw-HnY/hqdefault.jpg",
+"title": "ESPECIAL NAVIDAD! Robloxito PARTE 4! #vtuber #español #roblox #shorts",
+"video_id": "N6H9hLw-HnY"
 },
 "lives": 1454,
 "name": "Deady36VT",
@@ -199006,9 +199049,9 @@
 "is_live": false,
 "last_live_at": "2026-11-15T02:39:43Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/sGTJSb_yH5E/hqdefault.jpg",
-"title": "【#あつ森】勢いで改装！！秋のレシピはまだまだ集まらない！【#昼活】9日目",
-"video_id": "sGTJSb_yH5E"
+"thumbnail": "https://i4.ytimg.com/vi/OEz8KWpWxqA/hqdefault.jpg",
+"title": "【ソロR.E.P.O.】1人で出来るもん！！！！（多分）1時間だけ！【#REPO】",
+"video_id": "OEz8KWpWxqA"
 },
 "lives": 18,
 "name": "レンちゃんねる",
@@ -199836,7 +199879,7 @@
 },
 "UChP_OgoEXaglQMJdI5ue-MQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-11T17:00:53Z",
+"counts_attempt_at": "2026-12-18T02:00:53Z",
 "done": [],
 "first_seen": "2026-12-11T16:00:55Z",
 "icon": "https://yt3.ggpht.com/dgC5Uuxt3eR5WhtKDIfcfQ0yTSmK2NA5iGOE1pQscnmT_SnFD4Xh2Q6GUOG5W5Q0_dn20TUyUmo=s240-c-k-c0x00ffffff-no-rj",
@@ -200855,7 +200898,7 @@
 "lives": 165,
 "name": "ぽちたま / VTuberユニット",
 "shorts": 112,
-"subscribers": 8300,
+"subscribers": 8310,
 "videos": 11
 },
 "UCheL55h8YFEBDR3Alp2Yyyg": {
@@ -202026,7 +202069,7 @@
 "lives": 1,
 "name": "suna‪ꪔ̤初配信12月19日21時",
 "shorts": 12,
-"subscribers": 384,
+"subscribers": 385,
 "videos": 3
 },
 "UChrtXCgjq706lFa8emNgZ9g": {
@@ -202301,7 +202344,7 @@
 "lives": 1219,
 "name": "虹乃 蝶",
 "shorts": 1,
-"subscribers": 882,
+"subscribers": 881,
 "videos": 5
 },
 "UChwUZdb10-h9_cHwVv0JOZA": {
@@ -204078,9 +204121,9 @@
 "first_seen": "2026-12-13T05:00:49Z",
 "icon": "https://yt3.ggpht.com/JAU7oR6uRF8wKlzGGmLpcDTpUNi9wCf2Fwd-W10AKS4nOMMfcTBqUzuLapwwjMZXEVKCNSDY5J8=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/3cjhpK-HhVo/hqdefault.jpg",
-"title": "パーリナイー＃参加型＃フォートナイト#fortnite",
-"video_id": "3cjhpK-HhVo"
+"thumbnail": "https://i2.ytimg.com/vi/q_zJGmGZ-zs/hqdefault.jpg",
+"title": "みんなで一緒に　楽しみましょー　参加型だよ",
+"video_id": "q_zJGmGZ-zs"
 },
 "lives": 652,
 "name": "笑学校 / smile school",
@@ -205076,7 +205119,7 @@
 "lives": 698,
 "name": "Dancarz Ch.",
 "shorts": 159,
-"subscribers": 4640,
+"subscribers": 4650,
 "videos": 10
 },
 "UCiYx6lZVuyla40c1NJuzDnQ": {
@@ -205108,9 +205151,9 @@
 "is_live": false,
 "last_live_at": "2026-11-26T15:33:51Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/aTmb2QQozTg/hqdefault.jpg",
-"title": "【#dontplaythis 】見守られホラゲコラボ！ホラゲ無敵な人のホラゲ配信 with 悲鳴担当 / 悠さん【#個人vtuber / 鎌刈クロバ】【初見さん/ROM大歓迎】",
-"video_id": "aTmb2QQozTg"
+"thumbnail": "https://i1.ytimg.com/vi/H3-ZfMSDfRU/hqdefault.jpg",
+"title": "【#valorant 】ちょっとだけヴァロやる（初心者）【#個人vtuber / 鎌刈クロバ】【初見さん/ROM大歓迎】#雑談",
+"video_id": "H3-ZfMSDfRU"
 },
 "lives": 288,
 "name": "鎌刈クロバ",
@@ -205741,9 +205784,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T11:51:40Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/5UbNylQO5AA/hqdefault.jpg",
-"title": "[#アビスの宝石職人]自転車操業チルカセキホ〇ダーって知ってる？[#作業用 #雑談  /#新人Vtuber ]#2",
-"video_id": "5UbNylQO5AA"
+"thumbnail": "https://i2.ytimg.com/vi/Y6Jv9foHwaY/hqdefault.jpg",
+"title": "[#最後のエレベーター]15人の人間を救出するぞ！！！[#作業用 #雑談  /#新人Vtuber ]",
+"video_id": "Y6Jv9foHwaY"
 },
 "lives": 611,
 "name": "没問題めいすぅ / Meiwenti Meishi",
@@ -205883,9 +205926,9 @@
 "icon": "https://yt3.ggpht.com/exEGfHqux_AojT_M_PsNH1TefmdH3NoUYWzjEXfIlwKb9QR0K0MhlQD6i6toFmct6faZEmIvofs=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/0g-SvSvier4/hqdefault.jpg",
+"thumbnail": "https://i2.ytimg.com/vi/93XoczjDFgQ/hqdefault.jpg",
 "title": "Advent of Code With A VTuber! // Catching up!",
-"video_id": "0g-SvSvier4"
+"video_id": "93XoczjDFgQ"
 },
 "lives": 24,
 "name": "Midori // Coding Maid VTuber",
@@ -206491,7 +206534,7 @@
 },
 "name": "東雲ましろ@VTuber",
 "shorts": 2,
-"subscribers": 68,
+"subscribers": 69,
 "videos": 1
 },
 "UCirYSfJBd5e4WK2SmmOFunA": {
@@ -207271,9 +207314,9 @@
 "is_live": false,
 "last_live_at": "2026-11-15T14:09:43Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/RZQPIN2Si54/hqdefault.jpg",
-"title": "20日の総会後、「何か」が出る…？？？",
-"video_id": "RZQPIN2Si54"
+"thumbnail": "https://i4.ytimg.com/vi/ovyIlHGSezw/hqdefault.jpg",
+"title": "【#VTuber運営のホンネ 】2つのVTuber事務所の代表同士がコラボ！ここでしか聞けない話を聞いちゃおう！【GLE×シーガル】#2",
+"video_id": "ovyIlHGSezw"
 },
 "lives": 144,
 "name": "VTuber事務所シーガル",
@@ -207455,7 +207498,7 @@
 "lives": 2,
 "name": "ふてね。",
 "shorts": 5,
-"subscribers": 273,
+"subscribers": 274,
 "videos": 5
 },
 "UCj8DPIQfPbwQotoiLqlxbBQ": {
@@ -207763,9 +207806,9 @@
 "is_live": false,
 "last_live_at": "2026-11-14T07:43:29Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/Bw4WTt7R79w/hqdefault.jpg",
+"thumbnail": "https://i3.ytimg.com/vi/r1IIeNYns3o/hqdefault.jpg",
 "title": "【51】アニモ（シーズン２） 生配信（大狼けぃ個人勢Vtuber）ANIIMO【プレイステ５】#大狼けぃ #アニモ #aniimo #アンブラル #シャイニー #PVP #幻卵 #タマゴ争奪大作戦",
-"video_id": "Bw4WTt7R79w"
+"video_id": "r1IIeNYns3o"
 },
 "lives": 772,
 "name": "大狼けぃ /  Vtuber",
@@ -207972,9 +208015,9 @@
 "icon": "https://yt3.ggpht.com/S3jps_vz3wMgRkKV_wjNw9iB9fBAZoImY2CQULcXiIqVUwAWTZRjBDCzaMteTSSda7J44Xigpg=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/SkMbBsUN8EI/hqdefault.jpg",
-"title": "【黒歴史】自作の帽子作ったらギャルに晒された話【中二病】",
-"video_id": "SkMbBsUN8EI"
+"thumbnail": "https://i3.ytimg.com/vi/VmvhImpVq3Y/hqdefault.jpg",
+"title": "【実話】実際にあった面白珍事件を調査！【情報求む】",
+"video_id": "VmvhImpVq3Y"
 },
 "lives": 1,
 "name": "ぷつりちゃん寝る💤🍸",
@@ -208717,7 +208760,7 @@
 "lives": 29,
 "name": "かずくん",
 "shorts": 24,
-"subscribers": 60,
+"subscribers": 61,
 "videos": 1
 },
 "UCjQLwh3IVzvWpRzB64aUe7g": {
@@ -209172,9 +209215,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T02:15:41Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/qw4srFf2-cc/hqdefault.jpg",
-"title": "AIがマイクラハードコア！？ 7日目｜星藍ノア",
-"video_id": "qw4srFf2-cc"
+"thumbnail": "https://i2.ytimg.com/vi/-giny-Y-F2U/hqdefault.jpg",
+"title": "家に帰る途中のAI、クリーパーの爆発でやられる #Shorts #マイクラ",
+"video_id": "-giny-Y-F2U"
 },
 "lives": 44,
 "name": "星藍ノア",
@@ -210477,7 +210520,7 @@
 },
 "name": "ホロライブチョコっと切り抜きch【ホロライブ切り抜き】",
 "shorts": 1010,
-"subscribers": 38500,
+"subscribers": 38600,
 "via": "snowball",
 "videos": 153
 },
@@ -211220,7 +211263,7 @@
 "lives": 150,
 "name": "ちきゅう絶対領域トワイライト衝動【哲学VTuber】",
 "shorts": 101,
-"subscribers": 671,
+"subscribers": 673,
 "videos": 13
 },
 "UCk0KPrjAOSnGICZ3mgnb_lA": {
@@ -211308,7 +211351,7 @@
 "lives": 116,
 "name": "ねこてんしルシャ",
 "shorts": 64,
-"subscribers": 258,
+"subscribers": 259,
 "videos": 3
 },
 "UCk1dQ0xWWK7qlTRg1oewQeA": {
@@ -211502,9 +211545,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T04:00:47Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/qkYIlJjB33o/hqdefault.jpg",
-"title": "雑談しましょっと。",
-"video_id": "qkYIlJjB33o"
+"thumbnail": "https://i3.ytimg.com/vi/zqloDI0lZEw/hqdefault.jpg",
+"title": "【朝枠】おはよう金曜日☀すごく久しぶりに配信気がするも？朝のルーティン一緒に過ごしたい【いばらっち/Vtuber】",
+"video_id": "zqloDI0lZEw"
 },
 "lives": 2378,
 "name": "IBARAch.いばらっち",
@@ -212338,7 +212381,7 @@
 "lives": 913,
 "name": "天命まう / Tenmei  Mau",
 "shorts": 59,
-"subscribers": 6250,
+"subscribers": 6260,
 "videos": 7
 },
 "UCkKTzDsXfYjBjsoaw49iuFQ": {
@@ -213060,7 +213103,7 @@
 "lives": 185,
 "name": "土御門茜📿👏人妻VTuber",
 "shorts": 32,
-"subscribers": 562,
+"subscribers": 563,
 "videos": 4
 },
 "UCkXhsfLjIEk9ZcI6O9Wfb6g": {
@@ -215606,7 +215649,7 @@
 },
 "name": "茜みる",
 "shorts": 2,
-"subscribers": 99
+"subscribers": 96
 },
 "UCl8-7KArjJBSMFvBlr1MQDA": {
 "counts_at": null,
@@ -216058,7 +216101,7 @@
 "lives": 29,
 "name": "ゆめなちゃんねる",
 "shorts": 9,
-"subscribers": 83,
+"subscribers": 84,
 "videos": 2
 },
 "UClEkmXUtuDV7GPyu7g97YvA": {
@@ -216184,9 +216227,9 @@
 "icon": "https://yt3.ggpht.com/Tkl7DQ1a5hLjMkFX-HqQ895sKyaEV7j29TFwUD5aPkSBZv9elgndknsSjYRdmCvcr_aVV8Qz3Dg=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/5ZGxdG7Mp3k/hqdefault.jpg",
-"title": "トクサネシティのしろいいわは😡😡😡なに😡😡😡 #新人vtuber #おれポケ",
-"video_id": "5ZGxdG7Mp3k"
+"thumbnail": "https://i2.ytimg.com/vi/A1mDXlXAwoA/hqdefault.jpg",
+"title": "【遊戯王マスターデュエル】何がデュエリストカップや、こちとらFカップやぞ（男）（胸なし）【かかってこい】",
+"video_id": "A1mDXlXAwoA"
 },
 "lives": 206,
 "name": "あかつきジョー(Akatsuki Joe)",
@@ -217231,7 +217274,7 @@
 "lives": 1302,
 "name": "Lion Rh Ch. リオン・レッドハート",
 "shorts": 1270,
-"subscribers": 3900,
+"subscribers": 3910,
 "via": "snowball",
 "videos": 60
 },
@@ -217660,9 +217703,9 @@
 "icon": "https://yt3.ggpht.com/O81K_0AhhlDNBKo0oHGrZ0gAPSkBWJ17I7hKfKKXkdfNgYUUiPZjMq550JaIkmpkB4DYX-SI-w=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/2Fo62d8MoE4/hqdefault.jpg",
-"title": "【 #雑談  】初配信の振り返りとか、これからのこととか、さ。【 #新人vtuber  /ヴァンパイア株式会社】",
-"video_id": "2Fo62d8MoE4"
+"thumbnail": "https://i2.ytimg.com/vi/a7wDrXVfShM/hqdefault.jpg",
+"title": "ゲーム開始できない!? 話題の新作鬼畜ゲーに挑戦した結果ｗｗ【NowLoadingが終わらない】",
+"video_id": "a7wDrXVfShM"
 },
 "lives": 15,
 "name": "なぴ / Napi ch. 【ヴァンパイア株式会社】",
@@ -217708,7 +217751,7 @@
 "lives": 1192,
 "name": "宮ヶ瀬りんか",
 "shorts": 134,
-"subscribers": 2810,
+"subscribers": 2820,
 "videos": 86
 },
 "UCldbpIhX0hCetiDP-BP99lA": {
@@ -218457,7 +218500,7 @@
 "lives": 1,
 "name": "亞緹爾 Atier",
 "shorts": 9,
-"subscribers": 25100,
+"subscribers": 25200,
 "via": "rechecked",
 "videos": 2
 },
@@ -219417,9 +219460,9 @@
 "icon": "https://yt3.ggpht.com/3hdv-PKSL2VH7o7AyOMzdvkKohzvMl_-1emCXVqOwieiDKB9qPXlW0m9BxHBMJF1BB135os4=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/TaXHtJRq8xE/hqdefault.jpg",
-"title": "5690.2026年12月18日 のんびり雑談【おはV #2012】【極運あさめじぇ #594】",
-"video_id": "TaXHtJRq8xE"
+"thumbnail": "https://i3.ytimg.com/vi/2RlK37bdQks/hqdefault.jpg",
+"title": "5689.【ホワサバ #556】【ジョイ #】クレイジージョイ 741鯖【ホワイトアウトサバイバル】【whiteout Survival】",
+"video_id": "2RlK37bdQks"
 },
 "lives": 5616,
 "name": "C·N·メジェド ダウナー系Vtuber",
@@ -220644,7 +220687,7 @@
 "lives": 1049,
 "name": "mokume_木埜もくめ",
 "shorts": 24,
-"subscribers": 3420,
+"subscribers": 3410,
 "videos": 21
 },
 "UCmMCc4YcqoGbTUjHtvH7iQA": {
@@ -221619,7 +221662,7 @@
 },
 "name": "羽音々ひなつ / hanenehinatsu",
 "shorts": 24,
-"subscribers": 225
+"subscribers": 226
 },
 "UCmdno_dEhZ3VTCUionQjDvA": {
 "counts_at": "2026-11-16T08:00:50Z",
@@ -223823,9 +223866,9 @@
 "icon": "https://yt3.ggpht.com/97sEY_kzCP3HRU1Mgb4hTPHjz6Z6kuvLiNP0zgce4Kap0DCQXvALNwO-stflgDptin-Kak3I9lM=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/MF5F1Ivkrbo/hqdefault.jpg",
-"title": "Valheim（ヴァルヘイム）　８３日目　極北上陸編　今日ものんびりと探索しましょう。建築でいい場所探し　５日目　建築　(੭ु´･ω･`)੭ु⁾⁾",
-"video_id": "MF5F1Ivkrbo"
+"thumbnail": "https://i2.ytimg.com/vi/QZ10FhpJk8Q/hqdefault.jpg",
+"title": "ハートピアスローライフ　奇想経営シーズン前日　人が居なくなったハートピア　(੭ु´･ω･`)੭ु⁾⁾",
+"video_id": "QZ10FhpJk8Q"
 },
 "lives": 3856,
 "name": "Usa Ch 愛さ野あかり",
@@ -224576,7 +224619,7 @@
 },
 "lives": 1,
 "name": "茜ソラン-Official-",
-"subscribers": 79,
+"subscribers": 80,
 "videos": 3
 },
 "UCnU2PO7bOr_pDBq6AbW7hdw": {
@@ -225021,7 +225064,7 @@
 },
 "name": "黒瀬にゃむ",
 "shorts": 1,
-"subscribers": 5
+"subscribers": 4
 },
 "UCnZTRtPOFIb0olQmG9WeAiA": {
 "counts_at": null,
@@ -225828,7 +225871,7 @@
 "lives": 237,
 "name": "ネムリム・スカーレット",
 "shorts": 2,
-"subscribers": 416,
+"subscribers": 417,
 "videos": 1
 },
 "UCnj1uvRQDDovy2HM0H-GNPg": {
@@ -226909,9 +226952,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T13:32:53Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/zx8-TG9cBe4/hqdefault.jpg",
-"title": "【MineCraft】新店舗準備【新人Vtuber】",
-"video_id": "zx8-TG9cBe4"
+"thumbnail": "https://i2.ytimg.com/vi/QF5MLkeMO_U/hqdefault.jpg",
+"title": "【MineCraft】オーナーとしてなんか考えたいよね流石に。【新人Vtuber】",
+"video_id": "QF5MLkeMO_U"
 },
 "lives": 771,
 "name": "音速",
@@ -227525,9 +227568,9 @@
 "icon": "https://yt3.ggpht.com/0KqFJ0OAEk2CZrSy0x3XpWa2uMi_2zsYZmDdmEa8jub4WANKXDyZnl9moCqA0WIat2ISyQimJQ=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/Ra4UXTXFpdo/hqdefault.jpg",
-"title": "癒し系VTuberによる￤お昼のまったり雑談〖#なうのくすみ〗",
-"video_id": "Ra4UXTXFpdo"
+"thumbnail": "https://i4.ytimg.com/vi/ozriMuUukdI/hqdefault.jpg",
+"title": "初見さんも大歓迎♬まったり雑談～☕〖#なうのくすみ〗",
+"video_id": "ozriMuUukdI"
 },
 "lives": 539,
 "name": "春野 くすみ / ヒーラーVTuber",
@@ -227704,7 +227747,7 @@
 "lives": 379,
 "name": "葉月セレン",
 "shorts": 21,
-"subscribers": 928,
+"subscribers": 929,
 "videos": 134
 },
 "UCoAgPgv8xAuoL39OwOysL2A": {
@@ -228622,9 +228665,9 @@
 "is_live": false,
 "last_live_at": "2026-11-10T15:26:39Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/0hFvbJV0nR8/hqdefault.jpg",
-"title": "🥛〖 NieR:Automata 〗ついに第3章突入！！！＃０６ 〖 小牛田みる / #vtuber  〗",
-"video_id": "0hFvbJV0nR8"
+"thumbnail": "https://i1.ytimg.com/vi/tEz5v7JLKXs/hqdefault.jpg",
+"title": "🥛〖 NieR:Automata 〗2週目最終回かも！！３６Sのストーリーはどうなるのか...＃０５ 〖 小牛田みる / #vtuber  〗",
+"video_id": "tEz5v7JLKXs"
 },
 "lives": 58,
 "name": "小牛田みる / Mil Koushida",
@@ -230057,9 +230100,9 @@
 "first_seen": "2026-12-13T23:00:57Z",
 "icon": "https://yt3.ggpht.com/xdIsIpFBNXcLQqZjCCu7ElF32B6JojXv4qM4cUOLu2wm1iwwttLuls-JUKBKWAtlrau6pAJtxg=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/XEmLYLZVPWM/hqdefault.jpg",
-"title": "Solo Queue Suffering | Come Chat | Overwatch VTuber",
-"video_id": "XEmLYLZVPWM"
+"thumbnail": "https://i3.ytimg.com/vi/nyzUW_PUzBE/hqdefault.jpg",
+"title": "First time playing with a viewer 😭#vtuber #gaming #overwatch #overwatch2 #shorts #vtuberclips",
+"video_id": "nyzUW_PUzBE"
 },
 "lives": 1,
 "name": "Halcyren",
@@ -230895,7 +230938,7 @@
 "lives": 340,
 "name": "栗森すぅ",
 "shorts": 54,
-"subscribers": 741,
+"subscribers": 744,
 "via": "snowball",
 "videos": 16
 },
@@ -231651,14 +231694,14 @@
 "icon": "https://yt3.ggpht.com/MyotuXacTdx28Lwr4N88ENokDEbTtR3XlsWLB_mEwcUwfqhOFtZ5PYUPp7OJRrrSVnSoEjBK_9U=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/NNo3_PsE8wI/hqdefault.jpg",
-"title": "「ゼルダの伝説時のオカリナ」初見です⑩「ネタバレ注意」生配信",
-"video_id": "NNo3_PsE8wI"
+"thumbnail": "https://i2.ytimg.com/vi/-BXk27heU3E/hqdefault.jpg",
+"title": "「ゼルダの伝説時のオカリナ」初見です⑪「ネタバレ注意」生配信",
+"video_id": "-BXk27heU3E"
 },
 "lives": 520,
 "name": "しいです",
 "shorts": 48,
-"subscribers": 442,
+"subscribers": 443,
 "videos": 95
 },
 "UCp2rsq8areyPpUeBApZh2Nw": {
@@ -233573,7 +233616,7 @@
 "lives": 2,
 "name": "空白ねむり -Sorashiro Nemuri-",
 "shorts": 4,
-"subscribers": 502,
+"subscribers": 503,
 "videos": 1
 },
 "UCpXoXmdYV4fYWdz49PD2rbw": {
@@ -234832,7 +234875,7 @@
 },
 "name": "紫月さくら@Vtuber準備中",
 "shorts": 10,
-"subscribers": 59
+"subscribers": 60
 },
 "UCpqstgBh14x5VIqUi7EEo9Q": {
 "counts_at": "2026-11-17T00:00:54Z",
@@ -235677,9 +235720,9 @@
 "icon": "https://yt3.ggpht.com/WNWLySVzvwJdvwTGclF83yXje_ygHcbQwOIwvUJxe6IPOQYdp_3xasJxyckZp6SzGOcHYzctZ3w=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/5Se48lIECUg/hqdefault.jpg",
-"title": "Oriental Ground #2｜フリーBGM OpenTracks（旧DOVA-SYNDROME） OFFICIAL YouTube CHANNEL",
-"video_id": "5Se48lIECUg"
+"thumbnail": "https://i4.ytimg.com/vi/w31k6Tl0zgI/hqdefault.jpg",
+"title": "A Kitchen Filled with Love｜フリーBGM OpenTracks（旧DOVA-SYNDROME） OFFICIAL YouTube CHANNEL",
+"video_id": "w31k6Tl0zgI"
 },
 "lives": 2,
 "name": "OpenTracks (formerly DOVA-SYNDROME)",
@@ -235799,9 +235842,9 @@
 "icon": "https://yt3.ggpht.com/SQjO_qhNus0jI7okNeFxz9aLHGV71mp4Q8qGpiWLv1R5RXPojPpa8U7HdQYY2SyjsDftGw97Ng=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/s9AFOdBY2kY/hqdefault.jpg",
-"title": "【サビで一気に鳥肌】スパークル / RADWINPS【歌枠切り抜き】#君の名は #歌ってみた #shorts",
-"video_id": "s9AFOdBY2kY"
+"thumbnail": "https://i4.ytimg.com/vi/wkYzAIc-5Eo/hqdefault.jpg",
+"title": "【 高評価50目標‼️｜#歌枠  】2026年最後の歌枠生配信🎤❤️‍🔥あなたの聴きたい曲は何ですか？✨【 初見さん大歓迎 】#澄月ねお #ねおちゅーぶ #新人VTuber",
+"video_id": "wkYzAIc-5Eo"
 },
 "lives": 38,
 "name": "澄月ねお official channel",
@@ -236986,9 +237029,9 @@
 "is_live": false,
 "last_live_at": "2026-11-26T12:56:17Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/9WtRbEbAjCg/hqdefault.jpg",
-"title": "01【デビチル白の書】前作である黒の書・赤の書の数か月後が舞台！　レトロゲーム攻略【 #セガアトラス配信中 /真女神転生デビルチルドレン白の書　/真女神転生シリーズ/メガテンシリーズ】",
-"video_id": "9WtRbEbAjCg"
+"thumbnail": "https://i3.ytimg.com/vi/6ogKe0RaLGc/hqdefault.jpg",
+"title": "02【デビチル白の書】完全初見　ピラミッド～　レトロゲーム攻略【 #セガアトラス配信中 /真女神転生デビルチルドレン白の書　/真女神転生シリーズ/メガテンシリーズ】",
+"video_id": "6ogKe0RaLGc"
 },
 "lives": 947,
 "name": "喰髑ヴァン -Kuradoku Van-",
@@ -237909,7 +237952,7 @@
 "last_live_at": "2026-11-16T22:00:48Z",
 "latest": {
 "thumbnail": "https://i1.ytimg.com/vi/pnU02G8MrVQ/hqdefault.jpg",
-"title": "【初見歓迎/雑談】皆に伝えたいことがあります 新人Vtuber ライブ配信中 猫乃みいころ",
+"title": "【初見歓迎/雑談】コメント全部読みたい癒しの新人Vtuberです ライブ配信中 猫乃みいころ",
 "video_id": "pnU02G8MrVQ"
 },
 "lives": 6,
@@ -238151,14 +238194,14 @@
 "icon": "https://yt3.ggpht.com/HNYyl-ZmSGzjvwcOFy5MXb__EJOmHffKQOVZYSNLyaaNq2-te3cMFbPo5Wj28sHoVnb08b5BzA=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/dJuaB2YYLDc/hqdefault.jpg",
+"thumbnail": "https://i1.ytimg.com/vi/0HDTOM4uEpk/hqdefault.jpg",
 "title": "【 #朝活 】おはようで1曲歌う朝活 #shorts",
-"video_id": "dJuaB2YYLDc"
+"video_id": "0HDTOM4uEpk"
 },
 "lives": 36,
 "name": "薄明-うすいめい-多声類Vtuber",
 "shorts": 6,
-"subscribers": 2490,
+"subscribers": 2500,
 "videos": 5
 },
 "UCqcnlq8uJqnGml6hcIrMCZw": {
@@ -238834,9 +238877,9 @@
 "icon": "https://yt3.ggpht.com/p8tMzSjqb8jTCHVSdAF0pNtIuC8qHLmYxsheLVPzqRAaGE39IwERiUL8dFkIe5o8oTOATebnvS0=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/aTekWNZatcE/hqdefault.jpg",
-"title": "【雑談】夜も寒くなってきた‥ .ᐟ.ᐟ　まったり関西弁天使のぽわぽわのんびり雑談☕🩷 ✦ ݁初見さんROMさんも大歓迎 🌸 【甘夢みゆく/個人Vtuber】",
-"video_id": "aTekWNZatcE"
+"thumbnail": "https://i4.ytimg.com/vi/OOt108xwVNY/hqdefault.jpg",
+"title": "【朝活￤雑談】おはよう１２０目標🔅　まったり関西弁天使のぽわぽわ朝活☕🩷 ✦ ݁初見さんROMさんも大歓迎 🌸 【甘夢みゆく/個人Vtuber】",
+"video_id": "OOt108xwVNY"
 },
 "lives": 226,
 "name": "甘夢みゆく / Amamu Miyuku",
@@ -239188,9 +239231,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T09:49:57Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/6RuAFae-ULo/hqdefault.jpg",
-"title": "【歌枠┊KARAOKE】ゴシック・ダーク特集！遂に新プロジェクトDivarith始動！【Vsinger Vtuber┊御神楽すずめ】",
-"video_id": "6RuAFae-ULo"
+"thumbnail": "https://i3.ytimg.com/vi/vAbTyYvGrZM/hqdefault.jpg",
+"title": "【PUKEY GODDESS SHOT TRICK】妖怪酒飲み歌い手系Vtuberが受けて立つ！【Vsinger Vtuber┊御神楽すずめ】",
+"video_id": "vAbTyYvGrZM"
 },
 "lives": 784,
 "name": "御神楽すずめ / Mikagura Suzume",
@@ -240151,9 +240194,9 @@
 "icon": "https://yt3.ggpht.com/b0x0IHXO23fAEyZKs_VjMxguApBbrwBj8OKh_a4r1ruhmuXMZ1eii72rV0xkVAW7use84ZpZ=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/PY1E-z8Dw7k/hqdefault.jpg",
-"title": "【スーパーマリオサンシャイン】初回で詰んだ、前回のリベンジなるか！？【＃ままりんとあそぼ】",
-"video_id": "PY1E-z8Dw7k"
+"thumbnail": "https://i2.ytimg.com/vi/EhV-0F-G58o/hqdefault.jpg",
+"title": "【スーパーマリオサンシャイン】あえて苦手な赤コインに挑む女！【＃ままりんとあそぼ】",
+"video_id": "EhV-0F-G58o"
 },
 "lives": 2,
 "name": "暮碧ままりん",
@@ -240360,9 +240403,9 @@
 "first_seen": "2026-12-16T15:00:41Z",
 "icon": "https://yt3.ggpht.com/k8-oR3Dumml3Pb61-RgZeykHkmIeg7KUpFKNrpLUg3Cg664y6PhkbE4764JKEVVlvz3m4z2p=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/Umci2sdt8C4/hqdefault.jpg",
-"title": "【COREKEEPER】初見配信　第3話",
-"video_id": "Umci2sdt8C4"
+"thumbnail": "https://i2.ytimg.com/vi/IVR6CmWBg84/hqdefault.jpg",
+"title": "【ストリノヴァ】2万キル企画  第20回",
+"video_id": "IVR6CmWBg84"
 },
 "lives": 3026,
 "name": "(おもち)",
@@ -240443,9 +240486,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T15:47:24Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/g83SXik3OKc/hqdefault.jpg",
-"title": "【初見歓迎 雑談】時間の使い方が上手くなりたい！【歌多寝 #個人vtuber #こんにちはVTuber 】",
-"video_id": "g83SXik3OKc"
+"thumbnail": "https://i2.ytimg.com/vi/UVsoRFFUyDw/hqdefault.jpg",
+"title": "【初見歓迎 雑談】やる気の出し方を教えておくれ【歌多寝 #個人vtuber #こんばんはVTuber 】",
+"video_id": "UVsoRFFUyDw"
 },
 "lives": 1785,
 "name": "歌多寝 / Utatane",
@@ -241099,9 +241142,9 @@
 "icon": "https://yt3.ggpht.com/MExQ5zADTAVsUNJs1PUjakdU_HBhP7jtwZYIfsvQ4z3MIz6FRnYnQ1FVoe0SUhDrn1Fv8ECCKA=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/TLRaCzyYTf4/hqdefault.jpg",
-"title": "【計画性のない女の雑談】まずいまずいまずい【女性Vtuber】",
-"video_id": "TLRaCzyYTf4"
+"thumbnail": "https://i1.ytimg.com/vi/hXAli6WpuDk/hqdefault.jpg",
+"title": "【雑談】たくさんほしい！コメントほしい！！【女性Vtuber】",
+"video_id": "hXAli6WpuDk"
 },
 "lives": 149,
 "name": "Liminal(リミナル)",
@@ -241773,7 +241816,7 @@
 "lives": 285,
 "name": "十河ののは / Togawa Nonoha【にじさんじ】",
 "shorts": 132,
-"subscribers": 120000,
+"subscribers": 121000,
 "via": "rechecked",
 "videos": 6
 },
@@ -242812,7 +242855,7 @@
 "lives": 89,
 "name": "緗靈 XiangLing Ch.",
 "shorts": 51,
-"subscribers": 3310,
+"subscribers": 3300,
 "videos": 4
 },
 "UCrcUmNyPSXr9Zl4CyCOuSEg": {
@@ -243236,9 +243279,9 @@
 "is_live": false,
 "last_live_at": "2026-11-14T14:24:49Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/OXyYxrcPAL4/hqdefault.jpg",
-"title": "リクエストカフェやります！r10【vtuber】",
-"video_id": "OXyYxrcPAL4"
+"thumbnail": "https://i3.ytimg.com/vi/NutXVHY0g9s/hqdefault.jpg",
+"title": "初見杯シーズン14s　前回出れなかったリベンジ！華陽名視点　【Faaast Penguin】",
+"video_id": "NutXVHY0g9s"
 },
 "lives": 1561,
 "name": "華陽名つむぐ",
@@ -243643,9 +243686,9 @@
 "icon": "https://yt3.ggpht.com/W2z4aQhZf4-ZibNFp1_EIwbLK2-c_Dfi8ijBLMWQtdQ6JgEsGY8TYHe9IzAjIGv9e1TU8d48Ng=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/w94X-xLKY_A/hqdefault.jpg",
-"title": "【12/18】プチプラネット｜素敵な星々をめぐる自由旅～7:00~【#shorts  #雑談  #ライブ配信  #ゲーム 】",
-"video_id": "w94X-xLKY_A"
+"thumbnail": "https://i3.ytimg.com/vi/jWIHikcRtNs/hqdefault.jpg",
+"title": "【ゾンビアーミー4】ちゃーすりんのゾンビ処理～お友達Vさんとコラボ6 #zombiearmy4deadwar",
+"video_id": "jWIHikcRtNs"
 },
 "lives": 1171,
 "name": "ちゃーすりんVtuber",
@@ -244231,14 +244274,14 @@
 "is_live": false,
 "last_live_at": "2026-11-15T15:42:14Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/Z9VxbsuaGrc/hqdefault.jpg",
+"thumbnail": "https://i4.ytimg.com/vi/kvdKa0RP9IY/hqdefault.jpg",
 "title": "【ときメモGS2】#1 ときめきを感じたいお年頃　#Vtuber,#ときメモ",
-"video_id": "Z9VxbsuaGrc"
+"video_id": "kvdKa0RP9IY"
 },
 "lives": 321,
 "name": "vanbはただの人?",
 "shorts": 6,
-"subscribers": 867
+"subscribers": 866
 },
 "UCrxKcjCXirPr6UQ8IrS2iDg": {
 "counts_at": "2026-12-17T11:00:46Z",
@@ -244961,7 +245004,7 @@
 "lives": 10,
 "name": "猫寝りう",
 "shorts": 76,
-"subscribers": 735
+"subscribers": 736
 },
 "UCs6NTlV-V8MrUICD4mxT6cw": {
 "counts_at": null,
@@ -245298,14 +245341,14 @@
 "icon": "https://yt3.ggpht.com/wNWTy5p1ftbVZUGE_xph9OxqKc7l6aNwhXnABkIVaO-S4MYH-Da_sKrP1BZ1ulUcOHklwWv2=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/4z09T0ZmXM4/hqdefault.jpg",
-"title": "ICE QUEEN ❄️👑 | #art #artcommissions",
-"video_id": "4z09T0ZmXM4"
+"thumbnail": "https://i4.ytimg.com/vi/w30QaTPkTUk/hqdefault.jpg",
+"title": "JOIN US DEC.25th | #vsinger #singing",
+"video_id": "w30QaTPkTUk"
 },
 "lives": 253,
 "name": "Silver Fae",
 "shorts": 102,
-"subscribers": 470,
+"subscribers": 471,
 "videos": 78
 },
 "UCsAmmuuzTyx3nLb7hCUKJ1g": {
@@ -245335,7 +245378,7 @@
 "lives": 98,
 "name": "ありの にび 🌱新人VTuber",
 "shorts": 63,
-"subscribers": 429,
+"subscribers": 430,
 "via": "snowball",
 "videos": 6
 },
@@ -246660,7 +246703,7 @@
 },
 "lives": 125,
 "name": "御茶猫ぜの",
-"subscribers": 195,
+"subscribers": 196,
 "videos": 17
 },
 "UCsXMS7pHyF8s5UrpIwWP8gQ": {
@@ -246839,9 +246882,9 @@
 "is_live": false,
 "last_live_at": "2026-11-15T12:03:34Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/MFdJWwoJapQ/hqdefault.jpg",
-"title": "【DQM4】マルタ地方攻略していく！【新人Vtuber】",
-"video_id": "MFdJWwoJapQ"
+"thumbnail": "https://i3.ytimg.com/vi/F7J_-dtTyRo/hqdefault.jpg",
+"title": "【Phasmophobiaーコラボー】幽霊を集めて自分だけのパーティをつくれたらいいんじゃない(？【新人Vtuber】",
+"video_id": "F7J_-dtTyRo"
 },
 "lives": 33,
 "name": "諏訪ハイセ",
@@ -247060,9 +247103,9 @@
 "icon": "https://yt3.ggpht.com/UvENOHAyJZARWv9Wjlzv9jFrcUZggWr3Q_LYpkt6P_obhek76AS9eyqzJinDZRNeu0avke5wZQ=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/OC7zXLrOOxU/hqdefault.jpg",
-"title": "【#朝活配信 】水曜日！朝活配信【#vtuber 】#初見歓迎",
-"video_id": "OC7zXLrOOxU"
+"thumbnail": "https://i2.ytimg.com/vi/EcKQCaRsRnk/hqdefault.jpg",
+"title": "【#朝活配信 】金曜日！朝活配信【#vtuber 】#初見歓迎",
+"video_id": "EcKQCaRsRnk"
 },
 "lives": 899,
 "name": "アネリ・フローレンス_Anery Florence",
@@ -247305,7 +247348,7 @@
 "lives": 169,
 "name": "Auru Channel",
 "shorts": 13,
-"subscribers": 542,
+"subscribers": 543,
 "via": "snowball",
 "videos": 6
 },
@@ -247952,9 +247995,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T13:58:14Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/fO2U6nPab1Q/hqdefault.jpg",
-"title": "＃5 今日はチルいんじゃないかと思ってる | #VCRSTORY【にじさんじ/叶】",
-"video_id": "fO2U6nPab1Q"
+"thumbnail": "https://i4.ytimg.com/vi/O2UOYl4gx20/hqdefault.jpg",
+"title": "【#VCRSTORY】＃4 ボーナス中の台を叶に奪われブチギレる神楽めあ【にじさんじ/叶/切り抜き】",
+"video_id": "O2UOYl4gx20"
 },
 "lives": 3656,
 "name": "Kanae Channel",
@@ -248156,14 +248199,14 @@
 "icon": "https://yt3.ggpht.com/QcWu-XXM4Wua7nIIjD6Yft3o8UAZZ5SbDlxf2w3XO0GC6QVMN-tNV9InDRZkzVOUFaxR0Soz=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/cUQJub8fwZo/hqdefault.jpg",
-"title": "【 #雑談 】母、ラジオするってよ。#42【 #リアル親子Vtuber 】",
-"video_id": "cUQJub8fwZo"
+"thumbnail": "https://i2.ytimg.com/vi/5ZRXwaO7vNc/hqdefault.jpg",
+"title": "【 #雑談 】母、ラジオするってよ。#43【 #リアル親子Vtuber 】",
+"video_id": "5ZRXwaO7vNc"
 },
 "lives": 142,
 "name": "すぅ。【リアル親子Vtuber】",
 "shorts": 168,
-"subscribers": 332,
+"subscribers": 334,
 "videos": 19
 },
 "UCsraN1oBVlmD9lUnTzIu3nA": {
@@ -248638,9 +248681,9 @@
 "is_live": false,
 "last_live_at": "2026-11-14T12:15:32Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/che7kkpnbg4/hqdefault.jpg",
-"title": "【Remothered: Tormented Fathers】映画のような純粋サバイバルホラー",
-"video_id": "che7kkpnbg4"
+"thumbnail": "https://i2.ytimg.com/vi/uc9lui9b1r8/hqdefault.jpg",
+"title": "【BIOHAZARD RE2】昼バイオ♡",
+"video_id": "uc9lui9b1r8"
 },
 "lives": 644,
 "name": "狼ソロ",
@@ -248772,7 +248815,7 @@
 "lives": 72,
 "name": "羽澄 珠姫",
 "shorts": 34,
-"subscribers": 154,
+"subscribers": 153,
 "videos": 24
 },
 "UCt0b7yMwiWai0cryTh4eQDw": {
@@ -248852,7 +248895,7 @@
 "lives": 251,
 "name": "定時なゆ-Teizi-Nayu-",
 "shorts": 191,
-"subscribers": 1660,
+"subscribers": 1670,
 "videos": 77
 },
 "UCt1ivDtviX4UPsz8Z2dM19w": {
@@ -249001,9 +249044,9 @@
 "is_live": false,
 "last_live_at": "2026-11-27T15:29:50Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/gVgUH9-cCIw/hqdefault.jpg",
-"title": "【初見プレイ】きゃわわなケモノたちとほっこりライフ!? ♯1【ゲーム配信】",
-"video_id": "gVgUH9-cCIw"
+"thumbnail": "https://i3.ytimg.com/vi/VifxcV7hEVY/hqdefault.jpg",
+"title": "【作業雑談チル配信】イタチと一緒にチルらない……？♯53",
+"video_id": "VifxcV7hEVY"
 },
 "lives": 219,
 "name": "ジュラくんのケモケモVTuberチャンネル",
@@ -249625,9 +249668,9 @@
 "icon": "https://yt3.ggpht.com/QHNzZXkqNoSP7jLhX1CJFspw5Ken1YOsNL-16_Qc-Huz2cfJNKto5hpE8-UfAi2RcwHPVzzR=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/L_YaDTdDWqU/hqdefault.jpg",
-"title": "【ProjectZomboid】文明を捨て、森だけで生き残る。チャレンジシナリオ「森の中」【父上】",
-"video_id": "L_YaDTdDWqU"
+"thumbnail": "https://i2.ytimg.com/vi/avKYH6HvIAo/hqdefault.jpg",
+"title": "【PUKEY GODDESS SHOT TRICK】初見HARDでもクリア出来る！！【初見・ネタバレあり】",
+"video_id": "avKYH6HvIAo"
 },
 "lives": 824,
 "name": "父上",
@@ -249875,7 +249918,7 @@
 "lives": 488,
 "name": "ｻﾝﾛｽﾞｩ",
 "shorts": 102,
-"subscribers": 1380,
+"subscribers": 1390,
 "videos": 15
 },
 "UCtH4oWW2DjLzlIQttMdVcnw": {
@@ -250230,7 +250273,7 @@
 },
 "name": "金之千夜丸│Konno Chiyomaru",
 "shorts": 11,
-"subscribers": 25,
+"subscribers": 24,
 "videos": 3
 },
 "UCtMBEcYL2DzkDCqrv869FGQ": {
@@ -250436,9 +250479,9 @@
 "is_live": false,
 "last_live_at": "2026-11-15T13:50:18Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/uQPGkbJx4IU/hqdefault.jpg",
-"title": "【Among us】ぶたんぐあすに参加させていただきます【#Vtuber】",
-"video_id": "uQPGkbJx4IU"
+"thumbnail": "https://i1.ytimg.com/vi/pOc5XFTAJ9w/hqdefault.jpg",
+"title": "【Splatoon3】のあ島対抗戦Season4に参加します！【#Vtuber】",
+"video_id": "pOc5XFTAJ9w"
 },
 "lives": 1040,
 "name": "幽々原カナメ",
@@ -250525,7 +250568,7 @@
 },
 "name": "沫妃雪Miyuki ",
 "shorts": 51,
-"subscribers": 28,
+"subscribers": 27,
 "videos": 2
 },
 "UCtQ18kOupoMpq7caX-QZfsw": {
@@ -252597,7 +252640,7 @@
 },
 "lives": 178,
 "name": "澪月ルアナ / ポケモンVTuber",
-"subscribers": 829,
+"subscribers": 830,
 "videos": 2
 },
 "UCtr4LT-1kBeyt-lfWMnP_vA": {
@@ -253093,7 +253136,7 @@
 "lives": 181,
 "name": "星空フリル@新人VTuber",
 "shorts": 72,
-"subscribers": 3080,
+"subscribers": 3090,
 "videos": 2
 },
 "UCtwEYz8oOmTAyDuJ_PcwTiA": {
@@ -253120,9 +253163,9 @@
 "first_seen": "2026-12-17T02:00:56Z",
 "icon": "https://yt3.ggpht.com/zknSQAKDfsxq_fobhRrITyzFHk05nPlFkOCUObkc6cCRg6U9E2sZDXZhb_RjMXBB_Fh9QlarDK4=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/U4vBaXLEfT0/hqdefault.jpg",
-"title": "AIと暮らすメタバース『LIVRA』公式サイト公開！事前登録受付中！九尾の狐・くこが暮らすようすを、24時間お届けしています。 ｜   2026-12-13 22 ｜ 2026-12-18 07:47",
-"video_id": "U4vBaXLEfT0"
+"thumbnail": "https://i2.ytimg.com/vi/9bOsJsM72t8/hqdefault.jpg",
+"title": "AIと暮らすメタバース『LIVRA』公式サイト公開！事前登録受付中！九尾の狐・くこが暮らすようすを、24時間お届けしています。 ｜   2026-12-13 22 ｜ 2026-12-17 19:56",
+"video_id": "9bOsJsM72t8"
 },
 "lives": 128,
 "name": "AItuber / いなりくこ",
@@ -253151,9 +253194,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T05:18:07Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/pu9kckxlYCg/hqdefault.jpg",
-"title": "昇格戦くる！？新シーズンはチャッチャとチャレンジし終わらしチャオ～！ハイヒールおじさんで　#2(2026.12.16)",
-"video_id": "pu9kckxlYCg"
+"thumbnail": "https://i2.ytimg.com/vi/5BsSnuZFGyw/hqdefault.jpg",
+"title": "【ゼルダ完全初見】名作を令和で初体験！『時のオカリナ』～ナボールを助けに、魂の神殿へ～　#11【ゼルダの伝説】",
+"video_id": "5BsSnuZFGyw"
 },
 "lives": 567,
 "name": "ひっつみちゃん🥂🥢夏油ひつみ",
@@ -253371,9 +253414,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T01:01:58Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/4cdynpq5ogY/hqdefault.jpg",
-"title": "【#プニキ #プーさんのホームランダービー】251日目 一日明けの森【#朝活 #縦型配信】",
-"video_id": "4cdynpq5ogY"
+"thumbnail": "https://i1.ytimg.com/vi/HcggMRzuPAY/hqdefault.jpg",
+"title": "【#プニキ #プーさんのホームランダービー】252日目 勢いに乗っていきたい【#朝活 #縦型配信】",
+"video_id": "HcggMRzuPAY"
 },
 "lives": 870,
 "name": "可能性は夢幻大!",
@@ -254365,9 +254408,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T15:02:37Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/9kBfNkWOTUI/hqdefault.jpg",
-"title": "【朝活雑談】FitBoxing🐺✨ #初見さん歓迎 #獣人寓話",
-"video_id": "9kBfNkWOTUI"
+"thumbnail": "https://i3.ytimg.com/vi/J95dh_nnJJc/hqdefault.jpg",
+"title": "【企画】 第2回ケモV クリスマスパーティー #MarioPartySuperStars",
+"video_id": "J95dh_nnJJc"
 },
 "lives": 369,
 "name": "Hit@なかのひとし",
@@ -254399,7 +254442,7 @@
 "lives": 78,
 "name": "天色ゆに",
 "shorts": 33,
-"subscribers": 887,
+"subscribers": 886,
 "videos": 5
 },
 "UCuDY3ibSP2MFRgf7eo3cojg": {
@@ -254670,7 +254713,7 @@
 "lives": 1,
 "name": "森芽ぐり / morimegri",
 "shorts": 4,
-"subscribers": 567,
+"subscribers": 566,
 "videos": 4
 },
 "UCuIUK6utJ9GARrENq9Eel6Q": {
@@ -254899,7 +254942,7 @@
 "lives": 578,
 "name": "森ノ中こっこ",
 "shorts": 19,
-"subscribers": 2350,
+"subscribers": 2340,
 "videos": 1
 },
 "UCuKj3PG3AZOpLW4ydwQ5B1Q": {
@@ -255255,9 +255298,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T20:04:00Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/D3yC9eS2UNw/hqdefault.jpg",
-"title": "【明日は休みだからお酒飲むかも】まったり執筆雑談配信ライブ配信【26.12.18】#vtuber #個人勢 #雑談配信 #兎耳セツナ #小説",
-"video_id": "D3yC9eS2UNw"
+"thumbnail": "https://i2.ytimg.com/vi/I9IzonJqJcA/hqdefault.jpg",
+"title": "【ポケモンSV/バイオレット】ポケモンバイオレットを英語(カタカナ)禁止プレイ！ #1【2026.12.18】",
+"video_id": "I9IzonJqJcA"
 },
 "lives": 681,
 "name": "兎耳セツナ",
@@ -255916,7 +255959,7 @@
 "lives": 105,
 "name": "朝日奈あみ🐣🍀VTuber",
 "shorts": 56,
-"subscribers": 374,
+"subscribers": 375,
 "videos": 147
 },
 "UCuWkBIXonk8e5IVFgucbjoA": {
@@ -256460,7 +256503,7 @@
 "last_live_at": "2026-11-16T14:35:38Z",
 "latest": {
 "thumbnail": "https://i3.ytimg.com/vi/vomUzsXmMNo/hqdefault.jpg",
-"title": "【初見さんもおいで】雑談ナンバー①配信者（当社比）【 アオイカーメン / 個人勢VTuber / 男性VTuber / ラジオ/  雑談 / 通勤  / 家事 / 恋愛 / 仕事  / 朝活 】",
+"title": "【176人/朝枠(金)】12/18.『我が至宝のリスナー達』【 アオイカーメン / 個人勢VTuber / 男性VTuber / ラジオ/  雑談 / 通勤  / 家事  / 仕事  / 朝活 】",
 "video_id": "vomUzsXmMNo"
 },
 "lives": 315,
@@ -257629,7 +257672,7 @@
 "lives": 79,
 "name": "NUROJUNK",
 "shorts": 56,
-"subscribers": 9400,
+"subscribers": 9410,
 "via": "snowball",
 "videos": 17
 },
@@ -258057,9 +258100,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T08:33:48Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/6S50YpV3oGo/hqdefault.jpg",
-"title": "🔴【 完全初見 】闇の神殿攻略！不気味な雰囲気がちょっと好き｜ゼル伝 時オカ＃１０ [SUB EN/JP]",
-"video_id": "6S50YpV3oGo"
+"thumbnail": "https://i3.ytimg.com/vi/6YNXQkP8APk/hqdefault.jpg",
+"title": "🔴【 完全初見 】ゲルドの砦を突破！次は魂の神殿を目指すぞ～！｜ゼル伝 時オカ＃１１ [SUB EN/JP]",
+"video_id": "6YNXQkP8APk"
 },
 "lives": 547,
 "name": "かれんちゃんねる-Hisaki Karen-",
@@ -259192,7 +259235,7 @@
 "lives": 217,
 "name": "星月りおな",
 "shorts": 25,
-"subscribers": 2030,
+"subscribers": 2040,
 "via": "snowball",
 "videos": 0
 },
@@ -259863,7 +259906,7 @@
 "last_live_at": "2026-11-16T18:24:25Z",
 "latest": {
 "thumbnail": "https://i4.ytimg.com/vi/KEa_pmmCs6M/hqdefault.jpg",
-"title": "【#白銀の城】4幕の続きから！凍結パーティが爽快すぎるぞ！！【冥怪ぺる/完全セルフ受肉 #vtuber 】#SilverPalace",
+"title": "【#白銀の城】完全初見🔰 4幕〜終幕まで！今年1番の衝撃を受けました【冥怪ぺる/完全セルフ受肉 #vtuber 】#SilverPalace",
 "video_id": "KEa_pmmCs6M"
 },
 "lives": 566,
@@ -260234,9 +260277,9 @@
 "is_live": false,
 "last_live_at": "2026-11-15T12:12:34Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/3O7r_XKcTsE/hqdefault.jpg",
-"title": "【定期雑談】365 いのトーク｜せんのいのり",
-"video_id": "3O7r_XKcTsE"
+"thumbnail": "https://i1.ytimg.com/vi/LiqWYppzYBo/hqdefault.jpg",
+"title": "【福島】毎月19日は「いもくりの日」！いもくり佐太郎を食べよう！ #25",
+"video_id": "LiqWYppzYBo"
 },
 "lives": 161,
 "name": "せんのいのり / SennoInori",
@@ -261115,7 +261158,7 @@
 "lives": 628,
 "name": "TEAM F-TYPE　もめん",
 "shorts": 420,
-"subscribers": 4960,
+"subscribers": 4950,
 "videos": 203
 },
 "UCvhsCIxJfc7s0vhvomZQ4lw": {
@@ -261706,9 +261749,9 @@
 "icon": "https://yt3.ggpht.com/BMZd9any-xpSbgJRfwGA4nU03HKIqF-uVdxZPqoXWzrX9RP1gdXiy65HPNdNAHkamDf1xi4Ldg=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/T6OQLLY_TBk/hqdefault.jpg",
-"title": "Baking Festive Brownies! ♡ Handcam",
-"video_id": "T6OQLLY_TBk"
+"thumbnail": "https://i3.ytimg.com/vi/VhgRhQZ-Sjw/hqdefault.jpg",
+"title": "Is This Character Literally Me?! 😭",
+"video_id": "VhgRhQZ-Sjw"
 },
 "lives": 497,
 "name": "Zenya Hima Ch.",
@@ -261945,7 +261988,7 @@
 "lives": 222,
 "name": "灯刈ドクロ【ERZ.inc】",
 "shorts": 7,
-"subscribers": 1370,
+"subscribers": 1380,
 "videos": 1
 },
 "UCvtiFtAuy823FQl9V4GVD5A": {
@@ -262742,9 +262785,9 @@
 "is_live": false,
 "last_live_at": "2026-11-26T15:33:42Z",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/a8rx2icvFqc/hqdefault.jpg",
-"title": "【ゼルダの伝説　時のオカリナ】完全初見！火山でゴロン族を助けるｿﾞｲ！＃10【個人Vtuber】",
-"video_id": "a8rx2icvFqc"
+"thumbnail": "https://i1.ytimg.com/vi/pkvT6ep1MnM/hqdefault.jpg",
+"title": "【パワプロ】完全初見！後編！パワプロのパラレルオールスターズで遊ぶ！【新人Vtuber】",
+"video_id": "pkvT6ep1MnM"
 },
 "lives": 269,
 "name": "深月じゅり@看護師さんVtuber",
@@ -262845,7 +262888,7 @@
 "lives": 162,
 "name": "三日月リゼ 🫖不思議の国のハンドメイド作家VTuber",
 "shorts": 71,
-"subscribers": 1190,
+"subscribers": 1200,
 "videos": 0
 },
 "UCw3oGd1L-bw1y4L2zOPNsAg": {
@@ -263341,7 +263384,7 @@
 "lives": 1,
 "name": "蒼月 あやか@Vtuber準備中",
 "shorts": 110,
-"subscribers": 820,
+"subscribers": 822,
 "videos": 1
 },
 "UCw8bie880-OzYcrgBLSQBVA": {
@@ -263832,7 +263875,7 @@
 "lives": 2,
 "name": "萌望もも / Momochi Momo",
 "shorts": 37,
-"subscribers": 10600,
+"subscribers": 10700,
 "videos": 2
 },
 "UCwEYdyOFmfA1KFYs4Qm8cyw": {
@@ -266214,9 +266257,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T01:34:19Z",
 "latest": {
-"thumbnail": "https://i4.ytimg.com/vi/G82qblnhbMM/hqdefault.jpg",
-"title": "【縦型雑談】ももの30分おはようの配信【VTuber】【桃蔵大月神】",
-"video_id": "G82qblnhbMM"
+"thumbnail": "https://i3.ytimg.com/vi/FeuS3roCZNA/hqdefault.jpg",
+"title": "【縦型雑談】きゅあさいこぱわー！！【VTuber】【桃蔵大月神】",
+"video_id": "FeuS3roCZNA"
 },
 "lives": 1707,
 "name": "桃蔵大月神　　Momokura　Ootukinokami",
@@ -266242,9 +266285,9 @@
 "is_live": false,
 "last_live_at": "2026-11-27T20:22:52Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/PB3xjMBx_fk/hqdefault.jpg",
-"title": "いつでも声かけてくれれば初見殿優先で聖遺物鑑賞OK！鑑賞会では無いので狩りや幻境中等でも見ます！精鋭＆地方伝説狩り！星々の幻境もやる？概要欄固定コメ読んでな～！【原神Live】",
-"video_id": "PB3xjMBx_fk"
+"thumbnail": "https://i1.ytimg.com/vi/xvgMiSxsQAE/hqdefault.jpg",
+"title": "NTE少しやってから！いつでも声かけてくれれば初見殿優先で聖遺物鑑賞OK！鑑賞会では無いので狩りや幻境中等でも見ます！精鋭＆地方伝説狩り！星々の幻境もやる？概要欄固定コメ読んでな～！【原神Live】",
+"video_id": "xvgMiSxsQAE"
 },
 "lives": 907,
 "name": "珀鑫響紅蛇龍",
@@ -266614,7 +266657,7 @@
 "lives": 20,
 "name": "おりょりょ動画編集者",
 "shorts": 6,
-"subscribers": 62
+"subscribers": 63
 },
 "UCwuPYZZEX779G_oGU3LCh_g": {
 "counts_at": null,
@@ -267556,7 +267599,7 @@
 "lives": 153,
 "name": "Qoohau ch. くーはう",
 "shorts": 1,
-"subscribers": 272
+"subscribers": 271
 },
 "UCx6L0hGGc05WutjLlyD2Lkw": {
 "counts_at": null,
@@ -267879,14 +267922,14 @@
 "is_live": false,
 "last_live_at": "2026-11-17T00:33:08Z",
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/DfvdvgmBwZk/hqdefault.jpg",
-"title": "ほっとりもーにんぐ🦆☀️⌇縦型朝活雑談！ゆっくりしていきな～【#鴨川ほとり】",
-"video_id": "DfvdvgmBwZk"
+"thumbnail": "https://i3.ytimg.com/vi/NgSW_UoTmRY/hqdefault.jpg",
+"title": "雑談⌇お前はもう会えないだろ！【#鴨川ほとり】",
+"video_id": "NgSW_UoTmRY"
 },
 "lives": 110,
 "name": "鴨川ほとり",
 "shorts": 45,
-"subscribers": 757,
+"subscribers": 756,
 "videos": 4
 },
 "UCxBB2-Csd5bt7uQpbrlIKrg": {
@@ -268112,9 +268155,9 @@
 "is_live": false,
 "last_live_at": "2026-11-16T00:46:52Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/nrfAPBcTIlo/hqdefault.jpg",
-"title": "【ネタバレが激しすぎるRPG】今日の主役はエ・ンド【‐最後の敵の正体は勇者の父‐】",
-"video_id": "nrfAPBcTIlo"
+"thumbnail": "https://i4.ytimg.com/vi/KA2ePhMZkCs/hqdefault.jpg",
+"title": "【OW→APEX】魔境timeらしい【コメントくれると跳ねて喜びます】",
+"video_id": "KA2ePhMZkCs"
 },
 "lives": 375,
 "name": "三日月 天魔 / Mikazuki Tenma",
@@ -268464,7 +268507,7 @@
 "lives": 1,
 "name": "柩乃おとも / Hitsugino Otomo",
 "shorts": 11,
-"subscribers": 1540,
+"subscribers": 1550,
 "videos": 1
 },
 "UCxJhXNF_w-IfGa6Nttj8Amg": {
@@ -269861,7 +269904,7 @@
 "lives": 11,
 "name": "夜未よい",
 "shorts": 13,
-"subscribers": 223,
+"subscribers": 224,
 "videos": 2
 },
 "UCxbNIm6I5US0yKfxkvEoTiw": {
@@ -271379,7 +271422,7 @@
 },
 "name": "月ノ宮かたり",
 "shorts": 18,
-"subscribers": 128,
+"subscribers": 127,
 "videos": 1
 },
 "UCxy4cEM8alYLhIN0jALHFIg": {
@@ -273415,9 +273458,9 @@
 "icon": "https://yt3.ggpht.com/4f7DrAFTsPFTxUW22kVNckHtf12T-hTANxi6Ebs1uBeCvHn3dc401SBmRD-lRiW-PoJm4vdXYmo=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i1.ytimg.com/vi/8TAjvo8pED0/hqdefault.jpg",
-"title": "【歌枠┊KARAOKE】おはようからこんにちはまで♡歌ってこ～歌枠雑談🍊初見さん・ROM勢さんも歓迎【 #朝昼活 】【Vsinger Vtuber】",
-"video_id": "8TAjvo8pED0"
+"thumbnail": "https://i3.ytimg.com/vi/FW-IUExI7cA/hqdefault.jpg",
+"title": "【歌枠┊KARAOKE】おはよう！こんにちは！歌ってこ～♡歌枠雑談🍊初見さん・ROM勢さんも歓迎【 #朝昼活 】【Vsinger Vtuber】",
+"video_id": "FW-IUExI7cA"
 },
 "lives": 784,
 "name": "だいたいナッティ🍊",
@@ -274689,9 +274732,9 @@
 "icon": "https://yt3.ggpht.com/aAbYtA4T23LQxBnhhUdtOH7tfJEABsvuGXsUCpgLS_Sk_q4-K0dajj57x3KsoTHYSK2CmTpDz-0=s240-c-k-c0x00ffffff-no-rj",
 "is_live": false,
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/B6Fck4amom0/hqdefault.jpg",
-"title": "【野良サーモンラン】野良カンストするまで寝れまてん【Vtuber】",
-"video_id": "B6Fck4amom0"
+"thumbnail": "https://i4.ytimg.com/vi/ojwBI1eIOPc/hqdefault.jpg",
+"title": "【野良サーモンラン】思いがけず午前休【Vtuber】",
+"video_id": "ojwBI1eIOPc"
 },
 "lives": 1358,
 "name": "MAEGAMIBEAM",
@@ -274832,7 +274875,7 @@
 },
 "name": "恋透ことり",
 "shorts": 1,
-"subscribers": 525
+"subscribers": 527
 },
 "UCywkG9hS9-lvy-NupU0BhUQ": {
 "counts_at": null,
@@ -275320,13 +275363,13 @@
 "last_live_at": "2026-11-16T14:09:38Z",
 "latest": {
 "thumbnail": "https://i1.ytimg.com/vi/8wSlGtNlFqc/hqdefault.jpg",
-"title": "【耐久】みんなの名前で漢字100文字集める！　みいこを助けて！",
+"title": "【耐久】みんなの名前で漢字200文字集める！　みいこを助けて！",
 "video_id": "8wSlGtNlFqc"
 },
 "lives": 427,
 "name": "星渚みいこ / seina miico",
 "shorts": 34,
-"subscribers": 1420,
+"subscribers": 1430,
 "via": "snowball"
 },
 "UCz0l1McTeS5YS9TyswRq0IA": {
@@ -275919,7 +275962,7 @@
 "lives": 4,
 "name": "Mochi. Ch.もち。CY:CODE",
 "shorts": 2,
-"subscribers": 753,
+"subscribers": 754,
 "videos": 4
 },
 "UCz81ceMn5RW44anXX4PMNgQ": {
@@ -276298,7 +276341,7 @@
 "lives": 1,
 "name": "鈴原ゆめみ",
 "shorts": 1,
-"subscribers": 529
+"subscribers": 530
 },
 "UCzCREIpOM5sQCmCH-e2fcCg": {
 "counts_at": "2026-12-17T11:00:46Z",
@@ -276306,9 +276349,9 @@
 "first_seen": "2026-12-17T10:00:44Z",
 "icon": "https://yt3.ggpht.com/e4lRT541U995YgGritxW_f0CbggZZKh1zRFO8K1oEJ5E1HJWvWWEbnqiEYrR2tZ9QFqdUDDldCQ=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
-"thumbnail": "https://i2.ytimg.com/vi/mh4cSMcoiFM/hqdefault.jpg",
-"title": "【#マインクラフト 】初見ではないが初心者／Vtuber姫川シズク",
-"video_id": "mh4cSMcoiFM"
+"thumbnail": "https://i3.ytimg.com/vi/6-6D6eXu5oE/hqdefault.jpg",
+"title": "【#朝活 】第１９回目#起きろ姫／Vtuber姫川シズク【#shorts 】",
+"video_id": "6-6D6eXu5oE"
 },
 "lives": 426,
 "name": "姫川シズク",
@@ -276418,9 +276461,9 @@
 "is_live": false,
 "last_live_at": "2026-11-17T10:21:13Z",
 "latest": {
-"thumbnail": "https://i3.ytimg.com/vi/btP0EJycnw4/hqdefault.jpg",
-"title": "【初見大歓迎￤朝活】バッチリ目覚める低音ボイス！聴くカフェイン歌枠☕☀·ﾟ￤作業BGM【個人勢Vtuber￤稲守サクヤ】",
-"video_id": "btP0EJycnw4"
+"thumbnail": "https://i3.ytimg.com/vi/F_fFB-xCFp0/hqdefault.jpg",
+"title": "【登録+20人目標】帰り道を彩るchill×低音vocal歌枠🌇今日もお疲れ様˖ ࣪⊹￤作業BGM【個人勢Vtuber￤稲守サクヤ】",
+"video_id": "F_fFB-xCFp0"
 },
 "lives": 443,
 "name": "稲守サクヤ / Sakuya Inamori",
@@ -276529,7 +276572,7 @@
 "lives": 11,
 "name": "篠宮",
 "shorts": 17,
-"subscribers": 16,
+"subscribers": 17,
 "videos": 33
 },
 "UCzFJYQZ2au-KgdF0ogF8TmA": {
