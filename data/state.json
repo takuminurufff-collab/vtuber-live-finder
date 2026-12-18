@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2026-12-17T23:00:43Z",
+ "last_run": "2026-12-18T00:00:38Z",
  "live_plan_index": 8,
- "low_quota_live_next": false,
+ "low_quota_live_next": true,
  "quota": {
   "day": "2026-12-17",
-  "used": 6180
+  "used": 6570
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -15442,7 +15442,7 @@
   "UCI6arigi1YTt9pTj9xsQXyA": "2026-12-13T00:01:09Z",
   "UCI7-LebyvoEO4TFh6jV4iZA": "2026-12-07T11:00:55Z",
   "UCI7ZUTg0E_szqU3ZWer782A": "2026-12-10T04:00:49Z",
-  "UCI7tvWRsyyQb6FBQhlXCG7A": "2026-12-03T23:00:54Z",
+  "UCI7tvWRsyyQb6FBQhlXCG7A": "2026-12-18T00:00:38Z",
   "UCI9GblsiUkE7ng1zQvELUlQ": "2026-12-07T11:00:55Z",
   "UCI9UMPdGBIZUXXx3ifaOQjA": "2026-12-12T09:00:56Z",
   "UCIAZgQ7LEWYqDq436jC5FXA": "2026-12-07T11:00:55Z",
@@ -19148,7 +19148,7 @@
   "UCsRnT8d71HMKbGuLLr3PPsA": "2026-12-12T15:00:51Z",
   "UCsSGQsSb1N7qdWS4_pArBNw": "2026-12-08T03:00:53Z",
   "UCsSUATrnXqj4lI71ABdJ7_w": "2026-12-13T15:00:53Z",
-  "UCsT-WT6QgNhda-Q9DAkeYOA": "2026-12-03T23:00:54Z",
+  "UCsT-WT6QgNhda-Q9DAkeYOA": "2026-12-18T00:00:38Z",
   "UCsTsd71eK4FPpy5hmwWcWQw": "2026-12-09T01:00:51Z",
   "UCsW3atZgvJRLov09sj6eyKw": "2026-12-13T05:00:49Z",
   "UCsX2VFvpuLIQ2kZHfDjvi2g": "2026-12-12T15:00:51Z",
@@ -19939,8 +19939,8 @@
  "sweep_blocked": {},
  "sweep_pending": {
   "#新人Vtuber": {
-   "next_page": "CPoBEAA",
-   "pages": 5,
+   "next_page": "CKwCEAA",
+   "pages": 6,
    "start": "2026-12-16T13:50:50Z",
    "stop": "2026-12-17T13:50:47Z"
   }
