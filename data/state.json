@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2026-12-19T22:21:29Z",
- "live_plan_index": 13,
- "low_quota_live_next": true,
+ "last_run": "2026-12-19T23:00:51Z",
+ "live_plan_index": 14,
+ "low_quota_live_next": false,
  "quota": {
   "day": "2026-12-19",
-  "used": 5920
+  "used": 6166
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
