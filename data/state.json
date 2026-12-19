@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2026-12-19T02:00:35Z",
- "live_plan_index": 1,
- "low_quota_live_next": true,
+ "last_run": "2026-12-19T03:00:40Z",
+ "live_plan_index": 2,
+ "low_quota_live_next": false,
  "quota": {
   "day": "2026-12-18",
-  "used": 7353
+  "used": 7743
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -8669,6 +8669,7 @@
   "UCE1HqpAeLeeHdjaVZJpQVAw": "2026-11-11T05:00:49Z",
   "UCE1pRQKaDo8A2Xw7Nxon6_Q": "2026-12-03T05:00:57Z",
   "UCE5I1ypnqd3AKYv61UM58gQ": "2026-11-11T21:05:15Z",
+  "UCE5XxgqssMe5NBWDPoqImCg": "2026-12-19T03:00:40Z",
   "UCE5ajTJVTrsmxZJ-V3y8CLA": "2026-11-09T22:00:49Z",
   "UCE5exBwiJakSs35GRkaCVig": "2026-11-09T08:00:48Z",
   "UCE5f9x0LC0T109wETkptDow": "2026-11-10T13:00:54Z",
@@ -15064,6 +15065,7 @@
   "UCE1HqpAeLeeHdjaVZJpQVAw": "2026-12-10T19:01:02Z",
   "UCE1pRQKaDo8A2Xw7Nxon6_Q": "2026-12-17T06:00:44Z",
   "UCE5I1ypnqd3AKYv61UM58gQ": "2026-12-11T13:00:53Z",
+  "UCE5XxgqssMe5NBWDPoqImCg": "2026-12-19T03:00:40Z",
   "UCE5ajTJVTrsmxZJ-V3y8CLA": "2026-12-09T00:00:50Z",
   "UCE5exBwiJakSs35GRkaCVig": "2026-12-08T00:00:53Z",
   "UCE5f9x0LC0T109wETkptDow": "2026-12-10T00:00:55Z",
@@ -17017,7 +17019,7 @@
   "UCX3rqrIFgK3BbPQE6OlJEbg": "2026-12-12T01:00:52Z",
   "UCX4WL24YEOUYd7qDsFSLDOw": "2026-12-07T15:00:54Z",
   "UCX4tV-DsJqiKcwtT-rzwRjQ": "2026-12-13T01:01:07Z",
-  "UCX7MYi9_LaCbOGm35hNwo9Q": "2026-12-05T02:00:50Z",
+  "UCX7MYi9_LaCbOGm35hNwo9Q": "2026-12-19T03:00:40Z",
   "UCX9UQmE2WhsoZpz4_1qtHmg": "2026-12-10T01:00:54Z",
   "UCX9WcFdHyK2afatfvl97DeA": "2026-12-12T14:00:50Z",
   "UCXAcxsDc_oe86CFX2YU5TEw": "2026-12-10T18:01:11Z",
@@ -17533,7 +17535,7 @@
   "UCbOS8M6c9iky6FyOjGaH5rw": "2026-12-09T12:00:59Z",
   "UCbOWAC6XWodyPseiH6VFegA": "2026-12-09T12:00:59Z",
   "UCbPRtB2vHCBpO9KgaV4UCWQ": "2026-12-13T08:00:56Z",
-  "UCbR9Y5Fkn9OdIxWK7fGIgAA": "2026-12-05T02:00:50Z",
+  "UCbR9Y5Fkn9OdIxWK7fGIgAA": "2026-12-19T03:00:40Z",
   "UCbSIiNFWbJCW8ERBbkNMfwQ": "2026-12-10T19:01:02Z",
   "UCbSLJh375iccN1zhl1gq6gg": "2026-12-11T04:00:51Z",
   "UCbTPMX7mhUF-hRrGbFfp6kw": "2026-12-09T12:00:59Z",
