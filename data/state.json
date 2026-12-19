@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2026-12-19T08:00:41Z",
+ "last_run": "2026-12-19T09:00:56Z",
  "live_plan_index": 5,
- "low_quota_live_next": false,
+ "low_quota_live_next": true,
  "quota": {
   "day": "2026-12-19",
-  "used": 387
+  "used": 776
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -14145,7 +14145,7 @@
   "UC4a4x-jwzQqHddIktGTt2Dg": "2026-12-18T13:00:49Z",
   "UC4b-YkZN0ow8nEG_Fu7GgdQ": "2026-12-06T12:00:50Z",
   "UC4b7ZACb9iON8VWM181kaiw": "2026-12-09T10:00:54Z",
-  "UC4bBHtcFer5Bwh9YNmwjIrg": "2026-12-05T09:00:52Z",
+  "UC4bBHtcFer5Bwh9YNmwjIrg": "2026-12-19T09:00:56Z",
   "UC4bD4VQ07K6-7lJW8mbY12w": "2026-12-11T17:00:53Z",
   "UC4bw7C_HNFS6iSjYt8d1kCA": "2026-12-11T13:00:53Z",
   "UC4cHvdMaM321ykqpUua2Qyg": "2026-12-14T21:01:07Z",
@@ -16297,7 +16297,7 @@
   "UCPjqz70Ab4HGR_d7qgSK5lg": "2026-12-08T02:21:29Z",
   "UCPkzFf7NVdvGoi26rlanaAQ": "2026-12-16T04:00:35Z",
   "UCPlDlUBTgse6_PpRex9V9Ag": "2026-12-08T02:21:29Z",
-  "UCPlRj_t4_nBXfEhGaCt64Qg": "2026-12-05T08:00:51Z",
+  "UCPlRj_t4_nBXfEhGaCt64Qg": "2026-12-19T09:00:56Z",
   "UCPlbk0FHz9X_SO4W8a70FXA": "2026-12-15T10:00:39Z",
   "UCPli5epaTl11D4PdBDuN54w": "2026-12-08T02:21:29Z",
   "UCPnCezJpPe1FNeh4zcbHkZg": "2026-12-14T01:09:50Z",
@@ -17468,7 +17468,7 @@
   "UCa_Q_qLDK4ob2sm5tAUOVVA": "2026-12-10T07:00:52Z",
   "UCa_lCvXm_pGsar157ESRIZQ": "2026-12-11T09:00:54Z",
   "UCaaIJt41fg5dksN2yPfUOnA": "2026-12-09T09:00:54Z",
-  "UCaaaZKuymjSp-4AHU-tNreQ": "2026-12-05T08:00:51Z",
+  "UCaaaZKuymjSp-4AHU-tNreQ": "2026-12-19T09:00:56Z",
   "UCabqf7an1tJMLG1f_F37Hfg": "2026-12-09T09:00:54Z",
   "UCacSUHhlqhtlqmwix6p944g": "2026-12-09T09:00:54Z",
   "UCacSUsq_pbQQZ9ipzlFvVbQ": "2026-12-09T09:00:54Z",
@@ -18332,7 +18332,7 @@
   "UCjSJ1cSxrBDdtu0nh7f_6fQ": "2026-12-10T14:00:52Z",
   "UCjSkunU6rWOCPKv03PwZBWA": "2026-12-10T14:00:52Z",
   "UCjTIR27pCrf3NAZrovnVGsw": "2026-12-10T14:00:52Z",
-  "UCjUM7WRlGZsfNgWXr55zgnA": "2026-12-05T08:00:51Z",
+  "UCjUM7WRlGZsfNgWXr55zgnA": "2026-12-19T09:00:56Z",
   "UCjV-YNDjYUvAjhOQRxfUkpg": "2026-12-14T16:00:54Z",
   "UCjW4CngR-lKLxw7TxzxMVWg": "2026-12-11T16:00:55Z",
   "UCjWQaoFJq8gE1o2h2VjyAXA": "2026-12-10T14:00:52Z",
@@ -19827,7 +19827,7 @@
   "UCyJPVXNqCOm5jHaneVwde_A": "2026-12-15T16:00:39Z",
   "UCyKHknKANyPWUoTUXTno-4g": "2026-12-14T02:00:46Z",
   "UCyKJytgLxONVbENOlQMd5xQ": "2026-12-14T02:00:46Z",
-  "UCyKN_70jSCjFUNSRF5m0aJA": "2026-12-05T07:00:52Z",
+  "UCyKN_70jSCjFUNSRF5m0aJA": "2026-12-19T09:00:56Z",
   "UCyLGcqYs7RsBb3L0SJfzGYA": "2026-12-10T05:00:53Z",
   "UCyMCy0WqGS8m8wCjIKHUPKA": "2026-12-10T16:00:55Z",
   "UCyMW-_pfjsTG76c9tP5SErg": "2026-12-14T02:00:46Z",
@@ -20000,7 +20000,7 @@
   "#Vtuber準備中": "2026-12-19T06:50:45Z",
   "#個人勢Vtuber": "2026-12-19T05:50:39Z",
   "#新人Vtuber": "2026-12-18T12:50:49Z",
-  "#新人Vtuberを発掘せよ": "2026-12-18T10:50:38Z"
+  "#新人Vtuberを発掘せよ": "2026-12-19T08:50:56Z"
  },
  "sweep_blocked": {},
  "sweep_pending": {}
