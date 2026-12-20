@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2026-12-20T04:00:38Z",
- "live_plan_index": 16,
- "low_quota_live_next": true,
+ "last_run": "2026-12-20T05:00:40Z",
+ "live_plan_index": 17,
+ "low_quota_live_next": false,
  "quota": {
   "day": "2026-12-19",
-  "used": 8113
+  "used": 8510
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -11502,6 +11502,7 @@
   "UCesaeOnik_HdIp-yfjs5TyQ": "2026-11-08T14:00:51Z",
   "UCetzkIRn7voCG930wFzpvXA": "2026-11-17T11:00:53Z",
   "UCewE_TsynV1eNwzH68Y9arA": "2026-11-09T22:00:49Z",
+  "UCew_LvUz25AAW3wOYOV0bjQ": "2026-12-20T05:00:40Z",
   "UCeweHlnZol-889dlpGIf2uQ": "2026-11-07T15:10:09Z",
   "UCexNh1AHGlbEWpGRELw9Hdg": "2026-11-08T19:41:04Z",
   "UCexu3zBbRdNDG6fOa-SsG4Q": "2026-11-11T08:00:48Z",
@@ -11684,6 +11685,7 @@
   "UCgnfPPb9JI3e9A4cXHnWbyg": "2026-11-07T14:14:15Z",
   "UCgpGKn9QKcrksRars4nt3ng": "2026-11-08T08:00:45Z",
   "UCgpzgymt71ZsKFnej809L2g": "2026-11-16T16:00:59Z",
+  "UCgr2NJyhiKASEs1eAcyiLOA": "2026-12-20T05:00:40Z",
   "UCgr3x9amdu2LNrOPvUV17hA": "2026-11-13T03:00:52Z",
   "UCgr7WDZQz8kel26t1En-n1g": "2026-11-08T16:30:16Z",
   "UCgrQkWWf_48rQm-x-dQ4_uA": "2026-11-08T08:00:45Z",
@@ -17935,6 +17937,7 @@
   "UCesaeOnik_HdIp-yfjs5TyQ": "2026-12-09T20:00:58Z",
   "UCetzkIRn7voCG930wFzpvXA": "2026-12-15T14:00:57Z",
   "UCewE_TsynV1eNwzH68Y9arA": "2026-12-09T20:00:58Z",
+  "UCew_LvUz25AAW3wOYOV0bjQ": "2026-12-20T05:00:40Z",
   "UCeweHlnZol-889dlpGIf2uQ": "2026-12-09T21:00:56Z",
   "UCexNh1AHGlbEWpGRELw9Hdg": "2026-12-09T21:00:56Z",
   "UCexu3zBbRdNDG6fOa-SsG4Q": "2026-12-11T00:00:57Z",
@@ -18117,6 +18120,7 @@
   "UCgnfPPb9JI3e9A4cXHnWbyg": "2026-12-10T03:00:53Z",
   "UCgpGKn9QKcrksRars4nt3ng": "2026-12-10T03:00:53Z",
   "UCgpzgymt71ZsKFnej809L2g": "2026-12-15T07:00:53Z",
+  "UCgr2NJyhiKASEs1eAcyiLOA": "2026-12-20T05:00:40Z",
   "UCgr3x9amdu2LNrOPvUV17hA": "2026-12-13T03:01:03Z",
   "UCgr7WDZQz8kel26t1En-n1g": "2026-12-10T04:00:49Z",
   "UCgrQkWWf_48rQm-x-dQ4_uA": "2026-12-10T04:00:49Z",
