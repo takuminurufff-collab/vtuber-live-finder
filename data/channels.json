@@ -1386,9 +1386,13 @@
 "videos": 28
 },
 "UC-Ijrr66nJkxeTxNzk3XsNA": {
-"counts_at": null,
+"counts_at": "2026-12-21T10:01:09Z",
+"counts_attempt_at": "2026-12-21T10:01:09Z",
 "first_seen": "2026-12-21T09:20:47Z",
-"subscribers": 343
+"lives": 36,
+"shorts": 227,
+"subscribers": 343,
+"videos": 19
 },
 "UC-Ioz4qZUnjER3KNo5xcW5A": {
 "counts_at": null,
@@ -22641,6 +22645,11 @@
 "subscribers": 133,
 "via": "snowball"
 },
+"UC3gsUccHXCY9UU1V0iPjchA": {
+"counts_at": null,
+"first_seen": "2026-12-21T10:01:09Z",
+"subscribers": 22
+},
 "UC3gzd_poK7UFD2LAkwojiaw": {
 "counts_at": null,
 "done": [
@@ -25540,7 +25549,8 @@
 "videos": 11
 },
 "UC4LKujtAnHumpEwbphM5CLw": {
-"counts_at": null,
+"counts_at": "2026-12-21T10:01:09Z",
+"counts_attempt_at": "2026-12-21T10:01:09Z",
 "first_seen": "2026-12-21T09:01:03Z",
 "icon": "https://yt3.ggpht.com/Zdwbpe_nckis6ggIzJzAC5BmuH1j7g21PGtMc-IJejnmr7_Z0QcOboHIskLCSkNH14qd-u3WOQ=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -25548,8 +25558,11 @@
 "title": "【國外長篇CTM】好玩的劇情生存地圖 | Minecraft 太陽守護者 | 莉拉可的遊戲實況 | 2026.12.21 #台灣vtuber #vtuber #雜談 #台v #minecraft",
 "video_id": "7yn0b2e_1oU"
 },
+"lives": 474,
 "name": "莉拉可的遊戲實況",
-"subscribers": 1780
+"shorts": 32,
+"subscribers": 1780,
+"videos": 4
 },
 "UC4LqgyiDILCkGhLfnyE9M5g": {
 "counts_at": "2026-11-27T22:00:50Z",
@@ -111790,6 +111803,11 @@
 "subscribers": 3150,
 "videos": 70
 },
+"UCNifg0JxVBSohGIvzqAw9hw": {
+"counts_at": null,
+"first_seen": "2026-12-21T10:01:09Z",
+"subscribers": 1140
+},
 "UCNipbDMk2xncv-S9yQUWBrg": {
 "counts_at": null,
 "counts_attempt_at": "2026-12-17T22:00:40Z",
@@ -149179,6 +149197,11 @@
 "via": "snowball",
 "videos": 17
 },
+"UCWHPZco6oGRM-3I6BW7K6XQ": {
+"counts_at": null,
+"first_seen": "2026-12-21T10:01:09Z",
+"subscribers": 1850
+},
 "UCWHcNdYipuvTzRTcgo5OoWg": {
 "counts_at": "2026-11-13T21:00:53Z",
 "counts_attempt_at": "2026-11-13T21:00:53Z",
@@ -166827,6 +166850,11 @@
 "shorts": 80,
 "subscribers": 260,
 "videos": 13
+},
+"UC_ATX4auZpmn6Q8VM3vPWVg": {
+"counts_at": null,
+"first_seen": "2026-12-21T10:01:09Z",
+"subscribers": 3
 },
 "UC_Ae4cm_4Bb1wrSXRpF5oKg": {
 "counts_at": "2026-11-26T22:00:59Z",
@@ -218410,6 +218438,11 @@
 "subscribers": 82200,
 "videos": 199
 },
+"UCkkUz5c1azgClla_Ejw-Qvg": {
+"counts_at": null,
+"first_seen": "2026-12-21T10:01:09Z",
+"subscribers": 1060
+},
 "UCkkb1xn2FDt-7kjPEZxuszA": {
 "counts_at": "2026-11-19T15:00:54Z",
 "counts_attempt_at": "2026-11-19T15:00:54Z",
@@ -235745,6 +235778,11 @@
 "subscribers": 6620,
 "via": "snowball",
 "videos": 64
+},
+"UCotDh_r99YC3RmJa9IAz66Q": {
+"counts_at": null,
+"first_seen": "2026-12-21T10:01:09Z",
+"subscribers": 1380
 },
 "UCotRzAA3K8_fTgFNwsCz8-w": {
 "counts_at": "2026-11-16T21:00:50Z",
