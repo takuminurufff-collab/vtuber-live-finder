@@ -812,7 +812,8 @@
 "videos": 7
 },
 "UC-9t32ISzaWDOUIqFyogngw": {
-"counts_at": null,
+"counts_at": "2026-12-25T20:41:30Z",
+"counts_attempt_at": "2026-12-25T20:41:30Z",
 "first_seen": "2026-12-25T20:00:53Z",
 "icon": "https://yt3.ggpht.com/8DiVpuc9Ji-KntutUqNxSccO-0T1utG0TTISXnCmPYUoDqBgZVhICeGm9d3hN1c4YIZS7YpGSQ=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -820,8 +821,11 @@
 "title": "【DOA6LR】#110 記念動画もうすぐ完成だ～！✨上位ランク目指す！（初心者です🔰）",
 "video_id": "HneyyFGK70Y"
 },
+"lives": 163,
 "name": "Syamicoco Ch.",
-"subscribers": 172
+"shorts": 5,
+"subscribers": 172,
+"videos": 1
 },
 "UC-9wnXrzUDQfApkuZ0MYJTQ": {
 "counts_at": null,
@@ -12595,6 +12599,11 @@
 "shorts": 8,
 "subscribers": 284,
 "videos": 25
+},
+"UC1RAw6DLci8JKZdLTmX4HPw": {
+"counts_at": null,
+"first_seen": "2026-12-25T20:41:30Z",
+"subscribers": 1570
 },
 "UC1RUs08ZfM4Cpfl01e_Tvhg": {
 "counts_at": null,
@@ -83211,6 +83220,11 @@
 "shorts": 109,
 "subscribers": 2140
 },
+"UCGVspfWidhDS-64DQ7ZjYKQ": {
+"counts_at": null,
+"first_seen": "2026-12-25T20:41:30Z",
+"subscribers": 6860
+},
 "UCGW6NVDURNqkesXOZfFAz-A": {
 "counts_at": null,
 "counts_attempt_at": "2026-12-21T23:00:39Z",
@@ -89373,6 +89387,11 @@
 "name": "Yuzune Channel",
 "shorts": 5,
 "subscribers": 1470
+},
+"UCHpPtvpPLYa5IpG5Jkzekow": {
+"counts_at": null,
+"first_seen": "2026-12-25T20:41:30Z",
+"subscribers": 395
 },
 "UCHpQQ2Agg-arzJQN-iC9LfQ": {
 "counts_at": null,
@@ -154186,6 +154205,11 @@
 "subscribers": 226,
 "videos": 6
 },
+"UCWGMvKlGgJMsonwENBebQvQ": {
+"counts_at": null,
+"first_seen": "2026-12-25T20:41:30Z",
+"subscribers": 850
+},
 "UCWGWp5oTCMapStWDe0JZX1A": {
 "counts_at": null,
 "counts_attempt_at": "2026-12-23T17:00:51Z",
@@ -181856,6 +181880,11 @@
 "subscribers": 1220,
 "via": "snowball",
 "videos": 33
+},
+"UCbGIS12hBcZvgbfMZMMfUrA": {
+"counts_at": null,
+"first_seen": "2026-12-25T20:41:30Z",
+"subscribers": 1710
 },
 "UCbGbqH-Yv3blgso_ZXNA8Cw": {
 "counts_at": "2026-11-14T22:00:48Z",
