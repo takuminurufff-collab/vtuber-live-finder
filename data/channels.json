@@ -12372,7 +12372,8 @@
 "videos": 6
 },
 "UC1P3VpgfW71-fH6EHvZBArw": {
-"counts_at": null,
+"counts_at": "2026-12-25T18:01:05Z",
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "first_seen": "2026-12-25T17:00:40Z",
 "icon": "https://yt3.ggpht.com/2JecZI59IPYa5G5FqiOjvABBr9YGb-h1P8NOwQ94reyUNs_WIF-Au7OWOnFZTc6-Rgxf3ux2=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -12380,8 +12381,11 @@
 "title": "【～クリスマス終わりの深夜雑談～】/＃獣人VTuber柊木イオ/ #獣人VTuber #獣人 #VTuber",
 "video_id": "mkJBXpEj73I"
 },
+"lives": 250,
 "name": "柊木イオ",
-"subscribers": 330
+"shorts": 9,
+"subscribers": 330,
+"videos": 1
 },
 "UC1PJ0M8d0jUAMuY4OzJXeRg": {
 "counts_at": null,
@@ -28709,7 +28713,8 @@
 "videos": 5
 },
 "UC4mvDW5tcoNdV6GvrDaTJKA": {
-"counts_at": null,
+"counts_at": "2026-12-25T18:01:05Z",
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "first_seen": "2026-12-25T17:00:40Z",
 "icon": "https://yt3.ggpht.com/jXsS3y7z7ejg9RjX8TzshDsfSvKFNytmIW7iB415uo_ozy0IJ-0HjBCs9yYS75_3PdYzGE-nDQ=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -28717,8 +28722,11 @@
 "title": "【#雑談  】クリスマスケーキ食べながらざつだんをしよう！【Vtuber/白神さとね】",
 "video_id": "iIPNCang0vY"
 },
+"lives": 2413,
 "name": "白神さとねv",
-"subscribers": 7790
+"shorts": 46,
+"subscribers": 7790,
+"videos": 16
 },
 "UC4oJB9RUqO4oC57kyDXx3CA": {
 "counts_at": "2026-11-22T12:00:50Z",
@@ -34105,6 +34113,11 @@
 "via": "snowball",
 "videos": 17
 },
+"UC5tNvU_sbYEqdEB07Mahq2A": {
+"counts_at": null,
+"first_seen": "2026-12-25T18:01:05Z",
+"subscribers": 145
+},
 "UC5tb6ejk2aGOzL0a1ZCR9sg": {
 "counts_at": "2026-12-01T16:01:05Z",
 "counts_attempt_at": "2026-12-01T16:01:05Z",
@@ -36708,7 +36721,8 @@
 "videos": 5
 },
 "UC6Pt9Gq7yNW2vnoXK2Tkiiw": {
-"counts_at": null,
+"counts_at": "2026-12-25T18:01:05Z",
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "first_seen": "2026-12-25T17:00:40Z",
 "icon": "https://yt3.ggpht.com/TFzZ0CRgbTzsZ3P-Jx1VISCpYQHGRl5_W-QQy-42CLvnKS8Odjbv0GS6NgOTjZJRcyzSB1rMNQ=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -36716,8 +36730,11 @@
 "title": "【縦型雑談】クリスマス雑談！ #vtuber #雑談",
 "video_id": "x9ui3rFUEgA"
 },
+"lives": 557,
 "name": "月星くらげ  -Tsukiboshi Kurage-",
-"subscribers": 4980
+"shorts": 83,
+"subscribers": 4980,
+"videos": 4
 },
 "UC6Q6wgW4VspcLGctQ1h4fbQ": {
 "counts_at": "2026-11-24T04:00:51Z",
@@ -49493,7 +49510,8 @@
 "videos": 10
 },
 "UC97oKJHLxHrOzJ2PxuIQG9A": {
-"counts_at": null,
+"counts_at": "2026-12-25T18:01:05Z",
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "first_seen": "2026-12-25T17:00:40Z",
 "icon": "https://yt3.ggpht.com/LiGUZY8Ja2GcACxC3gzHjwMSVQXNzV5THMG3H5CUb_yqz64hBoZoWsHS4-KldL7I_fnijsmivA=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -49501,8 +49519,11 @@
 "title": "【雑談配信】まだ25日なので、クリスマスですよね！？【#vtuber】",
 "video_id": "bfzKkLbWmjs"
 },
+"lives": 245,
 "name": "-ツキアカリ-白兎れと",
-"subscribers": 314
+"shorts": 32,
+"subscribers": 314,
+"videos": 3
 },
 "UC98KzEz6rkWLNeWldOpDOSw": {
 "counts_at": "2026-12-08T18:00:53Z",
@@ -60658,6 +60679,11 @@
 "shorts": 12,
 "subscribers": 134,
 "videos": 1
+},
+"UCBgw1Fm11VRF-NFr2FMDcKQ": {
+"counts_at": null,
+"first_seen": "2026-12-25T18:01:05Z",
+"subscribers": 29
 },
 "UCBh1pEx9NZmz-aUCQmUNyGg": {
 "counts_at": null,
@@ -103855,6 +103881,11 @@
 "subscribers": 6110,
 "videos": 78
 },
+"UCL6z8nedZ-X5gqtWnYot28Q": {
+"counts_at": null,
+"first_seen": "2026-12-25T18:01:05Z",
+"subscribers": 575
+},
 "UCL72NqFKjoX2fV8t_SzRT_w": {
 "counts_at": "2026-11-16T09:00:51Z",
 "counts_attempt_at": "2026-11-16T09:00:51Z",
@@ -146716,7 +146747,8 @@
 "videos": 112
 },
 "UCUgNFPmL0i7BnTeTKYs6YRg": {
-"counts_at": null,
+"counts_at": "2026-12-25T18:01:05Z",
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "first_seen": "2026-12-25T17:00:40Z",
 "icon": "https://yt3.ggpht.com/Z7z0V2xXRuddg0aF8w-pzn9eGqx31gVNO2EO_83zCZ_5JxyxHTR3TTlZEUsPAFtXsSJFRwNkSf4=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -146724,8 +146756,11 @@
 "title": "🎅【クリスマス雑談】ドバイチョコレートと酒 #ケモノvtuber 🎅",
 "video_id": "sbrDpR3qwkI"
 },
+"lives": 192,
 "name": "熊鮭がお太ちゃんねる",
-"subscribers": 358
+"shorts": 37,
+"subscribers": 358,
+"videos": 3
 },
 "UCUgWbRf-bPxSOSL-hO7En6w": {
 "counts_at": null,
@@ -153924,6 +153959,11 @@
 "shorts": 33,
 "subscribers": 906,
 "videos": 11
+},
+"UCWEqBvSnQ5nUSEaPoii-RjQ": {
+"counts_at": null,
+"first_seen": "2026-12-25T18:01:05Z",
+"subscribers": 22
 },
 "UCWEs_F4BW5Dg3xyGkdHFXng": {
 "counts_at": null,
@@ -189751,7 +189791,8 @@
 "videos": 3
 },
 "UCcwdv3pFmzuDdhdapgBphzQ": {
-"counts_at": null,
+"counts_at": "2026-12-25T18:01:05Z",
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "first_seen": "2026-12-25T17:00:40Z",
 "icon": "https://yt3.ggpht.com/sYSl54xMyuLnUAqfCCpVo9aXiubu6qEifBvI6vWRiawFhbzM11kLIaNATRpr1pvmcyZIkAGkdA=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -189759,8 +189800,11 @@
 "title": "濃厚一週間雑談【尾弐束タイガ】",
 "video_id": "Si5zmRS_COE"
 },
+"lives": 964,
 "name": "尾弐束タイガ",
-"subscribers": 5890
+"shorts": 104,
+"subscribers": 5890,
+"videos": 23
 },
 "UCcx3crxPFi006DUhb_YU-tw": {
 "counts_at": null,
@@ -221554,7 +221598,7 @@
 },
 "UCjug_7L6J0H-W0dnc8if86Q": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-18T12:00:46Z",
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "done": [
 "920sQ2dlWqE",
 "qi_ohR1iVHc",
@@ -222280,7 +222324,7 @@
 },
 "UCk2PA00EvAkB9KnB2Gy0yWQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-18T12:00:46Z",
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "done": [
 "Y9uG3A-viko",
 "bHtyiSFEpyI",
@@ -222302,7 +222346,7 @@
 },
 "UCk3-aGukD3rnjTtxoGXbTow": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-18T12:00:46Z",
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "done": [
 "u8WQfgkU9Bk",
 "0s-v_G6Aixk",
@@ -222620,7 +222664,7 @@
 },
 "UCk9DAhe1n_8Wo9pkrP8aQTA": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-18T12:00:46Z",
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "done": [
 "o-rU1GXpD4U",
 "xpy_EXFk5Co",
@@ -222827,7 +222871,7 @@
 },
 "UCkCS6RiR4BDUfVv3zBX_B0Q": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-18T12:00:46Z",
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "done": [
 "_hm-60fqNDo",
 "HRwFf2PamsA",
@@ -223048,7 +223092,7 @@
 },
 "UCkFo00UZyMy-Uy3pMxWGttw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-18T12:00:46Z",
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "done": [
 "iGgdDoJUUfI",
 "SRw22CFdNvs",
@@ -223256,7 +223300,7 @@
 },
 "UCkJQMZomfoblHKNvJ0YRLPQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-18T12:00:46Z",
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "done": [
 "RyXrMaKy0CE",
 "Il5lwFwgZeI",
@@ -223311,7 +223355,7 @@
 },
 "UCkKTzDsXfYjBjsoaw49iuFQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-18T12:00:46Z",
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "done": [
 "wATGvblAGow",
 "h8KC3twe36Y",
@@ -223520,7 +223564,7 @@
 },
 "UCkM4K3UGlbP0Na_vACvoZ1Q": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-18T12:00:46Z",
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "done": [
 "LhpJaAMTNi0",
 "3vdvnkd32DI",
@@ -223656,7 +223700,7 @@
 },
 "UCkN9Hb37fu-jfMpYoNBklUg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-18T12:00:46Z",
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "done": [],
 "first_seen": "2026-11-07T18:07:41Z",
 "icon": "https://yt3.ggpht.com/Ysd1r4k45Cy4rV-odKTJdxu1wCQAuXnsDzEjV422TVvh8eJFJTKjV5gwlMKlNeSYCsyOTM_3fA=s240-c-k-c0x00ffffff-no-rj",
@@ -224285,7 +224329,7 @@
 },
 "UCk_onSJSKTckymysHW71Tyg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-18T12:00:46Z",
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "done": [
 "wUgyJPyJTDU",
 "rPo-V6-j8HI",
@@ -241101,7 +241145,8 @@
 "subscribers": 81
 },
 "UCoVV3d2wq98ouCqq5OuzLhQ": {
-"counts_at": null,
+"counts_at": "2026-12-25T18:01:05Z",
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "first_seen": "2026-12-25T17:00:40Z",
 "icon": "https://yt3.ggpht.com/TGD3jHror4jY1qjFxZ9w-mqkLZn546Kg0CJl6Hb5Qz140zw2eitTC3D4HPRzOesszmL_GkeSpA=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -241109,8 +241154,11 @@
 "title": "【 #雑談 /お披露目あり 】配信復帰＆みんなでクリスマスパーティー【Vtuber/狼月蒼】",
 "video_id": "hQp8tApV1MI"
 },
+"lives": 331,
 "name": "狼月 蒼",
-"subscribers": 561
+"shorts": 52,
+"subscribers": 561,
+"videos": 11
 },
 "UCoVi-1yKkO6egfM8zQRXv4g": {
 "counts_at": null,
@@ -258184,7 +258232,8 @@
 "videos": 4
 },
 "UCsABJoHZHqBEP9lGBe39ekQ": {
-"counts_at": null,
+"counts_at": "2026-12-25T18:01:05Z",
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "first_seen": "2026-12-25T17:00:40Z",
 "icon": "https://yt3.ggpht.com/Odcs5xl2XOwH5aUVQ4nohkVJlZcoTKKqdYOsVxyycYuyq1Fl_7xQhh_lHH-MB96SIay_wfJ1SXQ=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -258192,8 +258241,11 @@
 "title": "クリスマス　ソロ【VTuber/雑談】",
 "video_id": "XVvL-oTVypE"
 },
+"lives": 178,
 "name": "よす郎",
-"subscribers": 154
+"shorts": 59,
+"subscribers": 154,
+"videos": 6
 },
 "UCsADRTLdgFZaiUoTGRR7s3w": {
 "counts_at": null,
@@ -275550,6 +275602,7 @@
 },
 "UCvoIgJ2aa5mAjJMEiLhHP3w": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-25T18:01:05Z",
 "first_seen": "2026-12-25T17:00:40Z",
 "icon": "https://yt3.ggpht.com/GW4FNbAvCY132jSuLHggPyZXo_iWlsB_UZaQfc6DQMj7xXy51kiauMNa0eCgtb3d1sbMgBom=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -275557,7 +275610,9 @@
 "title": "【クリスマス飲酒雑談】当店ではおひとり様同士で相席をお願いしております。",
 "video_id": "TaNGzc_-q3w"
 },
+"lives": 103,
 "name": "むらびっと【ボイチェンVtuber】",
+"shorts": 26,
 "subscribers": 2450
 },
 "UCvoQO7lOcmlD5WVuOLmCgmQ": {
