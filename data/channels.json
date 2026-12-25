@@ -12601,9 +12601,13 @@
 "videos": 25
 },
 "UC1RAw6DLci8JKZdLTmX4HPw": {
-"counts_at": null,
+"counts_at": "2026-12-25T22:00:37Z",
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "first_seen": "2026-12-25T20:41:30Z",
-"subscribers": 1570
+"lives": 90,
+"shorts": 81,
+"subscribers": 1570,
+"videos": 5
 },
 "UC1RUs08ZfM4Cpfl01e_Tvhg": {
 "counts_at": null,
@@ -38589,8 +38593,8 @@
 "videos": 15
 },
 "UC6iwxijoDKCpecSNoFCZWnw": {
-"counts_at": null,
-"counts_attempt_at": "2026-12-18T15:01:03Z",
+"counts_at": "2026-12-25T22:00:37Z",
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "done": [
 "WLxBi1AfS0Y",
 "0UonuUDC0YA",
@@ -38606,6 +38610,7 @@
 "title": "《Out of Tune/音程がずれている》by @440_さくちさん_HKvtuber ",
 "video_id": "Y1DL_yQO2Uk"
 },
+"lives": 1,
 "name": "₊𐙚奈音花奈靈_440_はよはさくち໒꒱VTuber",
 "shorts": 41,
 "subscribers": 54,
@@ -40793,8 +40798,11 @@
 },
 "UC7B-tw6SyQ4FHNhKFlPNVgA": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "first_seen": "2026-12-25T21:00:42Z",
-"subscribers": 11
+"shorts": 1,
+"subscribers": 11,
+"videos": 4
 },
 "UC7Bjbk5PlrywAY2nHSxCurg": {
 "counts_at": "2026-11-10T01:41:20Z",
@@ -44171,7 +44179,7 @@
 },
 "UC7weYf5wc3i0xsPsziZI4Jg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-18T15:01:03Z",
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "done": [
 "8ejblFwSS8g",
 "r3um3Av9HF0",
@@ -68542,7 +68550,7 @@
 },
 "UCDFP4zhH7csORXz-BZkqNjg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-18T15:01:03Z",
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "done": [
 "LirP3Wdxacw",
 "KYwzCpcYql0",
@@ -83226,9 +83234,13 @@
 "subscribers": 2140
 },
 "UCGVspfWidhDS-64DQ7ZjYKQ": {
-"counts_at": null,
+"counts_at": "2026-12-25T22:00:37Z",
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "first_seen": "2026-12-25T20:41:30Z",
-"subscribers": 6860
+"lives": 374,
+"shorts": 85,
+"subscribers": 6860,
+"videos": 29
 },
 "UCGW6NVDURNqkesXOZfFAz-A": {
 "counts_at": null,
@@ -84779,7 +84791,8 @@
 "videos": 1
 },
 "UCGoFRWH86_ksjMZcEHSGHjQ": {
-"counts_at": null,
+"counts_at": "2026-12-25T22:00:37Z",
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "first_seen": "2026-12-25T20:00:53Z",
 "icon": "https://yt3.ggpht.com/SxvbyE_Lr9oGD1YrgE-SVfhDyFT0_sh1ejQATnWCnEVS9OdoWezOW24eDyVJcVCjNalGVvHZRQ=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -84787,8 +84800,11 @@
 "title": "【#雑談 】聖なる夜に集合だ〜っ！！！【AISAKURIN】#Vtuber ＃新人Vtuber",
 "video_id": "ceyfhKs6Goc"
 },
+"lives": 136,
 "name": "AISAKURIN",
-"subscribers": 208
+"shorts": 16,
+"subscribers": 208,
+"videos": 8
 },
 "UCGoFy5JbduLd7iiRq1w6pHg": {
 "counts_at": null,
@@ -89394,9 +89410,13 @@
 "subscribers": 1470
 },
 "UCHpPtvpPLYa5IpG5Jkzekow": {
-"counts_at": null,
+"counts_at": "2026-12-25T22:00:37Z",
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "first_seen": "2026-12-25T20:41:30Z",
-"subscribers": 395
+"lives": 334,
+"shorts": 37,
+"subscribers": 395,
+"videos": 3
 },
 "UCHpQQ2Agg-arzJQN-iC9LfQ": {
 "counts_at": null,
@@ -99722,7 +99742,7 @@
 },
 "UCKG1XO6y11AdaoN41-p57jw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-18T15:01:03Z",
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "done": [],
 "first_seen": "2026-12-06T00:00:53Z",
 "icon": "https://yt3.ggpht.com/X-tvrvNYHs81Ly89TZqOw-buBT04AH-gIaPV_Y0CyH4wDagTdUeoStoatW7UqSEs5kjp58yh=s240-c-k-c0x00ffffff-no-rj",
@@ -105106,6 +105126,11 @@
 "shorts": 5,
 "subscribers": 77,
 "videos": 3
+},
+"UCLKB2-kH9rVO5VJFYnTyJjA": {
+"counts_at": null,
+"first_seen": "2026-12-25T22:00:37Z",
+"subscribers": 366
 },
 "UCLKlMn48ASuJXVQ4gkzXmVQ": {
 "counts_at": null,
@@ -121539,7 +121564,7 @@
 },
 "UCOvNNTsHVv7EN6u4EDm9plg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-18T15:01:03Z",
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "done": [
 "rhGdbPq3Cvw",
 "IaWyryQ52EQ",
@@ -148086,7 +148111,8 @@
 "videos": 5
 },
 "UCUzD1aNQi8f7nZvhgGMbsVw": {
-"counts_at": null,
+"counts_at": "2026-12-25T22:00:37Z",
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "first_seen": "2026-12-25T20:00:53Z",
 "icon": "https://yt3.ggpht.com/okjJlTbMbpb9FWb4bEOOcr12tgyYZljfmXAUGPMHLoaMPtAUXjH4u2bohxcKXqUpRsz4-2OAmvA=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -148094,8 +148120,11 @@
 "title": "この季節っぽい歌うたってみた？ #新人vtuber  #白海謎留",
 "video_id": "DLFjw7ErP3Q"
 },
+"lives": 17,
 "name": "白海謎留-Shiraumi bale-",
-"subscribers": 15
+"shorts": 10,
+"subscribers": 15,
+"videos": 3
 },
 "UCUzfoYoyg_dheXS0c0myMcg": {
 "counts_at": "2026-12-16T12:00:43Z",
@@ -154211,9 +154240,13 @@
 "videos": 6
 },
 "UCWGMvKlGgJMsonwENBebQvQ": {
-"counts_at": null,
+"counts_at": "2026-12-25T22:00:37Z",
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "first_seen": "2026-12-25T20:41:30Z",
-"subscribers": 850
+"lives": 129,
+"shorts": 34,
+"subscribers": 850,
+"videos": 12
 },
 "UCWGWp5oTCMapStWDe0JZX1A": {
 "counts_at": null,
@@ -155704,6 +155737,11 @@
 "subscribers": 5410,
 "videos": 2
 },
+"UCWbVkl-le8QJCyHoHgX-u0w": {
+"counts_at": null,
+"first_seen": "2026-12-25T22:00:37Z",
+"subscribers": 6
+},
 "UCWc8IEypQn9Fq9H7u8AxfoA": {
 "counts_at": "2026-11-13T21:00:53Z",
 "counts_attempt_at": "2026-11-13T21:00:53Z",
@@ -155889,7 +155927,8 @@
 "subscribers": 35
 },
 "UCWdy7rcc8-3hwnPg1YZJ1hg": {
-"counts_at": null,
+"counts_at": "2026-12-25T22:00:37Z",
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "first_seen": "2026-12-25T20:00:53Z",
 "icon": "https://yt3.ggpht.com/fzY6AqDH3i0zvVJdmqqXZURXMMYsSHIhrD0z58ntVh7550NsQLS4s0c6wXZvLH7yx8tZ-4g37g=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -155897,8 +155936,11 @@
 "title": "【自己紹介#5】「今日も一緒に、一里だけ。」に込めた想い【新人VTuber】 #vtuber #新人vtuberと繋がりたい #新人vtuber",
 "video_id": "Rf5M0L4TtGc"
 },
+"lives": 1,
 "name": "道導いちり【個人勢新人VTuber】",
-"subscribers": 2
+"shorts": 5,
+"subscribers": 2,
+"videos": 1
 },
 "UCWe4BXygQ6S2jbqVHzC7PQQ": {
 "counts_at": null,
@@ -173698,8 +173740,11 @@
 },
 "UC_TQlrm_2TlyP5wF8WuojXA": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "first_seen": "2026-12-25T21:00:42Z",
-"subscribers": 101
+"shorts": 37,
+"subscribers": 101,
+"videos": 2
 },
 "UC_TkQkMaL3qxs2OzwYAubhQ": {
 "counts_at": null,
@@ -175835,6 +175880,11 @@
 "shorts": 9,
 "subscribers": 1050,
 "videos": 3
+},
+"UC_tDo6jx6g-m5_c82NPIayg": {
+"counts_at": null,
+"first_seen": "2026-12-25T22:00:37Z",
+"subscribers": 846
 },
 "UC_tG1nH1WlNwXSTNzMledVg": {
 "counts_at": "2026-11-29T00:00:53Z",
@@ -181892,9 +181942,13 @@
 "videos": 33
 },
 "UCbGIS12hBcZvgbfMZMMfUrA": {
-"counts_at": null,
+"counts_at": "2026-12-25T22:00:37Z",
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "first_seen": "2026-12-25T20:41:30Z",
-"subscribers": 1710
+"lives": 459,
+"shorts": 334,
+"subscribers": 1710,
+"videos": 308
 },
 "UCbGbqH-Yv3blgso_ZXNA8Cw": {
 "counts_at": "2026-11-14T22:00:48Z",
@@ -193191,9 +193245,13 @@
 "videos": 54
 },
 "UCdfCRSuKfsMKGE1jtjR46AQ": {
-"counts_at": null,
+"counts_at": "2026-12-25T22:00:37Z",
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "first_seen": "2026-12-25T21:00:42Z",
-"subscribers": 403
+"lives": 69,
+"shorts": 6,
+"subscribers": 403,
+"videos": 3
 },
 "UCdfF2sPiBKJ8v4o-GgWwvHg": {
 "counts_at": null,
@@ -198966,8 +199024,11 @@
 },
 "UCesQckakkXJFycQ6nu87kOQ": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "first_seen": "2026-12-25T21:00:42Z",
-"subscribers": 186
+"shorts": 21,
+"subscribers": 186,
+"videos": 36
 },
 "UCeuE0kFQL8PyO8UY5nDjfRA": {
 "counts_at": "2026-11-21T15:01:05Z",
@@ -226230,7 +226291,7 @@
 },
 "UCkzXKn34Tj0W1EujVLt2a9A": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-18T14:00:48Z",
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "done": [
 "dPKbkuor9P8",
 "3hf2vKgQFUA",
@@ -226351,7 +226412,7 @@
 },
 "UCl-h93WQd85nG1GFGYqEpew": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-18T15:01:03Z",
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "done": [
 "PRiTBooay9A",
 "_RvtYyx3I3k"
@@ -232472,8 +232533,8 @@
 "videos": 1
 },
 "UCmPEO8TLTJETAc79QZ5rpCg": {
-"counts_at": null,
-"counts_attempt_at": "2026-12-18T14:00:48Z",
+"counts_at": "2026-12-25T22:00:37Z",
+"counts_attempt_at": "2026-12-25T22:00:37Z",
 "done": [],
 "first_seen": "2026-12-18T13:00:49Z",
 "icon": "https://yt3.ggpht.com/tX6Tb3ZBaAbgTZwIRu9Ypb5Lo1azA2zpYfIsqSxVOXbUNHwx9hxJcIQ8Mu6CrqVJlDIdwvhbI1c=s240-c-k-c0x00ffffff-no-rj",
@@ -232483,6 +232544,7 @@
 "title": "告白　【両想いルート】",
 "video_id": "s7gAqch23mg"
 },
+"lives": 1,
 "name": "広瀬凪希",
 "shorts": 5,
 "subscribers": 9,
