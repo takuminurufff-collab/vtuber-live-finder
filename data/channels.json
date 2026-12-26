@@ -7916,7 +7916,7 @@
 },
 "UC0X6aJgIpxNZo7VQC82Ap_A": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T03:00:40Z",
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "done": [],
 "first_seen": "2026-12-06T08:00:54Z",
 "icon": "https://yt3.ggpht.com/C7ACZ84akuy8lD4YKkf0_hu3lBhXnTy45UcvqW4oN7Q-cLpX3KcRaAWW0pReD_PFySdrhjqNFek=s240-c-k-c0x00ffffff-no-rj",
@@ -14605,7 +14605,7 @@
 },
 "UC1ub_gsFPnjYBfMRNkPB26g": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T03:00:40Z",
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "done": [],
 "first_seen": "2026-12-19T02:00:35Z",
 "icon": "https://yt3.ggpht.com/SIaFuYyYLh4tsyK4kW4VT-_o5WqSNPvZl3rHr8dy2vFgg5Vb7alTM4nvkp5NMSyPrBu0_6sKhw=s240-c-k-c0x00ffffff-no-rj",
@@ -16422,7 +16422,7 @@
 },
 "UC2KTIAUzov2CL9dvtWG58og": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T03:00:40Z",
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "done": [],
 "first_seen": "2026-12-12T16:01:00Z",
 "icon": "https://yt3.ggpht.com/7qhQfPiMwyV_gHEXw9jyZdG8BqL4LBMWYucz7NvxNfFBp9OfW7ud1qCI6zevObzwYKg_xhkSGw=s240-c-k-c0x00ffffff-no-rj",
@@ -18833,7 +18833,8 @@
 "videos": 1
 },
 "UC2ixjT9UHeAvaXh1VWpZqDQ": {
-"counts_at": null,
+"counts_at": "2026-12-26T08:49:37Z",
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "first_seen": "2026-12-26T08:00:57Z",
 "icon": "https://yt3.ggpht.com/vwNtoNkp-VxBtfFWszxZQtfjAQ-Gcz1Y1rddqgp4SRmh6f7cmkWcfKDgL7mRx4CNvU39VeOq=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -18841,8 +18842,11 @@
 "title": "【ELDEN RING NIGHTREIGN】友達とナイトレイン　はてみら【若魔影ネオン/にゃんたじあ！】#にゃんたじあ ! #新人vtuber",
 "video_id": "19CtxF1NArM"
 },
+"lives": 742,
 "name": "若魔影ネオン",
-"subscribers": 13400
+"shorts": 70,
+"subscribers": 13400,
+"videos": 9
 },
 "UC2j66tHGA-Luyt5sF3cg6XA": {
 "counts_at": "2026-11-29T16:00:59Z",
@@ -50244,7 +50248,8 @@
 "videos": 5
 },
 "UC9G7LTxaGXSmq0q5vPTHr6A": {
-"counts_at": null,
+"counts_at": "2026-12-26T08:49:37Z",
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "first_seen": "2026-12-26T08:00:57Z",
 "icon": "https://yt3.ggpht.com/O6HYuD1M1VkGwlEltDcqPaFjiVQSAcEjuTCTLP8WVsKaPjFtxdcbQvY1ubZp8QD1Xt1zE-gLyA=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -50252,8 +50257,11 @@
 "title": "【雑談】今日寒いという話をする会【新人Vtuber】#vtuber #女性vtuber  #雑談 #新人vtuber",
 "video_id": "58KHDrDuIVE"
 },
+"lives": 70,
 "name": "本町ノイト",
-"subscribers": 139
+"shorts": 27,
+"subscribers": 139,
+"videos": 1
 },
 "UC9GqxWxvEOf4VWJeoBezobA": {
 "counts_at": "2026-12-10T06:00:51Z",
@@ -61306,7 +61314,7 @@
 },
 "UCBmDUjrrWiDMxESMgRyRG1g": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T03:00:40Z",
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "done": [
 "JYUFz3hD06I",
 "FsaYGimJv1g"
@@ -69514,7 +69522,8 @@
 "videos": 33
 },
 "UCDOsob5flEByUxjABuTYWDA": {
-"counts_at": null,
+"counts_at": "2026-12-26T08:49:37Z",
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "first_seen": "2026-12-26T08:00:57Z",
 "icon": "https://yt3.ggpht.com/sjikwlRgi2QdQEozXkFckemlJNR0A1rhirrBWh7ehPVh7yNG0h2QPaoDeYPXmVnavwUBUc-COA=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -69522,8 +69531,11 @@
 "title": "【#棋桜】来年も将棋配信！【縦型配信】　#shorts",
 "video_id": "zlm2Z17orpM"
 },
+"lives": 615,
 "name": "龍馬うたよる",
-"subscribers": 1200
+"shorts": 79,
+"subscribers": 1200,
+"videos": 134
 },
 "UCDP68KPWMO40XwXihDmfsgg": {
 "counts_at": "2026-12-07T03:00:54Z",
@@ -77864,6 +77876,7 @@
 },
 "UCFBb1wshQNbl1twBz1UoCew": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "first_seen": "2026-12-26T08:00:57Z",
 "icon": "https://yt3.ggpht.com/f_JBPlcG0fC3myTYJrv0kNOeMgJur9eV6LintalX7tfwNY19HvIQHV__exxdjIM1at8mwNJSRoY=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -77871,6 +77884,7 @@
 "title": "【完全初見#4】今日はアクト3から✨【星輝らき/新人VTuber】",
 "video_id": "cs4-aIXMMy0"
 },
+"lives": 11,
 "name": "星輝らき",
 "subscribers": 90
 },
@@ -86965,7 +86979,7 @@
 },
 "UCHDWgwTyiRZuxPe_zXTE5Ew": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T03:00:40Z",
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "done": [
 "XyBX6EM5xc4",
 "fLzhtP_JwFQ",
@@ -108423,7 +108437,7 @@
 },
 "UCLxn_bTw3V32be1ZYLMSqBQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T03:00:40Z",
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "done": [
 "aKPrqMZH1vw",
 "Yx2VMWaYbE0",
@@ -126283,7 +126297,7 @@
 },
 "UCPr0WFhsv_anxQ1_t2wR55g": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T03:00:40Z",
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "done": [
 "AnZfa7ZFSTc",
 "5ESlWJ3GLG0",
@@ -134610,7 +134624,8 @@
 "videos": 3
 },
 "UCRiAISV9_WJlKUlYTmHn4SQ": {
-"counts_at": null,
+"counts_at": "2026-12-26T08:49:37Z",
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "first_seen": "2026-12-26T08:00:57Z",
 "icon": "https://yt3.ggpht.com/p8vJ0EaLe6qjJ_Lu4exWMcd8h5UeA_oPhhsp41EvZ_fmV6WiA5oTr2KQyWCsvuNmTZoO2RwZWg=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -134618,8 +134633,11 @@
 "title": "#19〖ほの暮しの庭〗サムネは後で変えru/ネタバレあり《#一くぉ/VTube⛄》",
 "video_id": "Nrs7_Z_MsvE"
 },
+"lives": 325,
 "name": "一くぉ / hazime qo",
-"subscribers": 3350
+"shorts": 46,
+"subscribers": 3350,
+"videos": 13
 },
 "UCRjreRF-vWa6hB-1CJ91sUA": {
 "counts_at": "2026-11-20T23:01:13Z",
@@ -150021,7 +150039,7 @@
 },
 "UCVHfDstx0VJQKFugwKpgM-w": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T03:00:40Z",
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "done": [],
 "first_seen": "2026-12-06T08:00:54Z",
 "icon": "https://yt3.ggpht.com/5OvpvjQNInjCgwnQJ5M7SdnlBDrYPqpoVyk8-5G9ifuQvIwzag-08YEl01yoHAtDrDg-tX51zaE=s240-c-k-c0x00ffffff-no-rj",
@@ -187486,7 +187504,7 @@
 },
 "UCcJ9LcWSU-y98b-DoMgAIvw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T03:00:40Z",
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "done": [
 "MOoBU29b96Q",
 "LyXVlHDxmtk",
@@ -197335,7 +197353,7 @@
 },
 "UCePBxQS8kZ0LIVgk9KGgKpg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T03:00:40Z",
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "done": [],
 "first_seen": "2026-12-06T08:00:54Z",
 "icon": "https://yt3.ggpht.com/x4WL1Ek6Q_ohuWG0LxStQSeBGRce4VlNPvX18foEdAY_-hK3TQNOioydQd-CD7DYryimG8SLyQ=s240-c-k-c0x00ffffff-no-rj",
@@ -232601,7 +232619,7 @@
 },
 "UCmGfMeNMFAod8y7g4r6h4bg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T03:00:40Z",
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "done": [
 "G-Njw_7mngE",
 "mO7zGzM5WOI",
@@ -241503,7 +241521,7 @@
 },
 "UCoNL5bNeIi8P2qDWc5O9gbA": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T03:00:40Z",
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "done": [
 "32cdm4_AcQs",
 "XAb-8usxELY",
@@ -241859,7 +241877,7 @@
 },
 "UCoSkLH71pxeUguXbB0oTEMQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T03:00:40Z",
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "done": [
 "DI0uSxLpzTc",
 "PfL2mxBViOI",
@@ -241884,7 +241902,7 @@
 },
 "UCoTIOLEG2SBgRLvphqwadzQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T03:00:40Z",
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "done": [
 "OlHneh5MDoA",
 "yN_1eMTbDHk",
@@ -242263,7 +242281,7 @@
 },
 "UCoY8ocJEnpCeomENUidctyQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T03:00:40Z",
+"counts_attempt_at": "2026-12-26T08:49:37Z",
 "done": [
 "UGZWUKZNEdQ",
 "APYMGpUpGN8",
