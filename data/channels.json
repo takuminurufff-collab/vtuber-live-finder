@@ -11270,6 +11270,7 @@
 },
 "UC19KJqTooptwqm1Wsh1JF4w": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "first_seen": "2026-12-26T19:00:39Z",
 "icon": "https://yt3.ggpht.com/xtqIM33JL1SdfeLtfqiq8rpm4DGaxikE4LLQBhZEWZDe8Wuko9UrBEpS8YQbBn0EsrC2xZWtGA=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -11278,6 +11279,7 @@
 "video_id": "Yl1DM2TiGnI"
 },
 "name": "子雨ケロ",
+"shorts": 20,
 "subscribers": 26
 },
 "UC19Xe1WNRux7h_1wTlLm0Cg": {
@@ -20672,7 +20674,7 @@
 },
 "UC31zPthrPS-DKdV6fnf_soQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T16:00:44Z",
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "done": [],
 "first_seen": "2026-11-17T20:00:51Z",
 "icon": "https://yt3.ggpht.com/UhWW27IoDT0dKvagOTE4-SEKALkKiDMhrYcizNt26IfeKUvwPqai48xPRTOGYZivKsMAlWslKR0=s240-c-k-c0x00ffffff-no-rj",
@@ -26012,7 +26014,8 @@
 "videos": 28
 },
 "UC49t4PoMfqmQFDVxyPkrcLA": {
-"counts_at": null,
+"counts_at": "2026-12-26T20:00:42Z",
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "first_seen": "2026-12-26T19:00:39Z",
 "icon": "https://yt3.ggpht.com/22I798iY4D_vczQOHNV1CqagyFU6m6hslxHqQnaM9DJGOaMUUmlwBFMu1doTnMGWOorEG2SiPg=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -26020,8 +26023,11 @@
 "title": "【歌ってみた】白い恋人達  #shorts  #歌ってみた #新人vtuber #サザンオールスターズ #白い恋人達 #クリスマスソング #個人vtuber",
 "video_id": "YBF7XjTqhUQ"
 },
+"lives": 189,
 "name": "難波健",
-"subscribers": 97
+"shorts": 69,
+"subscribers": 97,
+"videos": 9
 },
 "UC4A1iQo_hI7quJl605WxTJA": {
 "counts_at": "2026-11-15T02:00:46Z",
@@ -28740,6 +28746,11 @@
 "sections_at": "2026-11-16T07:00:49Z",
 "shorts": 23,
 "subscribers": 337
+},
+"UC4kgi5r-nUzoFcvR425_0rQ": {
+"counts_at": null,
+"first_seen": "2026-12-26T20:00:42Z",
+"subscribers": 328
 },
 "UC4l9gz3q65lTBFfFtW5LLeA": {
 "counts_at": null,
@@ -35690,7 +35701,7 @@
 },
 "UC6AG-mUGwSeGs0SsZuTedCg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T16:00:44Z",
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "done": [],
 "first_seen": "2026-11-25T04:00:46Z",
 "icon": "https://yt3.ggpht.com/DY2u4yjj2F-oNgKHU8E54p7FU1vYsw4G2n12Vu8NeBpxFfPdM-TcrmwIVsyUfU9qZ1Pg5EC3jw=s240-c-k-c0x00ffffff-no-rj",
@@ -40232,7 +40243,7 @@
 },
 "UC7--S0zTU-nUcNsnyvVWgAw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T16:00:44Z",
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "done": [],
 "first_seen": "2026-11-25T04:00:46Z",
 "icon": "https://yt3.ggpht.com/JvKTYYi2mp742pRlOxtQYXQG2QkPXqoVvF90wc12_EN-46TlHDow5DDJtxY3QAt8SpJYIf4Inw=s240-c-k-c0x00ffffff-no-rj",
@@ -122594,6 +122605,11 @@
 "subscribers": 1130,
 "videos": 3
 },
+"UCOz_fVpc37kqihEyVCFpUwA": {
+"counts_at": null,
+"first_seen": "2026-12-26T20:00:42Z",
+"subscribers": 13100
+},
 "UCP-JxouBQp_6Z1svfhDM79Q": {
 "counts_at": "2026-11-22T18:00:51Z",
 "counts_attempt_at": "2026-11-22T18:00:51Z",
@@ -123930,6 +123946,7 @@
 },
 "UCPFySiYnzbebXdy2hGRQ09A": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "first_seen": "2026-12-26T19:00:39Z",
 "icon": "https://yt3.ggpht.com/u-ZFKOJ-8j8kD4nGfIUnHPPQ2pL7XbVMNCtv-2zlHQKhX94gv7Fa8Ml-Z5DpV507j-7WhXzVMek=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -123938,6 +123955,7 @@
 "video_id": "PBF_1VpTqos"
 },
 "name": "【VTuber準備中】星守永輝 / Hoshimori Eiki",
+"shorts": 3,
 "subscribers": 28
 },
 "UCPGB0qwFrYkhuqsXUQHjySg": {
@@ -151572,6 +151590,7 @@
 },
 "UCVVo5vXENYkdyfYToJSXb0Q": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "first_seen": "2026-12-26T19:00:39Z",
 "icon": "https://yt3.ggpht.com/dkbuoxGv01ORinR0VK0m1nRUEJ3clUgGZBbLkW9PLDzrBw7MAt_oJVL_-fby_j9UbQzRXJ-LiA=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -151580,6 +151599,7 @@
 "video_id": "YjAO-xTNx2U"
 },
 "name": "羽澄すずめ  /  Hasumi Suzume",
+"shorts": 2,
 "subscribers": 19
 },
 "UCVWG0vnFsof4zexMDzs_r9w": {
@@ -179366,7 +179386,7 @@
 },
 "UCaTFKUALgkLN16y192APi4Q": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T16:00:44Z",
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "done": [],
 "first_seen": "2026-11-17T14:00:58Z",
 "icon": "https://yt3.ggpht.com/7iSrzambedu2SExYSqc_QFXwzhtQjKUp0YCLiLh8PkxZR6mThveDLTemj-DYvq6Xfb6swWAf_g=s240-c-k-c0x00ffffff-no-rj",
@@ -200533,7 +200553,8 @@
 "videos": 3
 },
 "UCeyqDubaPawoPf5fFlc9fCw": {
-"counts_at": null,
+"counts_at": "2026-12-26T20:00:42Z",
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "first_seen": "2026-12-26T19:00:39Z",
 "icon": "https://yt3.ggpht.com/uR87cKE1G2IoSk9aBjitEMIF-sR-C1Wsqhjcv9Q6l02p1E15e_nPmwEbUVQPNnw-onOVQCQf_Q=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -200541,8 +200562,11 @@
 "title": "【お披露目アリ】めちゃつよ魔族の人間界侵攻記念日！【新人VTuber】",
 "video_id": "fasAFeZlv8Y"
 },
+"lives": 4,
 "name": "Raptor‐ラプトール‐",
-"subscribers": 216
+"shorts": 9,
+"subscribers": 216,
+"videos": 31
 },
 "UCez5D_dtExDJzQOAzg1k1RQ": {
 "counts_at": "2026-11-30T21:00:57Z",
@@ -200780,7 +200804,7 @@
 },
 "UCf1LC71sALj8Dg56y1H0FPw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T16:00:44Z",
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "done": [],
 "first_seen": "2026-11-17T11:00:53Z",
 "icon": "https://yt3.ggpht.com/aWMuizFw3Ft7dDpdlE4ittOyIIPANIl1wnAMuvHrDtKzqjZFJGkGedVZLlZ44PilIE6R_R4GGP8=s240-c-k-c0x00ffffff-no-rj",
@@ -202800,7 +202824,7 @@
 },
 "UCfSOvE-_yWXCM8EjgyB9AFw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T16:00:44Z",
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "done": [],
 "first_seen": "2026-11-25T03:01:01Z",
 "icon": "https://yt3.ggpht.com/Saz5F5QofBXMs4K2S4RTihLtgJhPtnGisZHleVpWNymT-QvtyL_XaGIw90KbY639Py3vTre5fA=s240-c-k-c0x00ffffff-no-rj",
@@ -211167,7 +211191,7 @@
 },
 "UChGeJI0CdyydKv3yvYdUa-Q": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T16:00:44Z",
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "done": [],
 "first_seen": "2026-11-17T11:00:53Z",
 "icon": "https://yt3.ggpht.com/EyYd1y-jM-xEmnwgzWNyiyIyI1soy8RMry2raLqZZYkxxNk6UvJrOGpKj_gJxg_8wyl2_cOFWdU=s240-c-k-c0x00ffffff-no-rj",
@@ -217974,7 +217998,7 @@
 },
 "UCihUJE7p-zPunC06GUb0RLQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T16:00:44Z",
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "done": [],
 "first_seen": "2026-11-17T11:00:53Z",
 "icon": "https://yt3.ggpht.com/ytc/AIdro_mz4_BjHmKqiBy0Pgw_jFOS0YZ7XKuSB-qd9fFGfyv68Ls=s240-c-k-c0x00ffffff-no-rj",
@@ -239179,7 +239203,7 @@
 },
 "UCnj1uvRQDDovy2HM0H-GNPg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T16:00:44Z",
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "done": [],
 "first_seen": "2026-11-17T18:00:51Z",
 "icon": "https://yt3.ggpht.com/rt061Y-sCzOGcoISLlzeuwcC3_bz7ZLyucnCrZMaBf_9fqzQaa3dkDNy-Fl2J9MRDcVh8NMqGg=s240-c-k-c0x00ffffff-no-rj",
@@ -243781,7 +243805,7 @@
 },
 "UCokOyUlL6btDA3bWtIk-RvQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T16:00:44Z",
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "done": [],
 "first_seen": "2026-11-17T12:00:52Z",
 "icon": "https://yt3.ggpht.com/Xyw_3THEBTge4WILFBZ8kDZk1A9SiSLJSf6fE7NfxLSO0bgSbytbvR7bOzEOk73K7PzCDAF-HPI=s240-c-k-c0x00ffffff-no-rj",
@@ -254237,7 +254261,7 @@
 },
 "UCr3Mzuxj0W42Wi6ckygVKsg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T16:00:44Z",
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "done": [],
 "first_seen": "2026-11-17T16:00:52Z",
 "icon": "https://yt3.ggpht.com/_94Z8ukzt5HeUcYhzH-hEF9zlRKduwSJ3WdYS38-5yKkZR__iAmESuyjLeC4iC6muMc0xJmbLA=s240-c-k-c0x00ffffff-no-rj",
@@ -261063,7 +261087,8 @@
 "videos": 3
 },
 "UCsUmVRixWEz6ODE_kHiQuuA": {
-"counts_at": null,
+"counts_at": "2026-12-26T20:00:42Z",
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "first_seen": "2026-12-26T19:00:39Z",
 "icon": "https://yt3.ggpht.com/T55cbh6M2_cgLGymIUjw4KemKWuaKY_CSjR7nrfqZGu_FKzdDkXCbgpd_sOdlEhXQgPtZghU=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -261071,8 +261096,11 @@
 "title": "【シチュボ】イルミネーションなんて… #海彩すい #新人vtuber",
 "video_id": "Hsrx4ZDclQo"
 },
+"lives": 25,
 "name": "COVEN PIERRE",
-"subscribers": 118
+"shorts": 52,
+"subscribers": 118,
+"videos": 9
 },
 "UCsVK1mAxSKR7VUIP02M5XqA": {
 "counts_at": "2026-11-18T07:00:49Z",
@@ -264001,7 +264029,7 @@
 },
 "UCt9KTHh6Gj090ebyskThftA": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-19T15:00:41Z",
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "done": [
 "4da0r0fpPAA",
 "WiuRfzg3MUo",
@@ -283203,6 +283231,7 @@
 },
 "UCx4F_GcJTrPkjHwDHtlOVXg": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "first_seen": "2026-12-26T19:00:39Z",
 "icon": "https://yt3.ggpht.com/9GtT5Psha2VJXVG5zcmBMAHPQkk6qK_c8xfat0ELCwFs0wHQD1P_tzZiR4jEtmd9KraDgILM3g=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -283211,7 +283240,9 @@
 "video_id": "0cBswneAh18"
 },
 "name": "チョコボ",
-"subscribers": 9
+"shorts": 10,
+"subscribers": 9,
+"videos": 10
 },
 "UCx4LFqB2v0Ci9F8ZNBcGpnA": {
 "counts_at": "2026-11-18T08:00:51Z",
@@ -291038,6 +291069,7 @@
 },
 "UCysGhikj1JjsnpZl8HEUSmg": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-26T20:00:42Z",
 "first_seen": "2026-12-26T19:00:39Z",
 "icon": "https://yt3.ggpht.com/Ya0KLcEjdMUL-wN5ZaVmNUsoWZbsI7oXFiseqTvZCicCBXiZC9Tff5rJIETJbbXDTVdHU3YuuA=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -291046,6 +291078,7 @@
 "video_id": "UayaGnTyNvA"
 },
 "name": "ののの子様の妹",
+"shorts": 3,
 "subscribers": 4
 },
 "UCysnpXP-vFARPJ-nBBSAImg": {
