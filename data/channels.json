@@ -6079,7 +6079,7 @@
 },
 "UC0Dnv1wT7fpKSDJZa2hM-Sw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-20T13:00:51Z",
+"counts_attempt_at": "2026-12-27T13:41:56Z",
 "done": [
 "dTZ9FKVzVek",
 "lgZKnXCMeoo",
@@ -8598,7 +8598,7 @@
 },
 "UC0cd9Ej9_0AE0khXCvU3vRA": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-20T13:00:51Z",
+"counts_attempt_at": "2026-12-27T13:41:56Z",
 "done": [
 "aoQiCjrK-wc",
 "j2VogLjVX0I",
@@ -12826,7 +12826,7 @@
 },
 "UC1Rz_Dz0Js4bf0G70_DvoWg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-20T13:00:51Z",
+"counts_attempt_at": "2026-12-27T13:41:56Z",
 "done": [
 "NnhWsig1yvU",
 "it3luHOLPK4",
@@ -40191,6 +40191,11 @@
 "subscribers": 2950,
 "videos": 5
 },
+"UC6vfupe1qvNeTwyREZHBG1A": {
+"counts_at": null,
+"first_seen": "2026-12-27T13:41:56Z",
+"subscribers": 7820
+},
 "UC6w7DuCBqImLRtVofiXEkLQ": {
 "counts_at": null,
 "counts_attempt_at": "2026-11-08T20:37:50Z",
@@ -53184,6 +53189,11 @@
 "shorts": 208,
 "subscribers": 3600,
 "videos": 109
+},
+"UC9lxsXEP21vE0px26MIFGzQ": {
+"counts_at": null,
+"first_seen": "2026-12-27T13:41:56Z",
+"subscribers": 1640
 },
 "UC9m0CRNbnhAx1Fr2tEDCAtA": {
 "counts_at": "2026-12-06T01:47:44Z",
@@ -77291,6 +77301,11 @@
 "subscribers": 337,
 "videos": 5
 },
+"UCEvpXsEem-uJFtquyIxhffg": {
+"counts_at": null,
+"first_seen": "2026-12-27T13:41:56Z",
+"subscribers": 53900
+},
 "UCEw4b4AGNDZbzglVzGKw6ZA": {
 "counts_at": null,
 "counts_attempt_at": "2026-12-24T02:01:03Z",
@@ -92132,6 +92147,7 @@
 },
 "UCIHDSJh4oSXB70wO_zZICSw": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-27T13:41:56Z",
 "first_seen": "2026-12-27T13:00:38Z",
 "icon": "https://yt3.ggpht.com/lDFHox-huI44P5gRw7hyT8OB9gUSuhRLiLHmsaP6j3B9xIR0dbXu9RWWNl04gcc2ZiK1UsqZeg=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -92139,7 +92155,9 @@
 "title": "#イラストメイキング #新人vtuber #手作り工作 #ハンドメイド #アクセサリー福袋",
 "video_id": "DFI95QdxRtA"
 },
+"lives": 67,
 "name": "HanakoDIY",
+"shorts": 170,
 "subscribers": 728
 },
 "UCIHVy1w4a0UhJPjRbrPFMDw": {
@@ -110705,6 +110723,11 @@
 "shorts": 76,
 "subscribers": 1030,
 "videos": 11
+},
+"UCMH860aNxNFlKxcQEM2YW-w": {
+"counts_at": null,
+"first_seen": "2026-12-27T13:41:56Z",
+"subscribers": 1650
 },
 "UCMHP0ofodkUvvTynGlEYwBQ": {
 "counts_at": null,
@@ -150829,6 +150852,11 @@
 "subscribers": 1010,
 "videos": 5
 },
+"UCVAexL7pYx8TJhH5WDi-aHQ": {
+"counts_at": null,
+"first_seen": "2026-12-27T13:41:56Z",
+"subscribers": 5180
+},
 "UCVApR0wfTBZtvMkKe8oUSXA": {
 "counts_at": null,
 "counts_attempt_at": "2026-11-12T14:00:48Z",
@@ -156784,6 +156812,11 @@
 "shorts": 769,
 "subscribers": 4760,
 "videos": 172
+},
+"UCWQGiZK_rAMpnl4awiUrqqg": {
+"counts_at": null,
+"first_seen": "2026-12-27T13:41:56Z",
+"subscribers": 145000
 },
 "UCWQa3tpD_swhocjOqhtJW6w": {
 "counts_at": null,
@@ -179349,6 +179382,11 @@
 "subscribers": 82,
 "via": "snowball",
 "videos": 2
+},
+"UCaCzlHGIXUv1KvAsJ6Sizxw": {
+"counts_at": null,
+"first_seen": "2026-12-27T13:41:56Z",
+"subscribers": 550
 },
 "UCaDO3fGfvXCP8m85ttSlYww": {
 "counts_at": null,
@@ -242047,6 +242085,11 @@
 "shorts": 5,
 "subscribers": 1920,
 "videos": 5
+},
+"UCo7Ty0qAD9RvDfWBevbxpIQ": {
+"counts_at": null,
+"first_seen": "2026-12-27T13:41:56Z",
+"subscribers": 85
 },
 "UCo7tNmBOhOu3TVNxZWPAwmg": {
 "counts_at": "2026-11-17T11:00:53Z",
