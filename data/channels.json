@@ -14950,6 +14950,11 @@
 "subscribers": 4940,
 "videos": 15
 },
+"UC1wtZ9taOIfjB3GjMl0Qf8g": {
+"counts_at": null,
+"first_seen": "2026-12-28T11:00:42Z",
+"subscribers": 344
+},
 "UC1x32t3DcwnG6q6TJyAZVww": {
 "counts_at": null,
 "counts_attempt_at": "2026-11-09T00:38:48Z",
@@ -27385,6 +27390,11 @@
 "shorts": 2,
 "subscribers": 4
 },
+"UC4So7L6spv36g1Pyk3kx2VQ": {
+"counts_at": null,
+"first_seen": "2026-12-28T11:00:42Z",
+"subscribers": 2830
+},
 "UC4TbMZUg3PnxtR1AuCQK8hQ": {
 "counts_at": "2026-11-26T16:01:08Z",
 "counts_attempt_at": "2026-11-26T16:01:08Z",
@@ -27653,6 +27663,7 @@
 },
 "UC4WDGef65atnK7z94j0WDuw": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "first_seen": "2026-12-28T10:00:42Z",
 "icon": "https://yt3.ggpht.com/OpHDLr0OQbDkmtMq9ZRJZkFSrSRz1ZUwAgSFRiLIMlEpbABdNiQLzXASa8U32D-l1R_PzL2U=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -27661,7 +27672,9 @@
 "video_id": "RcceJoVEWpw"
 },
 "name": "はにぃべる /  Honeybell",
-"subscribers": 112
+"shorts": 7,
+"subscribers": 112,
+"videos": 5
 },
 "UC4Wj6QV2WMN7w7EFzbOBvTg": {
 "counts_at": null,
@@ -36464,7 +36477,8 @@
 "videos": 29
 },
 "UC6GFpgQUA6647aZ5RKUYYdw": {
-"counts_at": null,
+"counts_at": "2026-12-28T11:00:42Z",
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "first_seen": "2026-12-28T10:00:42Z",
 "icon": "https://yt3.ggpht.com/ZgkrBpofEX5Ga7c0GEKwq_o5L4LA0BdU0H2Gtbrup8m-xWB9rb1_j_rfXtCoX_TaDiKiHhrD=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -36472,8 +36486,11 @@
 "title": "【雑談】一か月ぶり！？の雑談【何森いずみ】#新人vtuber #個人vtuber",
 "video_id": "UkjcvVzUZlw"
 },
+"lives": 454,
 "name": "何森いずみ - Izumori Izumi -",
-"subscribers": 1970
+"shorts": 146,
+"subscribers": 1970,
+"videos": 8
 },
 "UC6GWLfn6oUf3UvCOJWroxpQ": {
 "counts_at": null,
@@ -39522,6 +39539,7 @@
 },
 "UC6n1Qd20C4r1_RZFEXS2UDA": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "first_seen": "2026-12-28T10:00:42Z",
 "icon": "https://yt3.ggpht.com/VNyAneTkkq-1rn_bxhxdEOgW31eqjC-ce7iLSg0g4BtxoqL8mjIHxRzzr0ZsmdfAEH1nxKNBlw=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -39530,7 +39548,9 @@
 "video_id": "aO27b6_GkNI"
 },
 "name": "狐桔蓉蓉",
-"subscribers": 49
+"shorts": 21,
+"subscribers": 49,
+"videos": 6
 },
 "UC6nOCWATXjNXVM1s63799LQ": {
 "counts_at": null,
@@ -46025,6 +46045,11 @@
 "shorts": 25,
 "subscribers": 292,
 "videos": 2
+},
+"UC8EEcXnK-81w3Ke9xapalNA": {
+"counts_at": null,
+"first_seen": "2026-12-28T11:00:42Z",
+"subscribers": 11
 },
 "UC8EGY94coMKP4sOeAET0KcA": {
 "counts_at": null,
@@ -61797,7 +61822,7 @@
 },
 "UCBh1pEx9NZmz-aUCQmUNyGg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-21T14:00:43Z",
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "done": [
 "QVPGz8YwOrc",
 "looPtCA1h1w",
@@ -62295,7 +62320,7 @@
 },
 "UCBo7yOA5vyEpKvLOJ4Ifsrw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-21T14:00:43Z",
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "done": [
 "ps9nEVNAkg0",
 "lzJb7OJWrxU",
@@ -62688,7 +62713,7 @@
 },
 "UCBroSxsBtYWhdnxOCQyYt9g": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-21T14:00:43Z",
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "done": [
 "nFWbtcrjgqU",
 "4kLXzlUTbpg",
@@ -63315,7 +63340,7 @@
 },
 "UCC-vmhA0Emdvih73gXnOCdA": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-21T14:00:43Z",
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "done": [
 "Kiv-ypZsWSQ",
 "2zy2jSDbTWI",
@@ -65986,7 +66011,7 @@
 },
 "UCCTRJwBeOr20GMjSUrr64BQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-21T14:00:43Z",
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "done": [],
 "first_seen": "2026-12-08T09:00:52Z",
 "icon": "https://yt3.ggpht.com/G0Mcatc_YxX_SWPuzjYEWZ51GR030tyW_gXpOGq4_BAqcySlAozXzFuxQcyMmPzYG6PJhDhWX9U=s240-c-k-c0x00ffffff-no-rj",
@@ -68916,6 +68941,11 @@
 "shorts": 82,
 "subscribers": 518,
 "videos": 44
+},
+"UCD5W21JqNMv_tV9nfjvF9sw": {
+"counts_at": null,
+"first_seen": "2026-12-28T11:00:42Z",
+"subscribers": 482000
 },
 "UCD5d24FZPCC6_oHDWnybnYA": {
 "counts_at": null,
@@ -79283,7 +79313,7 @@
 },
 "UCFERTzT8UqBpvrDFSOTOKrw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-21T14:00:43Z",
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "done": [],
 "first_seen": "2026-12-02T07:00:53Z",
 "icon": "https://yt3.ggpht.com/h-HjN4nF31dQHBxUXdInBwrlZY32wTdpu5Miu5t4dpsNHc5jZ9N-qfwjnPkOaRPmCOpJ4kBzvw=s240-c-k-c0x00ffffff-no-rj",
@@ -79685,6 +79715,11 @@
 "shorts": 41,
 "subscribers": 79,
 "videos": 1
+},
+"UCFJsrJtNx2MDYsxZmDLlrrg": {
+"counts_at": null,
+"first_seen": "2026-12-28T11:00:42Z",
+"subscribers": 10100
 },
 "UCFKIqIRChsqJ1HffEmBfnvA": {
 "counts_at": null,
@@ -122451,7 +122486,8 @@
 "videos": 2
 },
 "UCOeMlhHU4XweZ3AaquAV4Lg": {
-"counts_at": null,
+"counts_at": "2026-12-28T11:00:42Z",
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "first_seen": "2026-12-28T10:00:42Z",
 "icon": "https://yt3.ggpht.com/uGTwmUZ0o-aXOT3WyElfOmlF5nL77NJhFBUhLurobzzHAX2wHNrE6DR87wqkh1RvYeM3DsURags=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -122459,8 +122495,11 @@
 "title": "またひとつ年を取ってしまったVTuber",
 "video_id": "69EjemEZUCE"
 },
+"lives": 110,
 "name": "Uni Channel / 紫宵ユニ",
-"subscribers": 263
+"shorts": 4,
+"subscribers": 263,
+"videos": 1
 },
 "UCOeVVYz5biVpwVAVa4lg4aw": {
 "counts_at": null,
@@ -130055,7 +130094,7 @@
 },
 "UCQGzRAx9s7ZBPE9BkOhhoYA": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-21T14:00:43Z",
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "done": [],
 "first_seen": "2026-12-02T07:00:53Z",
 "icon": "https://yt3.ggpht.com/UUCOAXnAcrmOd8QiXX07e7Tt4yHlmbGektqaLAec-ULDZb05XDB8IShzx1IiyrXSMnC9rNWZvw=s240-c-k-c0x00ffffff-no-rj",
@@ -151805,7 +151844,7 @@
 },
 "UCVBV_ctIVW1ID6P19odsm5w": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-21T14:00:43Z",
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "done": [
 "czC0v9I8DV4",
 "WOmQugWxlAM",
@@ -151969,7 +152008,7 @@
 },
 "UCVEKE7-hlblz2_zgQcdyE6g": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-21T14:00:43Z",
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "done": [
 "LjtIkwVpt34",
 "5jIlwAMNsT0",
@@ -154630,7 +154669,7 @@
 },
 "UCVpDqIAOIpPqvp_evWm93eQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-21T14:00:43Z",
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "done": [],
 "first_seen": "2026-12-02T07:00:53Z",
 "icon": "https://yt3.ggpht.com/QByXhSTtow7oaa9mJ-4HIu0W2arp99ub3ukWz8AYB9et1N7qEGBdjhuM66eM2JgCZjfXEW1d=s240-c-k-c0x00ffffff-no-rj",
@@ -174427,6 +174466,11 @@
 "subscribers": 8290,
 "videos": 20
 },
+"UC_0vLXDfuSHaNmJlW2jd8hA": {
+"counts_at": null,
+"first_seen": "2026-12-28T11:00:42Z",
+"subscribers": 19800
+},
 "UC_18W7QqI32dGt1SPtwqyxg": {
 "counts_at": null,
 "counts_attempt_at": "2026-12-24T10:00:42Z",
@@ -180392,7 +180436,7 @@
 },
 "UCaDm9fY9qdGLFOs-HTMvSGQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-21T14:00:43Z",
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "done": [],
 "first_seen": "2026-12-02T06:01:00Z",
 "icon": "https://yt3.ggpht.com/xjnTrxQTcW0fe12yRyHRCbzJgdrYLIZxMa9qkGQvhvmZOdUwaMpFtfZC2ejdXDPJjDkQ-DHF=s240-c-k-c0x00ffffff-no-rj",
@@ -193354,7 +193398,7 @@
 },
 "UCd-vd-C2ycsNj57Th_DsxqQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-21T14:00:43Z",
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "done": [
 "qHyMgMCeX2Q",
 "3nVvlmRF06U",
@@ -194021,7 +194065,7 @@
 },
 "UCd9JRZqZgXtXJI1Ke_Itk7A": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-21T14:00:43Z",
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "done": [
 "kyte8XPV4kM",
 "P5of8RTFIwA",
@@ -209157,7 +209201,7 @@
 },
 "UCgPrSPbyFr2HcASkLidzh8g": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-21T14:00:43Z",
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "done": [],
 "first_seen": "2026-12-02T07:00:53Z",
 "icon": "https://yt3.ggpht.com/xkPX8_ymUmjKBEWiYwtncOkWyg1DW47eRYxtq1OD00di7wAFmW4mM0b6pzCGQUZNXmWEHwHW8A=s240-c-k-c0x00ffffff-no-rj",
@@ -227588,6 +227632,11 @@
 "shorts": 78,
 "subscribers": 479,
 "videos": 25
+},
+"UCkQd5LSdinlvXtWTJZkGKpw": {
+"counts_at": null,
+"first_seen": "2026-12-28T11:00:42Z",
+"subscribers": 342
 },
 "UCkRg69UZc5d84LAIY4O8w2Q": {
 "counts_at": null,
@@ -254040,6 +254089,11 @@
 "subscribers": 307,
 "videos": 1
 },
+"UCqRu_hSuoVvF0nosul7Bm2Q": {
+"counts_at": null,
+"first_seen": "2026-12-28T11:00:42Z",
+"subscribers": 1180
+},
 "UCqS9kv-SSeSJzObiW0qJJ8Q": {
 "counts_at": null,
 "counts_attempt_at": "2026-11-12T18:00:52Z",
@@ -254420,7 +254474,7 @@
 },
 "UCqX1twHJ_IsabgKVIPp36kQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-21T14:00:43Z",
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "done": [],
 "first_seen": "2026-12-02T07:00:53Z",
 "icon": "https://yt3.ggpht.com/rI7cCwqotcQLs_wLxoNucvZbXqfxULYQ2zxNtM_PAUrWeRY_GvG4-qa1oz9qJgoXsgNrxuyq=s240-c-k-c0x00ffffff-no-rj",
@@ -285354,6 +285408,7 @@
 },
 "UCwukoU9vGGQF-WBiTDbwsXw": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-28T11:00:42Z",
 "first_seen": "2026-12-28T10:00:42Z",
 "icon": "https://yt3.ggpht.com/9PReBpv8hS8c4nWqXAOCfsGs9sjyTHWFPewHkSDpaLrHULD25oe1INryA1JJi4DBpRlAc1g1Av8=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -285362,7 +285417,9 @@
 "video_id": "aaXAqQpDO-I"
 },
 "name": "Kiwineko ♪",
-"subscribers": 916
+"shorts": 51,
+"subscribers": 916,
+"videos": 19
 },
 "UCwvOBQgmWOoMR6pF4yKfMmg": {
 "counts_at": null,
@@ -290513,6 +290570,11 @@
 "name": "千燈たいちゃ",
 "shorts": 2,
 "subscribers": 40
+},
+"UCxz0GqJQeDlN5pfpP1ipylA": {
+"counts_at": null,
+"first_seen": "2026-12-28T11:00:42Z",
+"subscribers": 671
 },
 "UCy-Y90SQl1eBj_eN48rCXZw": {
 "counts_at": "2026-12-06T17:00:46Z",
