@@ -8070,7 +8070,7 @@
 },
 "UC0Xm4E2COxpWqU2bNfXUaJQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-22T16:00:43Z",
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "done": [
 "W68scqf-IE0",
 "ACZlCrTqwbY",
@@ -23666,6 +23666,11 @@
 "shorts": 1,
 "subscribers": 56
 },
+"UC3c4VjkwvTC9dxK4WWpkX3g": {
+"counts_at": null,
+"first_seen": "2026-12-29T16:00:42Z",
+"subscribers": 80
+},
 "UC3cAtBDebivbwUqXRjd3p2A": {
 "counts_at": null,
 "counts_attempt_at": "2026-11-10T12:00:51Z",
@@ -27903,7 +27908,7 @@
 },
 "UC4WvPs9nuKbsrXM2fFN3cJw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-22T16:00:43Z",
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "done": [],
 "first_seen": "2026-11-20T23:01:13Z",
 "icon": "https://yt3.ggpht.com/DDXpyI9sX8ousZhYFptwW7f6x0ZRKwjkERIIJbcLgpbOgSFGBEjUdlD34WamqWE-7RwacsB1SA=s240-c-k-c0x00ffffff-no-rj",
@@ -30851,7 +30856,7 @@
 },
 "UC55eE-nnrW08jV6JpIaXeOA": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-22T16:00:43Z",
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "done": [
 "CA1X-ptpT8o",
 "5HfQxQnBxrc",
@@ -32708,8 +32713,8 @@
 "videos": 14
 },
 "UC5S3D2w6kvL8TOQmxFxorFA": {
-"counts_at": null,
-"counts_attempt_at": "2026-12-22T16:00:43Z",
+"counts_at": "2026-12-29T16:00:42Z",
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "done": [
 "gUAwCoQsf1c",
 "nTfyo1nEbB8"
@@ -32723,6 +32728,7 @@
 "title": "【クリスマス姉妹コラボ】聖夜のわちゃわちゃティア表会議！【RMILM】",
 "video_id": "DeL_HhtwgoQ"
 },
+"lives": 1,
 "name": "りみるむ-RMILM",
 "shorts": 1,
 "subscribers": 88,
@@ -43467,7 +43473,7 @@
 },
 "UC7ZBdNy0QqSWQhiYbn6PV9A": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-22T16:00:43Z",
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "done": [],
 "first_seen": "2026-11-27T15:00:58Z",
 "icon": "https://yt3.ggpht.com/Z_nR62jYjC2QPMWXpi90oc6ESJBxbSIP46u-9sq8nVLK0UVBbGB6yXNgJ734XhyEYaqp2q9vMQ=s240-c-k-c0x00ffffff-no-rj",
@@ -50458,7 +50464,7 @@
 },
 "UC94Rqicn3SvcLBTtm0p-_vg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-22T16:00:43Z",
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "done": [
 "IxEeE8KsMTo",
 "_1y7khfF0Pg",
@@ -53145,7 +53151,7 @@
 },
 "UC9batx4SHHjJpxJ6TFSbfBQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-22T16:00:43Z",
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "done": [],
 "first_seen": "2026-12-09T10:00:54Z",
 "icon": "https://yt3.ggpht.com/-KHPj3iIvpIC4WmUYHlEjpYxktNWVUHYlW8PfAnf8fFn25JYr-FQK6wJKz_JBJM-R8sPHHzC=s240-c-k-c0x00ffffff-no-rj",
@@ -55631,9 +55637,13 @@
 "subscribers": 29
 },
 "UCA7EXxNv3kLk3fQ4CF_qCOA": {
-"counts_at": null,
+"counts_at": "2026-12-29T16:00:42Z",
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "first_seen": "2026-12-29T15:00:42Z",
-"subscribers": 7590
+"lives": 438,
+"shorts": 12,
+"subscribers": 7590,
+"videos": 5
 },
 "UCA7IL1jdlySqQx5rdYX9lfQ": {
 "counts_at": null,
@@ -73575,9 +73585,13 @@
 "videos": 1
 },
 "UCDuLIuQdlhscrrz4Iz5EHDQ": {
-"counts_at": null,
+"counts_at": "2026-12-29T16:00:42Z",
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "first_seen": "2026-12-29T15:00:42Z",
-"subscribers": 1740
+"lives": 169,
+"shorts": 206,
+"subscribers": 1740,
+"videos": 23
 },
 "UCDudcaQBtsolQPD3KyMFLfQ": {
 "counts_at": "2026-11-18T08:00:51Z",
@@ -82777,9 +82791,13 @@
 "videos": 25
 },
 "UCFyf5YLwZLtEqa_Rp3w1axA": {
-"counts_at": null,
+"counts_at": "2026-12-29T16:00:42Z",
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "first_seen": "2026-12-29T15:00:42Z",
-"subscribers": 1450
+"lives": 525,
+"shorts": 97,
+"subscribers": 1450,
+"videos": 46
 },
 "UCFz96c6bDIK9HhuD57_4akA": {
 "counts_at": null,
@@ -83094,9 +83112,13 @@
 "videos": 1
 },
 "UCG1Wm6Vjz-KSpQtXp9vszxA": {
-"counts_at": null,
+"counts_at": "2026-12-29T16:00:42Z",
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "first_seen": "2026-12-29T15:00:42Z",
-"subscribers": 1960
+"lives": 318,
+"shorts": 90,
+"subscribers": 1960,
+"videos": 10
 },
 "UCG1nCX9EIUZTLdkjAVuY_kQ": {
 "counts_at": "2026-12-18T18:00:51Z",
@@ -114114,6 +114136,11 @@
 "via": "snowball",
 "videos": 2
 },
+"UCMmlFWspCmEruLD1UFUEQ0w": {
+"counts_at": null,
+"first_seen": "2026-12-29T16:00:42Z",
+"subscribers": 98
+},
 "UCMmo4YQQgY6CRlexfWsGiRg": {
 "counts_at": "2026-11-26T14:00:55Z",
 "counts_attempt_at": "2026-11-26T14:00:55Z",
@@ -131171,9 +131198,13 @@
 "videos": 39
 },
 "UCQL_RaA0s6w7f_wnhAAEizg": {
-"counts_at": null,
+"counts_at": "2026-12-29T16:00:42Z",
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "first_seen": "2026-12-29T15:00:42Z",
-"subscribers": 2380
+"lives": 694,
+"shorts": 144,
+"subscribers": 2380,
+"videos": 60
 },
 "UCQLjGqaZiughApf6aAwtchw": {
 "counts_at": null,
@@ -158547,6 +158578,11 @@
 "subscribers": 110,
 "videos": 1
 },
+"UCWPelq6ckWz6CVjvJhgLy-w": {
+"counts_at": null,
+"first_seen": "2026-12-29T16:00:42Z",
+"subscribers": 3
+},
 "UCWPmFkt3yrj8Bgv7ViA9Q2w": {
 "counts_at": "2026-12-17T17:00:40Z",
 "counts_attempt_at": "2026-12-17T17:00:40Z",
@@ -167976,9 +168012,13 @@
 "videos": 20
 },
 "UCYSazbVHxl_5Zn-HkLxJ4rA": {
-"counts_at": null,
+"counts_at": "2026-12-29T16:00:42Z",
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "first_seen": "2026-12-29T15:00:42Z",
-"subscribers": 3130
+"lives": 977,
+"shorts": 117,
+"subscribers": 3130,
+"videos": 16
 },
 "UCYSjhNnC4gTN1e8k9xymRCQ": {
 "counts_at": "2026-11-19T09:00:51Z",
@@ -219763,9 +219803,13 @@
 "videos": 7
 },
 "UCiLFvfLfq5MpS-x2vCy2Amg": {
-"counts_at": null,
+"counts_at": "2026-12-29T16:00:42Z",
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "first_seen": "2026-12-29T15:00:42Z",
-"subscribers": 23900
+"lives": 210,
+"shorts": 4,
+"subscribers": 23900,
+"videos": 49
 },
 "UCiLhMk-gmE2zgF7KGVyqvFw": {
 "counts_at": "2026-11-15T22:59:36Z",
@@ -220628,7 +220672,9 @@
 },
 "UCiYbIyAZoE-oQH54gZ7YoFA": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "first_seen": "2026-12-29T15:00:42Z",
+"lives": 7,
 "subscribers": 126
 },
 "UCiYmrUY_048YmG1yQzTBwtQ": {
@@ -246443,7 +246489,7 @@
 },
 "UCoUUu5op94YEkb6iyiMcpbQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-22T15:00:44Z",
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "done": [],
 "first_seen": "2026-12-03T02:00:53Z",
 "icon": "https://yt3.ggpht.com/lYaSl8QeSZR0G5Hf9BrRUsGHbtCcPlDul4HEp-SB-_xCq75wUF6WyU0Xm8OoAzGZXgfF9c_ykAU=s240-c-k-c0x00ffffff-no-rj",
@@ -246453,6 +246499,7 @@
 "title": "柚木ぬくみ / Yuzuki Nukumi のライブ配信",
 "video_id": "UcSaKb9iFwA"
 },
+"lives": 1,
 "name": "柚木ぬくみ / Yuzuki Nukumi",
 "shorts": 3,
 "subscribers": 116
@@ -268732,7 +268779,7 @@
 },
 "UCtFhOq6-h7RN6iXYf06hKUQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-22T15:00:44Z",
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "done": [],
 "first_seen": "2026-11-20T17:00:54Z",
 "icon": "https://yt3.ggpht.com/4QfNODPkjn_g8zYWYdrmwxjhc5QvTBefQkgVW-heaOefgVu4l5pfIG9N_a_8tRRrKkeWiebkDw=s240-c-k-c0x00ffffff-no-rj",
@@ -284721,7 +284768,7 @@
 },
 "UCwQ4vAWY6_3bNPHzszThhmQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-22T15:00:44Z",
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "done": [],
 "first_seen": "2026-12-15T12:00:38Z",
 "icon": "https://yt3.ggpht.com/FbejGricyE5leyse_T80r0b6L0Ucw1nsZwjKogPmoeOg8G-k_SIWPZ4gP9fwRPLig18oJJtX=s240-c-k-c0x00ffffff-no-rj",
@@ -294826,7 +294873,7 @@
 },
 "UCyglmxUT25vRg_-N7YFcltA": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-22T15:00:44Z",
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "done": [],
 "first_seen": "2026-12-15T12:00:38Z",
 "icon": "https://yt3.ggpht.com/yAknST3MmHxIYiNxEtLtdTEk46GKRwjkC71d3bbMdeuhBaDhJEKjAchIt7jlYNZjC9L6o2Enmw=s240-c-k-c0x00ffffff-no-rj",
@@ -298490,7 +298537,7 @@
 },
 "UCzPjkQdYLyo1TIvWByOhy3w": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-22T15:00:44Z",
+"counts_attempt_at": "2026-12-29T16:00:42Z",
 "done": [],
 "first_seen": "2026-12-15T12:00:38Z",
 "icon": "https://yt3.ggpht.com/z-dUp3wjwrPflkHogjW2NPU16mKCE7y_K5kxpiGjDvyw26eiWRjUJwE-B1opLE80Cp9CVbYc=s240-c-k-c0x00ffffff-no-rj",
