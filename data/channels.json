@@ -13373,9 +13373,13 @@
 "videos": 6
 },
 "UC1b2WCeEc08FG5Jh8Cfhm7g": {
-"counts_at": null,
+"counts_at": "2026-12-29T13:45:06Z",
+"counts_attempt_at": "2026-12-29T13:45:06Z",
 "first_seen": "2026-12-29T13:00:49Z",
-"subscribers": 407
+"lives": 159,
+"shorts": 50,
+"subscribers": 407,
+"videos": 36
 },
 "UC1bcjQZ4CtTBkLPArC0_rAg": {
 "counts_at": null,
@@ -39682,9 +39686,13 @@
 "videos": 61
 },
 "UC6lq7B_qeMTDQlPnxVOu3Xg": {
-"counts_at": null,
+"counts_at": "2026-12-29T13:45:06Z",
+"counts_attempt_at": "2026-12-29T13:45:06Z",
 "first_seen": "2026-12-29T13:00:49Z",
-"subscribers": 1790
+"lives": 74,
+"shorts": 1,
+"subscribers": 1790,
+"videos": 46
 },
 "UC6mOJt9EZCxuqe5RuLT-btw": {
 "counts_at": null,
@@ -76801,6 +76809,11 @@
 "shorts": 20,
 "subscribers": 1760
 },
+"UCEXp_XHTM-nduB8S-jKlezw": {
+"counts_at": null,
+"first_seen": "2026-12-29T13:45:06Z",
+"subscribers": 252
+},
 "UCEY6KWAvUiWmjvRZzfArvTw": {
 "counts_at": null,
 "counts_attempt_at": "2026-12-25T04:00:40Z",
@@ -104744,12 +104757,16 @@
 "videos": 17
 },
 "UCKqRDf_aLT9kQkuLWkC0HWw": {
-"counts_at": null,
+"counts_at": "2026-12-29T13:45:06Z",
+"counts_attempt_at": "2026-12-29T13:45:06Z",
 "first_seen": "2026-12-29T13:00:49Z",
 "icon": "https://yt3.ggpht.com/5IobkbemhLn6ujcSNpMTlm40q7DeL7BJ7ybX_S9SdZFkYuEvYXM94SKpxDHg1HrZPk9c4_4lHg=s240-c-k-c0x00ffffff-no-rj",
+"lives": 158,
 "name": "白熊汰べる Beru Ch.",
+"shorts": 153,
 "subscribers": 11500,
-"via": "rechecked"
+"via": "rechecked",
+"videos": 9
 },
 "UCKrMIQOH58p4y1bQZfstZDg": {
 "counts_at": null,
@@ -113406,7 +113423,7 @@
 },
 "UCMdMsiqIJIoxkVlqPb8JYdw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-22T14:00:42Z",
+"counts_attempt_at": "2026-12-29T13:45:06Z",
 "done": [
 "h_7qem9Mn3k",
 "7wZdoHKRhMk",
@@ -113575,7 +113592,7 @@
 },
 "UCMfFjX8uOe38n7VFNOPh6Ag": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-22T14:00:42Z",
+"counts_attempt_at": "2026-12-29T13:45:06Z",
 "done": [
 "xAxaosDcXwA",
 "jGU7i1fp8zk",
@@ -113616,8 +113633,8 @@
 "videos": 96
 },
 "UCMfV4hckkh2-2sMlIhjpeCg": {
-"counts_at": null,
-"counts_attempt_at": "2026-12-22T14:00:42Z",
+"counts_at": "2026-12-29T13:45:06Z",
+"counts_attempt_at": "2026-12-29T13:45:06Z",
 "done": [],
 "first_seen": "2026-11-11T22:50:52Z",
 "icon": "https://yt3.ggpht.com/SEcsucWF4IWHX3pmlNAXIYh-e2xnOLB9O6aydosCtHCXtB3Tr_w_huh1u5n9f793fT1o_rMlzu8=s240-c-k-c0x00ffffff-no-rj",
@@ -113630,7 +113647,8 @@
 "lives": 2,
 "name": "狐波 楓 【IQ2の天才】",
 "shorts": 4,
-"subscribers": 368
+"subscribers": 368,
+"videos": 1
 },
 "UCMgLZCbs5CuihXLTaLWY22g": {
 "counts_at": null,
@@ -113963,7 +113981,7 @@
 },
 "UCMkutvt8H2orb815kQrYyAw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-22T14:00:42Z",
+"counts_attempt_at": "2026-12-29T13:45:06Z",
 "done": [],
 "first_seen": "2026-12-22T13:00:44Z",
 "icon": "https://yt3.ggpht.com/DY5qXONdQv_DQDYmYC2f3eIDFCoR5XKXnu8K3ekcnILCls6sFf6X7_fDEXz8l5FHtn5GKHu3=s240-c-k-c0x00ffffff-no-rj",
@@ -113975,7 +113993,8 @@
 },
 "lives": 1,
 "name": "愛守ノア / Mamori Noah",
-"subscribers": 24
+"subscribers": 24,
+"videos": 1
 },
 "UCMlRZ21Q8ZG9YoeWyzbXzzw": {
 "counts_at": null,
@@ -154729,6 +154748,11 @@
 "shorts": 81,
 "subscribers": 921,
 "videos": 57
+},
+"UCVdDXdjunRp9f7seIpF1hDQ": {
+"counts_at": null,
+"first_seen": "2026-12-29T13:45:06Z",
+"subscribers": 98
 },
 "UCVdJrJlSjTP-e5NhYuTSZvw": {
 "counts_at": null,
@@ -196935,9 +196959,13 @@
 "videos": 4
 },
 "UCdb_HJOs1omZFwGKE4i3Zng": {
-"counts_at": null,
+"counts_at": "2026-12-29T13:45:06Z",
+"counts_attempt_at": "2026-12-29T13:45:06Z",
 "first_seen": "2026-12-29T13:00:49Z",
-"subscribers": 6440
+"lives": 373,
+"shorts": 425,
+"subscribers": 6440,
+"videos": 106
 },
 "UCdbcWvYSZegbYBazVYsQr6w": {
 "counts_at": null,
@@ -208356,9 +208384,13 @@
 "via": "snowball"
 },
 "UCg2hBrQyMr3GrehWAS42MYQ": {
-"counts_at": null,
+"counts_at": "2026-12-29T13:45:06Z",
+"counts_attempt_at": "2026-12-29T13:45:06Z",
 "first_seen": "2026-12-29T13:00:49Z",
-"subscribers": 2170
+"lives": 287,
+"shorts": 54,
+"subscribers": 2170,
+"videos": 19
 },
 "UCg2xIneOeMChIqcfg-cY6EQ": {
 "counts_at": "2026-11-15T19:00:50Z",
@@ -273371,6 +273403,11 @@
 "subscribers": 5090,
 "videos": 60
 },
+"UCu9QBKFyG42AvsvtXZTkCfA": {
+"counts_at": null,
+"first_seen": "2026-12-29T13:45:06Z",
+"subscribers": 1970
+},
 "UCu9kjixYL8o0C-Wlr5iKXzA": {
 "counts_at": null,
 "counts_attempt_at": "2026-12-26T22:00:39Z",
@@ -288041,9 +288078,13 @@
 "videos": 17
 },
 "UCx8ziSxKXiELR2M3dWKCcew": {
-"counts_at": null,
+"counts_at": "2026-12-29T13:45:06Z",
+"counts_attempt_at": "2026-12-29T13:45:06Z",
 "first_seen": "2026-12-29T13:00:49Z",
-"subscribers": 1340
+"lives": 73,
+"shorts": 28,
+"subscribers": 1340,
+"videos": 56
 },
 "UCxAHoRIoH7eBcwzLKLiXXuw": {
 "counts_at": "2026-11-18T08:00:51Z",
