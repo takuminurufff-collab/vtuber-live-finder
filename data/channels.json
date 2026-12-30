@@ -3613,7 +3613,7 @@
 },
 "UC-j0BNTlTHK5zKQReYWY5EQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T14:00:47Z",
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "done": [],
 "first_seen": "2026-12-04T01:01:22Z",
 "icon": "https://yt3.ggpht.com/cv9Glf7AO_gKioKD57ETdd_k2VQF5lIU2V6T3iOpizB4DHlqoqHL6p2_yWm-XnCq2PpZejmYfw=s240-c-k-c0x00ffffff-no-rj",
@@ -17828,7 +17828,7 @@
 },
 "UC2Xc2T60draU9-JCpMfC3MQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T14:00:47Z",
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "done": [
 "N5FpoXKUD9g",
 "XYJvNDuH168",
@@ -53261,7 +53261,7 @@
 },
 "UC9a9_mVMbCU6uxPw4BpEcJg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T14:00:47Z",
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "done": [
 "dPaU_K3-wSk",
 "u1opIrUKY04",
@@ -53419,7 +53419,7 @@
 },
 "UC9coFpspZU9tka6VDNUtPXQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T14:00:47Z",
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "done": [],
 "first_seen": "2026-11-13T09:01:07Z",
 "icon": "https://yt3.ggpht.com/ytc/AIdro_mMPEC5WsgLpmNJXuIibc4qS0jWAQl7VjsVrL6FvD8ASw=s240-c-k-c0x00ffffff-no-rj",
@@ -58402,7 +58402,8 @@
 "videos": 76
 },
 "UCAjxHswhSfat-lYdGe1M9eg": {
-"counts_at": null,
+"counts_at": "2026-12-30T15:00:45Z",
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "first_seen": "2026-12-30T14:01:08Z",
 "icon": "https://yt3.ggpht.com/ZLkhIXAl-epYumPgFfPrrpYcOaTbNJFTgHtRNq9Vk_k7mr_xTxDSRgxZN4JGFMtGfxA5FTOAaw=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -58410,8 +58411,11 @@
 "title": "【#ゲーム配信 】#drivewithfriends さぁ、無事ゴールできるのか？！ #個人勢vtuber #季録",
 "video_id": "ZqQDaGH5jPg"
 },
+"lives": 28,
 "name": "季 -TOKI- / ときくら ひゆり",
-"subscribers": 75
+"shorts": 13,
+"subscribers": 75,
+"videos": 3
 },
 "UCAkC3TKOyN8WxXxcT84g5VQ": {
 "counts_at": null,
@@ -64866,7 +64870,7 @@
 },
 "UCC9dVoBZ_8ey7g7UsBLsCqg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T14:00:47Z",
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "done": [
 "vFVSur_JBS8",
 "4FuZ_WVrNX0",
@@ -111505,7 +111509,7 @@
 },
 "UCM3lgBxN9LLqY5I1zy33eGw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T14:00:47Z",
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "done": [],
 "first_seen": "2026-12-23T13:00:43Z",
 "icon": "https://yt3.ggpht.com/NgpfRFkXMrqC9QguMH4SbmXsMfy2CPci4yd_rfSbu-xYeZwBy8sRc4Yh1Q3igi6Vv9FYjaI6Tw=s240-c-k-c0x00ffffff-no-rj",
@@ -131340,7 +131344,8 @@
 "videos": 20
 },
 "UCQFF3ullX3loGHjK8NM8qgw": {
-"counts_at": null,
+"counts_at": "2026-12-30T15:00:45Z",
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "first_seen": "2026-12-30T14:01:08Z",
 "icon": "https://yt3.ggpht.com/me8lQb4-PmMbM3IuS0kWcxqaiJvUk9ZokthVfB7Z1c2w6qEhkcBY27Ebmzpv7AZKJcijogBQGw=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -131348,8 +131353,11 @@
 "title": "【#スプラトゥーン3参加型 】ほんとに2026年ラスト配信！",
 "video_id": "3ZNA1YwAUYA"
 },
+"lives": 140,
 "name": "伊月涼",
-"subscribers": 110
+"shorts": 3,
+"subscribers": 110,
+"videos": 14
 },
 "UCQFb24oYX8tqrGe_KWvD7Eg": {
 "counts_at": "2026-12-20T20:00:41Z",
@@ -133725,6 +133733,11 @@
 "shorts": 24,
 "subscribers": 459,
 "videos": 1
+},
+"UCQm--lgPz5Sq_b5hW9UXXQQ": {
+"counts_at": null,
+"first_seen": "2026-12-30T15:00:45Z",
+"subscribers": 161000
 },
 "UCQmCS-bF7XV4VfBtPbweb-w": {
 "counts_at": null,
@@ -147583,7 +147596,7 @@
 },
 "UCU-n4Dc24pnoLi80stXNz6w": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T13:00:43Z",
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "done": [
 "8wj7EahrX28",
 "ChWU_T4IC7U",
@@ -147915,7 +147928,7 @@
 },
 "UCU3tKOKx7b05Uo8xgBzQjrg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T14:00:47Z",
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "done": [
 "COs6frZE8RE",
 "8yF-hjTFxrY",
@@ -147964,7 +147977,7 @@
 },
 "UCU4st5ozh90y2i6Jo7yKUSQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T14:00:47Z",
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "done": [
 "OEppFgAdapE",
 "-_tPS1fj33c"
@@ -148977,7 +148990,7 @@
 },
 "UCUIWummR0BzgWyTQu16zmvQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T14:00:47Z",
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "done": [
 "WUOWRNPQe5w"
 ],
@@ -214182,7 +214195,7 @@
 },
 "UCguT42Fv0FxH0FY8-DPOsbA": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T13:00:43Z",
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "done": [],
 "first_seen": "2026-11-21T22:01:02Z",
 "icon": "https://yt3.ggpht.com/maOlYa5cTccHv-J-fKzxdK43fpohukkDmIZwIzC0tjFOV8tkK10KxX-yLRBWZoeobT-BTiFKCw=s240-c-k-c0x00ffffff-no-rj",
@@ -241590,7 +241603,7 @@
 },
 "UCn8YDvWRDplRj_vhf9ZzGFw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T13:00:43Z",
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "done": [
 "Z6kuqpnxTKg",
 "kc3kcJ0dGP4",
@@ -242163,7 +242176,7 @@
 },
 "UCnJ8FM786JNQyO54O-01p8w": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T13:00:43Z",
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "done": [],
 "first_seen": "2026-12-23T12:00:49Z",
 "icon": "https://yt3.ggpht.com/URVvDyYenTmuoOmVviKqKU5_ZuDcPjZGwrXMcQisLVYFp5OpGlvGVsbsrM-1KKbhnbGzT-xG=s240-c-k-c0x00ffffff-no-rj",
@@ -244284,7 +244297,7 @@
 },
 "UCnlAHHpL27OSDFq7oRotCZQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T13:00:43Z",
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "done": [],
 "first_seen": "2026-12-16T08:00:45Z",
 "icon": "https://yt3.ggpht.com/cndkObkIe49Ya3gfgMkCW3bTT_bW7ji7Q-TaPfKKI-8SjMkgMhWd9MUrD4N3dzyc2iKFSFtEJw=s240-c-k-c0x00ffffff-no-rj",
@@ -245674,7 +245687,7 @@
 },
 "UCo4RgWBbYbwrvF0TVXfUrCQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T13:00:43Z",
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "done": [],
 "first_seen": "2026-12-03T21:00:58Z",
 "icon": "https://yt3.ggpht.com/WFA_i9Q_aTwhlLtgbgRLpYs2hinXcNhrzfK-4fYAXvfbnm-imXdWymA9KQPCd22Q3ZWG4rF-4Q=s240-c-k-c0x00ffffff-no-rj",
@@ -252783,7 +252796,7 @@
 },
 "UCpYo-j11L5LWgMm95aAyo_g": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T13:00:43Z",
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "done": [],
 "first_seen": "2026-12-03T19:44:03Z",
 "icon": "https://yt3.ggpht.com/rAyR7hm1wF3ilmvdsOgmW3LSikeOh7CQs9R49nTWKVmgMqtwA-S7dwxGh_dmGAciou_KnO3urg=s240-c-k-c0x00ffffff-no-rj",
@@ -266413,6 +266426,7 @@
 },
 "UCsTSgIoPXm4HxAuYUc-kYIg": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "first_seen": "2026-12-30T14:01:08Z",
 "icon": "https://yt3.ggpht.com/rgv9yVIYLpKrkgkk4J0cwFvbVuqX988SpFr09MwSETEtPoc_vEbTSFUB6aDhqvZfPxlp03GKVw=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -266421,7 +266435,9 @@
 "video_id": "sptuXT3eGa4"
 },
 "name": "猫傘ミラシ",
-"subscribers": 252
+"shorts": 38,
+"subscribers": 252,
+"videos": 39
 },
 "UCsTc_YvgLwNNI_d1QZUEIdA": {
 "counts_at": null,
@@ -298214,7 +298230,7 @@
 },
 "UCz3y2HaKsLa0A-sbpx5fcWA": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T13:00:43Z",
+"counts_attempt_at": "2026-12-30T15:00:45Z",
 "done": [],
 "first_seen": "2026-11-28T03:01:02Z",
 "icon": "https://yt3.ggpht.com/QasDfI9TZqP3yOY6UlpoGB_p-olS2YIw5a7fEYrPiJDTzg_55MME9c-Vxew0vHjMg_5vJcv9pw=s240-c-k-c0x00ffffff-no-rj",
