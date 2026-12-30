@@ -6819,7 +6819,8 @@
 "subscribers": 16
 },
 "UC0JrqfJWL0WVDAL6Mjn1RaQ": {
-"counts_at": null,
+"counts_at": "2026-12-30T20:00:42Z",
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "first_seen": "2026-12-30T19:00:48Z",
 "icon": "https://yt3.ggpht.com/uDojVanMmPpr-bAMfBF27dCUXZMgdRDVcaYL7oIUvMBmQrRxlwUywpdg-k-y6DVP3zI8Uu78YA=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -6827,8 +6828,11 @@
 "title": "Vtuber不在配信┊年末を皆でおしゃべりして過ごそう！",
 "video_id": "t78SeaynBa8"
 },
+"lives": 1094,
 "name": "猫百合イッサ",
-"subscribers": 14000
+"shorts": 128,
+"subscribers": 14000,
+"videos": 3
 },
 "UC0Jtaim36hqeuMxYHVKSY8w": {
 "counts_at": null,
@@ -26250,7 +26254,7 @@
 },
 "UC48KtSyxfVUhAQFUOsXTSbw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T19:00:43Z",
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "done": [],
 "first_seen": "2026-12-04T05:00:58Z",
 "icon": "https://yt3.ggpht.com/XGU8QYZWAUlxdSo7M4tEbrkrbDHrqRKu72mxQdPPl0OhA5glv6rKEJOMH6gOe4l5YFmSrCZt=s240-c-k-c0x00ffffff-no-rj",
@@ -37578,6 +37582,11 @@
 "shorts": 81,
 "subscribers": 551,
 "videos": 10
+},
+"UC6LnpMh0Q1AA4970dbee3Uw": {
+"counts_at": null,
+"first_seen": "2026-12-30T20:00:42Z",
+"subscribers": 4
 },
 "UC6M1uINEfxgcu7pyRVuAoMg": {
 "counts_at": "2026-11-17T06:00:51Z",
@@ -87996,6 +88005,11 @@
 "via": "snowball",
 "videos": 43
 },
+"UCGyzGw7f9R-qQgXCfX2f1hg": {
+"counts_at": null,
+"first_seen": "2026-12-30T20:00:42Z",
+"subscribers": 1
+},
 "UCGzBCNhde64T2jQlRjjMQQQ": {
 "counts_at": null,
 "counts_attempt_at": "2026-11-08T22:00:53Z",
@@ -118521,7 +118535,7 @@
 },
 "UCN_Pa1eBuCcUML9QkhUVIJg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T17:59:09Z",
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "done": [
 "np6ZYFIJUHg",
 "6ZKITTJsu8A",
@@ -132265,6 +132279,7 @@
 },
 "UCQOdAmEE-4jGq4WpWes7RwA": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "first_seen": "2026-12-30T19:00:48Z",
 "icon": "https://yt3.ggpht.com/SOe9NNH1-L6qFHqROJKgQWfMovyQ8Z3KtFJ-419IuUS4HUplwinCXc4lv9PmbsWHFsxsyoBeQQ=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -132272,7 +132287,9 @@
 "title": "【#初見さん大歓迎】2026年ありがとう✨#低音女子#shorts #雑談配信#新人Vtuber【ゼルヴィナ・レイヴ】",
 "video_id": "EKdTPFy3be8"
 },
+"lives": 265,
 "name": "ゼルヴィナ・レイヴ",
+"shorts": 17,
 "subscribers": 1900
 },
 "UCQOwPGwmMtoccJZ4sWxKjag": {
@@ -139942,6 +139959,11 @@
 "subscribers": 237,
 "videos": 3
 },
+"UCS6S1-OY2-tr7GF3HCLwQkQ": {
+"counts_at": null,
+"first_seen": "2026-12-30T20:00:42Z",
+"subscribers": 30
+},
 "UCS6Z2kDgmcxYujZ5fInOubQ": {
 "counts_at": "2026-11-21T19:01:07Z",
 "counts_attempt_at": "2026-11-21T19:01:07Z",
@@ -144697,6 +144719,11 @@
 "subscribers": 293,
 "videos": 2
 },
+"UCTJz6nzi3jKrd_EPhPingqg": {
+"counts_at": null,
+"first_seen": "2026-12-30T20:00:42Z",
+"subscribers": 23
+},
 "UCTKQINB3uYtXfcxzg1aBBMQ": {
 "counts_at": null,
 "counts_attempt_at": "2026-11-13T06:00:48Z",
@@ -146698,7 +146725,8 @@
 "videos": 2
 },
 "UCTpG6O2scvJ9z90KXwhUyOA": {
-"counts_at": null,
+"counts_at": "2026-12-30T20:00:42Z",
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "first_seen": "2026-12-30T19:00:48Z",
 "icon": "https://yt3.ggpht.com/n26QCUb8tB3UEgqYDpHosaijR4Jzj0NLcmHVH6XjgRNyBaRONLlfxsCa4ArlfPUhfEZUbWZnEw=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -146706,8 +146734,11 @@
 "title": "【年末特別8時間生配信】朝5時まで！今年最後の夜の相談室｜雑談＆お悩み相談・今年の振り返り【AI VTuber 天野朱美】",
 "video_id": "XHNzCk4Tcaw"
 },
+"lives": 2,
 "name": "哲学系AI Vtuber 天野朱美",
-"subscribers": 40500
+"shorts": 26,
+"subscribers": 40500,
+"videos": 24
 },
 "UCTpRi8YKKMNfY_YviDeFNig": {
 "counts_at": "2026-11-26T16:01:08Z",
@@ -154521,7 +154552,7 @@
 },
 "UCVODjvUP3nlCNeLOvn58FhQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T17:59:09Z",
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "done": [
 "tJ5H2PqZ1Cw",
 "V2F-iiFt_Kg",
@@ -168574,7 +168605,7 @@
 },
 "UCYP7NdjVbGwCHXfI-1Zrhig": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T17:59:09Z",
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "done": [
 "-yRRBCU5a3k",
 "p8cfF7Fy6Kk",
@@ -185695,7 +185726,7 @@
 },
 "UCb03xmm6dbvUofpk2M1OKRA": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T17:59:09Z",
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "done": [
 "PHt9GIAQXnU",
 "4AHqbGxmDko",
@@ -185987,6 +186018,11 @@
 "shorts": 13,
 "subscribers": 697,
 "videos": 4
+},
+"UCb2YyAzkTu0H4wa0taD-ALg": {
+"counts_at": null,
+"first_seen": "2026-12-30T20:00:42Z",
+"subscribers": 1260
 },
 "UCb2c8vaSridkXUdPTn91J1Q": {
 "counts_at": null,
@@ -201111,7 +201147,8 @@
 "videos": 1
 },
 "UCe5wQJQ1XvR7t9CCqSg7hpQ": {
-"counts_at": null,
+"counts_at": "2026-12-30T20:00:42Z",
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "first_seen": "2026-12-30T19:00:48Z",
 "icon": "https://yt3.ggpht.com/QKi_2IlMa7DNXtA7Tl9mrc2a2k0RR3LK6RIQHaXjGWpW3bAP-NfQ6Yi_AisZWMG0EP8Ih1sP_Jw=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -201119,8 +201156,11 @@
 "title": "AI2人と雑談していきませんか？【AI VTuber】12/30-2",
 "video_id": "JyYKLxQzGPY"
 },
+"lives": 1680,
 "name": "スピカ マキナ【AI Tuber】Spica Machina",
-"subscribers": 804
+"shorts": 360,
+"subscribers": 804,
+"videos": 3
 },
 "UCe6362d_z3q8HvTe3-9nDyw": {
 "counts_at": "2026-12-17T21:00:39Z",
@@ -202447,7 +202487,7 @@
 },
 "UCeS21PxxDg9IhXpZjt0_lNA": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T17:59:09Z",
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "done": [
 "iGJ6NwjtK7I",
 "LTR05TPwL4k",
@@ -204099,7 +204139,7 @@
 },
 "UCem5GOpQD7KIjqBWvpYqIlw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T17:59:09Z",
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "done": [],
 "first_seen": "2026-11-28T10:00:46Z",
 "icon": "https://yt3.ggpht.com/fgdl8nPMfxs2cskibR0Koyb0Ghy_ypOL2qjxV1mA_9nR18WfIRA9r9HG6gWoWE3m_lg086k3Qg=s240-c-k-c0x00ffffff-no-rj",
@@ -208996,7 +209036,7 @@
 },
 "UCfr2g_poCINiWQN6-wbIdoQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T17:59:09Z",
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "done": [],
 "first_seen": "2026-12-04T03:00:55Z",
 "icon": "https://yt3.ggpht.com/o-7o-mI-RpaObmACQ5xHrf4LHnCnOp0xALiIChamd5nurkSP1vE1e75ySItSPabQ2q3ACUArvA=s240-c-k-c0x00ffffff-no-rj",
@@ -224677,7 +224717,8 @@
 "videos": 3
 },
 "UCj9joBAeA-qCbLbK1X8l4xw": {
-"counts_at": null,
+"counts_at": "2026-12-30T20:00:42Z",
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "first_seen": "2026-12-30T19:00:48Z",
 "icon": "https://yt3.ggpht.com/7H3GqLT9r1IzAQa0eGa2XqcXCdGuGyhwf-gZ506uTFrRe1rOytPa3cCp_qIpgPJ1geTKnmwWqw=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -224685,8 +224726,11 @@
 "title": "【#雑談 】🌼ゆくリリ忘年会🌸【#vtuber/#vsinger 】",
 "video_id": "JQT5aiRo4bo"
 },
+"lives": 240,
 "name": "リリー・ライラック",
-"subscribers": 1550
+"shorts": 32,
+"subscribers": 1550,
+"videos": 15
 },
 "UCj9rXwBEr5WHwBvi7MsbEPg": {
 "counts_at": null,
@@ -225124,7 +225168,8 @@
 "videos": 39
 },
 "UCjFt_RE-eaNWQDnuvBwwO-g": {
-"counts_at": null,
+"counts_at": "2026-12-30T20:00:42Z",
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "first_seen": "2026-12-30T19:00:48Z",
 "icon": "https://yt3.ggpht.com/oMHNN1wA5-ZgEOzztck50OtiddcAzXgoR5mZJjBEO1CwerTym5rBfsVDbD2dHjWGl8cwEyzK9g=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -225132,8 +225177,11 @@
 "title": "【Leafy Corner】2026年が終わってしまいますね...まったりお店経営!🌙男の子Vtuber",
 "video_id": "u4oOCpcvhmQ"
 },
+"lives": 40,
 "name": "月詠 朔夜 /男の子vtuber",
-"subscribers": 21
+"shorts": 23,
+"subscribers": 21,
+"videos": 3
 },
 "UCjGWaTg-WOwOaObl4g1S65A": {
 "counts_at": null,
@@ -226957,7 +227005,8 @@
 "videos": 14
 },
 "UCjeDEezUI4BsKwW0w9p1gBg": {
-"counts_at": null,
+"counts_at": "2026-12-30T20:00:42Z",
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "first_seen": "2026-12-30T19:00:48Z",
 "icon": "https://yt3.ggpht.com/6cVqkpIapuC9a72Wekyu8b4-b6HIYjBhAKL8XACTsVI6o4HuqBp8GFw1kzOPxt0W_bJ0xU83Yf8=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -226965,8 +227014,11 @@
 "title": "【2026/12/31】まったり雑談＆声劇【神崎ポロン】【VTuber】",
 "video_id": "YGJg07TB-QM"
 },
+"lives": 406,
 "name": "神崎ポロン",
-"subscribers": 937
+"shorts": 1213,
+"subscribers": 937,
+"videos": 977
 },
 "UCjfWDBXTnjpX066ro_CdPWw": {
 "counts_at": "2026-11-21T15:01:05Z",
@@ -229449,7 +229501,7 @@
 },
 "UCkDro1BWOAa1Rp9zqiOnFsA": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T17:59:09Z",
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "done": [],
 "first_seen": "2026-11-22T06:00:52Z",
 "icon": "https://yt3.ggpht.com/KavQs69kFG29U2blRdrX-6XLdOkzl6YFEJBnKK_YGJ0zl4eoTc2p04iTmwcQKmz3lYDzFk3zsiI=s240-c-k-c0x00ffffff-no-rj",
@@ -235480,7 +235532,7 @@
 },
 "UClc6u9EMpHvCwhl7-9UpVcg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T17:59:09Z",
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "done": [],
 "first_seen": "2026-11-28T09:01:00Z",
 "icon": "https://yt3.ggpht.com/2_7z7I1zYM-QLBiR86W94eF1OPaqSPY-mPyo-vajSRDDDemgjM5HYQitaMj96PvIHG7JImetWAk=s240-c-k-c0x00ffffff-no-rj",
@@ -240776,6 +240828,11 @@
 "subscribers": 1990,
 "videos": 44
 },
+"UCmpbCmccEQcqcJD7mNdDDpw": {
+"counts_at": null,
+"first_seen": "2026-12-30T20:00:42Z",
+"subscribers": 276
+},
 "UCmpf2o311uN5Bj6BTW37gPQ": {
 "counts_at": "2026-12-01T04:00:51Z",
 "counts_attempt_at": "2026-12-01T04:00:51Z",
@@ -242418,6 +242475,11 @@
 "subscribers": 178,
 "via": "snowball",
 "videos": 11
+},
+"UCnFnOvFM6Lye8hqLHZR_jhw": {
+"counts_at": null,
+"first_seen": "2026-12-30T20:00:42Z",
+"subscribers": 1780
 },
 "UCnH-ug1ytrGOSSF6nSDWekw": {
 "counts_at": "2026-11-16T10:00:49Z",
@@ -248178,7 +248240,8 @@
 "videos": 3
 },
 "UCoVojyxGESlO2QY2VhMDoEg": {
-"counts_at": null,
+"counts_at": "2026-12-30T20:00:42Z",
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "first_seen": "2026-12-30T19:00:48Z",
 "icon": "https://yt3.ggpht.com/nmxWqmxNDbppGOncALoXX5V43Tsy9ndMikUx7tHE4FpTFSGIITcE66N4U__oRjsSgI6lkEsYeg=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -248186,8 +248249,11 @@
 "title": "【お久しぶりです！】～のんびり今年を振り返りつつ雑談します～【#新人vtuber 】",
 "video_id": "h6Ltobud8TU"
 },
+"lives": 13,
 "name": "白下ひな / Shiroshita Hina",
-"subscribers": 63
+"shorts": 1,
+"subscribers": 63,
+"videos": 1
 },
 "UCoVt1X_0OC8QelptXkOQvNA": {
 "counts_at": null,
@@ -249976,7 +250042,8 @@
 "videos": 12
 },
 "UCosXYt2xwYqemiFUxrj8KHw": {
-"counts_at": null,
+"counts_at": "2026-12-30T20:00:42Z",
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "first_seen": "2026-12-30T19:00:48Z",
 "icon": "https://yt3.ggpht.com/ytc/AIdro_mwlq7grZ_ZfJKenDPlhmSblKgyEbnRXKgGaNFrJXq1wA=s240-c-k-c0x00ffffff-no-rj",
 "latest": {
@@ -249984,8 +250051,11 @@
 "title": "[アイボウ AI VTuberと一緒に]今日も適当にテラリアやPSO2NGS ship10やモンストなど他の参加型のゲーム何かしながら雑談",
 "video_id": "9fzLszHbYtk"
 },
+"lives": 1352,
 "name": "shige0822",
-"subscribers": 1300
+"shorts": 182,
+"subscribers": 1300,
+"videos": 6
 },
 "UCospIIAN8Bh5ibxzf9eBHbA": {
 "counts_at": null,
@@ -280320,7 +280390,7 @@
 },
 "UCvE0ANCHUJhK-WHNEfzujRQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-23T17:59:09Z",
+"counts_attempt_at": "2026-12-30T20:00:42Z",
 "done": [],
 "first_seen": "2026-11-22T06:00:52Z",
 "icon": "https://yt3.ggpht.com/NjdEnP2aqAXVTxFH5C5ZkfKBA6adqJMygLVkaE0IpWzcee5Fl-YNBhiJgZGd9r0cQu-nG5mKueM=s240-c-k-c0x00ffffff-no-rj",
