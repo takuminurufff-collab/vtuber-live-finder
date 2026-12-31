@@ -1107,9 +1107,13 @@
 "videos": 2
 },
 "UC-DJcL3iZxM78SDqGqrx7xQ": {
-"counts_at": null,
+"counts_at": "2026-12-31T17:00:40Z",
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T16:00:42Z",
-"subscribers": 602
+"lives": 504,
+"shorts": 14,
+"subscribers": 602,
+"videos": 5
 },
 "UC-DPJ__nAjFnVuhjlNRCLag": {
 "counts_at": "2026-12-21T22:00:51Z",
@@ -32403,7 +32407,10 @@
 },
 "UC5LR1PzffYbZTdPbnnw9RYw": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T15:00:43Z",
+"lives": 226,
+"shorts": 20,
 "subscribers": 4820
 },
 "UC5LhcCf3YD-bFUM1GwXiP1w": {
@@ -41718,9 +41725,13 @@
 "videos": 0
 },
 "UC75qPSvkGJWf_aliFFBJrPA": {
-"counts_at": null,
+"counts_at": "2026-12-31T17:00:40Z",
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T15:29:54Z",
-"subscribers": 13500
+"lives": 99,
+"shorts": 707,
+"subscribers": 13500,
+"videos": 139
 },
 "UC761Go0-lOB277lTwAcd8Bg": {
 "counts_at": null,
@@ -45168,9 +45179,13 @@
 "videos": 1
 },
 "UC7oSt-k-3ibIQLDJ-TBdcbw": {
-"counts_at": null,
+"counts_at": "2026-12-31T17:00:40Z",
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T16:00:42Z",
-"subscribers": 72700
+"lives": 437,
+"shorts": 847,
+"subscribers": 72700,
+"videos": 72
 },
 "UC7obnJstUxpQuyAa0XQDIyA": {
 "counts_at": null,
@@ -49030,9 +49045,13 @@
 "videos": 62
 },
 "UC8f1p1gJBQzVo7iwrISt35Q": {
-"counts_at": null,
+"counts_at": "2026-12-31T17:00:40Z",
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T16:00:42Z",
-"subscribers": 4200
+"lives": 635,
+"shorts": 10,
+"subscribers": 4200,
+"videos": 23
 },
 "UC8f3D819kypIpicokLtxP3Q": {
 "counts_at": null,
@@ -51821,8 +51840,11 @@
 },
 "UC9HtYpAgPGgqC3uBQQNB9kw": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T15:29:54Z",
-"subscribers": 5
+"shorts": 2,
+"subscribers": 5,
+"videos": 1
 },
 "UC9HtrjrZB0WaphuFfievkhg": {
 "counts_at": "2026-11-28T06:00:57Z",
@@ -73644,7 +73666,9 @@
 },
 "UCDoOHlOWuuEzJF8L2MBvHoQ": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T15:29:54Z",
+"shorts": 1,
 "subscribers": 46
 },
 "UCDouwExMdDW57KnrXlNTSGw": {
@@ -85973,9 +85997,13 @@
 "videos": 2
 },
 "UCGXZ1rbnr1OJCg1nv87QrWw": {
-"counts_at": null,
+"counts_at": "2026-12-31T17:00:40Z",
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T16:00:42Z",
-"subscribers": 1720
+"lives": 886,
+"shorts": 13,
+"subscribers": 1720,
+"videos": 33
 },
 "UCGXdue6emYmDWqDmm9_22HA": {
 "counts_at": "2026-12-07T03:00:54Z",
@@ -100820,7 +100848,9 @@
 },
 "UCJrP-t46qyTqMtoOOXg8j_w": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T15:29:54Z",
+"shorts": 3,
 "subscribers": 61
 },
 "UCJrkHZluCy8jyepLX-_cJOQ": {
@@ -126584,9 +126614,13 @@
 "videos": 8
 },
 "UCPDMTAC2NUP12QqgRFz5GGQ": {
-"counts_at": null,
+"counts_at": "2026-12-31T17:00:40Z",
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T16:00:42Z",
-"subscribers": 602
+"lives": 475,
+"shorts": 575,
+"subscribers": 602,
+"videos": 68
 },
 "UCPDMib_6AkAXcD6-156GX5Q": {
 "counts_at": null,
@@ -137105,9 +137139,13 @@
 "videos": 14
 },
 "UCRUFY2ZCyVOvC-1rJIVZlKg": {
-"counts_at": null,
+"counts_at": "2026-12-31T17:00:40Z",
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T15:00:43Z",
-"subscribers": 159000
+"lives": 1635,
+"shorts": 55,
+"subscribers": 159000,
+"videos": 100
 },
 "UCRU_U0nW7uXLR8oERnnGhvQ": {
 "counts_at": null,
@@ -139012,9 +139050,13 @@
 "videos": 6
 },
 "UCRq-_Q4hk1oK0_HpLfUVA8Q": {
-"counts_at": null,
+"counts_at": "2026-12-31T17:00:40Z",
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T15:00:43Z",
-"subscribers": 719
+"lives": 2231,
+"shorts": 21,
+"subscribers": 719,
+"videos": 21
 },
 "UCRqBKoKuX30ruKAq05pCeRQ": {
 "counts_at": null,
@@ -172425,9 +172467,13 @@
 "videos": 10
 },
 "UCZ8HRnRgOhsjsnEPU37m4Cg": {
-"counts_at": null,
+"counts_at": "2026-12-31T17:00:40Z",
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T15:00:43Z",
-"subscribers": 202000
+"lives": 281,
+"shorts": 19,
+"subscribers": 202000,
+"videos": 287
 },
 "UCZ8HTTKFVIQbdFIJlScB6XA": {
 "counts_at": "2026-12-23T08:00:39Z",
@@ -183177,9 +183223,13 @@
 "videos": 56
 },
 "UCaGGU-1koAVWS1x_-xIiyOQ": {
-"counts_at": null,
+"counts_at": "2026-12-31T17:00:40Z",
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T15:00:43Z",
-"subscribers": 20700
+"lives": 290,
+"shorts": 4,
+"subscribers": 20700,
+"videos": 15
 },
 "UCaGaPX2Hnj9Q5ec4cvr2Xag": {
 "counts_at": "2026-11-14T22:00:48Z",
@@ -185993,9 +186043,13 @@
 "videos": 11
 },
 "UCax2I1Il1AhYs6UqKLQ94lA": {
-"counts_at": null,
+"counts_at": "2026-12-31T17:00:40Z",
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T15:29:54Z",
-"subscribers": 1460
+"lives": 640,
+"shorts": 6,
+"subscribers": 1460,
+"videos": 4
 },
 "UCaxxIzmpXvdcnRaCvt-dJFg": {
 "counts_at": "2026-12-06T22:00:48Z",
@@ -197752,7 +197806,10 @@
 },
 "UCdNQo0AIJiah6RgCHGxOXvw": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T15:00:43Z",
+"lives": 9,
+"shorts": 51,
 "subscribers": 22600
 },
 "UCdNyz8nDait_ImPNi6Wo4wQ": {
@@ -221511,9 +221568,13 @@
 "videos": 1
 },
 "UCiILtY-ctPrpoAPjS0ELCQg": {
-"counts_at": null,
+"counts_at": "2026-12-31T17:00:40Z",
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T16:00:42Z",
-"subscribers": 27000
+"lives": 405,
+"shorts": 746,
+"subscribers": 27000,
+"videos": 227
 },
 "UCiIMPh9hQ_mmJl0yW-W8ocA": {
 "counts_at": null,
@@ -222965,7 +223026,9 @@
 },
 "UCibN9vnIN9TvFzA_D0Hp_qg": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T15:00:43Z",
+"lives": 58,
 "subscribers": 1660
 },
 "UCibyhHYagIPjm5GNZMmOgYQ": {
@@ -241014,9 +241077,13 @@
 "videos": 4
 },
 "UCmiMzU1ep3HQn6cOG5vFbHg": {
-"counts_at": null,
+"counts_at": "2026-12-31T17:00:40Z",
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T16:00:42Z",
-"subscribers": 12400
+"lives": 948,
+"shorts": 163,
+"subscribers": 12400,
+"videos": 29
 },
 "UCmiSSyWLWu0M_TM2kTWW3pw": {
 "counts_at": "2026-11-16T08:00:50Z",
@@ -258681,8 +258748,11 @@
 },
 "UCqb-_qnj9HKpFcRRfm7Am9Q": {
 "counts_at": null,
+"counts_attempt_at": "2026-12-31T17:00:40Z",
 "first_seen": "2026-12-31T15:29:54Z",
-"subscribers": 330
+"shorts": 2,
+"subscribers": 330,
+"videos": 1
 },
 "UCqbBl7H1lpCNV3hM_heb5mg": {
 "counts_at": "2026-11-30T20:01:00Z",
