@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2027-01-01T09:00:36Z",
- "live_plan_index": 3,
- "low_quota_live_next": true,
+ "last_run": "2027-01-01T10:00:36Z",
+ "live_plan_index": 4,
+ "low_quota_live_next": false,
  "quota": {
   "day": "2027-01-01",
-  "used": 775
+  "used": 1162
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -14710,7 +14710,7 @@
   "UC5TqIVgc23JSDcgRswT_Zpw": "2026-12-20T15:00:49Z",
   "UC5UMnSuiyW5t_GJVx9WEwNA": "2026-12-20T15:00:49Z",
   "UC5UYX8Ve_psBdl1Pp7OWCDw": "2026-12-20T16:00:36Z",
-  "UC5UdT4lIIUF3MlWo4Go1erQ": "2026-12-18T09:52:24Z",
+  "UC5UdT4lIIUF3MlWo4Go1erQ": "2027-01-01T10:00:36Z",
   "UC5V-beHmjG1UhftxVmtPakg": "2026-12-22T14:00:42Z",
   "UC5VzfRNzpKTyv59AycO0gFg": "2026-12-22T21:00:43Z",
   "UC5W0VGaxuwnvvoes_gKOaFA": "2026-12-23T14:00:47Z",
@@ -16799,7 +16799,7 @@
   "UCOjp7iV6cFUm15K5ZjNOCEQ": "2026-12-22T01:39:11Z",
   "UCOkBk3hTouV6qbUnJ76EHrA": "2026-12-22T01:39:11Z",
   "UCOkd9KtXLE0KXigHY5nIvkw": "2026-12-26T07:00:47Z",
-  "UCOla9HEYy5XjxIdjUUvqXGw": "2026-12-18T09:00:49Z",
+  "UCOla9HEYy5XjxIdjUUvqXGw": "2027-01-01T10:00:36Z",
   "UCOldqwBS71NgjXIEkY5L7IA": "2026-12-30T18:00:41Z",
   "UCOmfUX7L4S403slinonlp9A": "2026-12-24T02:01:03Z",
   "UCOmn8fKvLqEOtZXcOGPtWwA": "2026-12-22T01:39:11Z",
@@ -19606,7 +19606,7 @@
   "UCoXnzHGJbwAFoPzjUbkC6cw": "2026-12-25T22:00:37Z",
   "UCoYUys7lQvRy2DsPCTcObPQ": "2026-12-25T22:00:37Z",
   "UCoYvW4xmi62YTrMBNrdcjFg": "2026-12-26T22:00:39Z",
-  "UCoZHmJ0JsVnn892qIIlNFjQ": "2026-12-18T09:52:24Z",
+  "UCoZHmJ0JsVnn892qIIlNFjQ": "2027-01-01T10:00:36Z",
   "UCoZJUzUuSN7wqK57g1ygM6g": "2026-12-25T22:00:37Z",
   "UCoZZvvQrD0yVSq0x0dLNAqA": "2026-12-28T21:00:44Z",
   "UCoZbUlzl4bmqMoBrDGSfnkA": "2026-12-25T22:00:37Z",
