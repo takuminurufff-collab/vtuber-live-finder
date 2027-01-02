@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2027-01-02T01:21:07Z",
- "live_plan_index": 12,
- "low_quota_live_next": true,
+ "last_run": "2027-01-02T02:00:34Z",
+ "live_plan_index": 13,
+ "low_quota_live_next": false,
  "quota": {
   "day": "2027-01-01",
-  "used": 7086
+  "used": 7329
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -10405,6 +10405,7 @@
   "UCSlqlIIjnH2TR2oAPTwZdPg": "2026-11-15T04:00:45Z",
   "UCSm13Ko14cwOJPjpeQ1wc-w": "2026-11-29T17:00:49Z",
   "UCSml-VmcXay0yQ_t4tvatAg": "2026-11-18T03:00:57Z",
+  "UCSo3OG8gEfETCGPevLhwMrw": "2027-01-02T02:00:34Z",
   "UCSo3l4tjY5O-7zdVgk8Ibmg": "2026-11-08T09:00:46Z",
   "UCSo8VAl5BoOdxoG0AAm_VRQ": "2026-11-10T08:00:48Z",
   "UCSoFIMz3y6jOVMg8nggpcMQ": "2026-12-04T13:00:55Z",
@@ -11247,6 +11248,7 @@
   "UC_O24WyAHp9ltHo1miB2hYw": "2026-11-12T22:00:49Z",
   "UC_OTucvhkOe9IbyDpYeI9Tg": "2026-11-08T03:00:44Z",
   "UC_PqLAo0f403QI9qifV7Tww": "2026-11-08T22:00:53Z",
+  "UC_Rub8Hzu0ZPRjCBgszCyMw": "2027-01-02T02:00:34Z",
   "UC_WfzeROFdsl3xM-EY0zYMQ": "2026-12-21T05:00:40Z",
   "UC_WwWQ0F3pXI1NWKjx601rg": "2026-11-09T00:00:48Z",
   "UC_ZM1Eg4o1NMJZ9vJ1JtIoQ": "2026-11-08T08:00:45Z",
@@ -17280,6 +17282,7 @@
   "UCSlqlIIjnH2TR2oAPTwZdPg": "2026-12-28T22:00:38Z",
   "UCSm13Ko14cwOJPjpeQ1wc-w": "2026-12-28T10:00:42Z",
   "UCSml-VmcXay0yQ_t4tvatAg": "2026-12-30T04:00:40Z",
+  "UCSo3OG8gEfETCGPevLhwMrw": "2027-01-02T02:00:34Z",
   "UCSo3l4tjY5O-7zdVgk8Ibmg": "2026-12-22T11:00:42Z",
   "UCSo8VAl5BoOdxoG0AAm_VRQ": "2026-12-23T17:59:09Z",
   "UCSoFIMz3y6jOVMg8nggpcMQ": "2027-01-01T14:00:49Z",
@@ -18122,6 +18125,7 @@
   "UC_O24WyAHp9ltHo1miB2hYw": "2026-12-26T23:48:05Z",
   "UC_OTucvhkOe9IbyDpYeI9Tg": "2026-12-23T08:00:39Z",
   "UC_PqLAo0f403QI9qifV7Tww": "2026-12-23T08:00:39Z",
+  "UC_Rub8Hzu0ZPRjCBgszCyMw": "2027-01-02T02:00:34Z",
   "UC_WfzeROFdsl3xM-EY0zYMQ": "2026-12-21T05:00:40Z",
   "UC_WwWQ0F3pXI1NWKjx601rg": "2026-12-23T08:00:39Z",
   "UC_ZM1Eg4o1NMJZ9vJ1JtIoQ": "2026-12-23T08:00:39Z",
