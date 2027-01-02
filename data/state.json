@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2027-01-02T13:01:00Z",
+ "last_run": "2027-01-02T14:00:38Z",
  "live_plan_index": 18,
- "low_quota_live_next": false,
+ "low_quota_live_next": true,
  "quota": {
   "day": "2027-01-02",
-  "used": 2034
+  "used": 2435
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -14887,7 +14887,7 @@
   "UC6bsV4kh9dtWXAODWoPRNng": "2026-12-20T16:00:36Z",
   "UC6ddJNJxE7WgkRxsTYuhdtg": "2026-12-20T17:00:42Z",
   "UC6dtMIRnUZDioDrTtEku9CQ": "2026-12-30T15:00:45Z",
-  "UC6eQn5azE8Gv06B_5m5Y8ow": "2026-12-19T13:24:48Z",
+  "UC6eQn5azE8Gv06B_5m5Y8ow": "2027-01-02T14:00:38Z",
   "UC6eTYR72s4pfi-nY8ijvNPw": "2026-12-24T20:00:40Z",
   "UC6fw2GspnWqhbw29qIEboww": "2026-12-20T17:00:42Z",
   "UC6gpXa7q5HMznbXZxdnS8og": "2026-12-20T17:00:42Z",
@@ -20455,7 +20455,7 @@
   "UCvS772GduJOFYzOTCKyxrOw": "2026-12-30T05:00:42Z",
   "UCvSD-WoKMCkBMh_izeLA_mA": "2027-01-02T09:00:38Z",
   "UCvT5y8moaX54VWlbUV220Ng": "2026-12-27T16:00:45Z",
-  "UCvTF-kRn3jQjeBk6VgJAMSg": "2026-12-19T13:24:48Z",
+  "UCvTF-kRn3jQjeBk6VgJAMSg": "2027-01-02T14:00:38Z",
   "UCvTvsHWiqNmBmJa2Udd7gTg": "2026-12-27T16:00:45Z",
   "UCvVetdkovfgP41MjrW2vVpg": "2026-12-27T16:00:45Z",
   "UCvVsSvsiBQA5fjmklfCUFXw": "2026-12-23T15:00:45Z",
@@ -20965,16 +20965,9 @@
  "sweep": {
   "#Vtuber準備中": "2027-01-01T13:50:49Z",
   "#個人勢Vtuber": "2027-01-01T11:51:01Z",
-  "#新人Vtuber": "2026-12-31T18:50:36Z",
+  "#新人Vtuber": "2027-01-01T18:50:36Z",
   "#新人Vtuberを発掘せよ": "2027-01-01T16:50:40Z"
  },
  "sweep_blocked": {},
- "sweep_pending": {
-  "#新人Vtuber": {
-   "next_page": "CMIDEAA",
-   "pages": 9,
-   "start": "2026-12-31T18:50:36Z",
-   "stop": "2027-01-01T18:50:36Z"
-  }
- }
+ "sweep_pending": {}
 }
