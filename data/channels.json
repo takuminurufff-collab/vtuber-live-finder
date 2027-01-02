@@ -33421,6 +33421,11 @@
 "subscribers": 668,
 "videos": 26
 },
+"UC5VkKhVM15Zmi8CSPjCA7UQ": {
+"counts_at": null,
+"first_seen": "2027-01-02T07:00:33Z",
+"subscribers": 2020
+},
 "UC5VvxJqk1CbtIHrrfifGlyg": {
 "counts_at": null,
 "done": [
@@ -61490,9 +61495,13 @@
 "videos": 1
 },
 "UCBJPNd_nAzGkXdL4Wy87ADg": {
-"counts_at": null,
+"counts_at": "2027-01-02T07:00:33Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "first_seen": "2027-01-02T06:00:37Z",
-"subscribers": 12300
+"lives": 3120,
+"shorts": 19,
+"subscribers": 12300,
+"videos": 290
 },
 "UCBJQ7V6HH-ktgGH_fSfiotw": {
 "counts_at": null,
@@ -67767,7 +67776,7 @@
 },
 "UCCZYb5u1GSbK8bofwx-LG3g": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-26T03:00:55Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "done": [],
 "first_seen": "2026-12-26T01:23:59Z",
 "icon": "https://yt3.ggpht.com/9B1LEVykzueHWEfO6JLqn3QJ3mi3OMsiKNNBbz-0ARTrKEAXWQoyr7PoJAS7EjFz2qdkeV53Zg=s240-c-k-c0x00ffffff-no-rj",
@@ -84363,9 +84372,13 @@
 "subscribers": 9
 },
 "UCG3YSZL-yOhqYstgM-TLVig": {
-"counts_at": null,
+"counts_at": "2027-01-02T07:00:33Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "first_seen": "2027-01-02T06:00:37Z",
-"subscribers": 2040
+"lives": 537,
+"shorts": 3,
+"subscribers": 2040,
+"videos": 79
 },
 "UCG3eC99iXoLIs1UVcVAVWag": {
 "counts_at": null,
@@ -95405,9 +95418,13 @@
 "videos": 11
 },
 "UCIVyphF9hcjoedNu6vAbR2g": {
-"counts_at": null,
+"counts_at": "2027-01-02T07:00:33Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "first_seen": "2027-01-02T06:00:37Z",
-"subscribers": 407
+"lives": 3,
+"shorts": 58,
+"subscribers": 407,
+"videos": 19
 },
 "UCIXlVElZNTPRS_VXRp-0Omw": {
 "counts_at": null,
@@ -192700,6 +192717,11 @@
 "subscribers": 279,
 "videos": 25
 },
+"UCc3QlXklPbUCNvBXoRc2eYA": {
+"counts_at": null,
+"first_seen": "2027-01-02T07:00:33Z",
+"subscribers": 299
+},
 "UCc3ZYIlUapxuGjJg_1ZcLRA": {
 "counts_at": "2026-11-15T00:00:45Z",
 "counts_attempt_at": "2026-11-15T00:00:45Z",
@@ -226651,9 +226673,13 @@
 "videos": 27
 },
 "UCj7MuC7AKq4rJDDDVsChUCA": {
-"counts_at": null,
+"counts_at": "2027-01-02T07:00:33Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "first_seen": "2027-01-02T06:00:37Z",
-"subscribers": 58300
+"lives": 150,
+"shorts": 73,
+"subscribers": 58300,
+"videos": 39
 },
 "UCj7XxJ8AaEESakPbOu3q3zA": {
 "counts_at": "2026-12-12T22:01:00Z",
@@ -228784,7 +228810,7 @@
 },
 "UCja9b5j-yPoqfNQBIpQ9gkg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-26T01:23:59Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "done": [
 "R7uTuhKft8g",
 "i03mUe3QwgI",
@@ -230203,6 +230229,11 @@
 "subscribers": 981,
 "via": "snowball",
 "videos": 2
+},
+"UCjuFn-p4rgrkOxMgcNuQ2GQ": {
+"counts_at": null,
+"first_seen": "2027-01-02T07:00:33Z",
+"subscribers": 158
 },
 "UCjuGb0y0PA91Br0Td1Sd2ew": {
 "counts_at": null,
@@ -231818,7 +231849,7 @@
 },
 "UCkHLJKR06a8umap0BFZWvQw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-26T03:00:55Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "done": [
 "Ba3b1M4FbE8",
 "IuCytStJ6Cc"
@@ -233090,7 +233121,7 @@
 },
 "UCkb2DNM974BMkVmW14DYqWQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-26T01:23:59Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "done": [
 "K17wsrb9fnw",
 "zCvx1MoVXd0",
@@ -239170,7 +239201,7 @@
 },
 "UCltna3gCgTktjuFJOLJKkjg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-26T01:23:59Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "done": [
 "D4Wt8R7CekA",
 "o2EW_7rlPo8",
@@ -240129,7 +240160,7 @@
 },
 "UCm6YIRzEDAIT4QfVLL3Et8w": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-26T01:23:59Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "done": [
 "TWJHc2CwcV0",
 "lSZMNGOevjg",
@@ -240198,7 +240229,7 @@
 },
 "UCm7HXIM5wP5OOvjGEKzuGFg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-26T01:23:59Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "done": [
 "O621o28Qd4k"
 ],
@@ -240352,7 +240383,7 @@
 },
 "UCm9e2Slufz9Y16_U6eqscoA": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-26T01:23:59Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "done": [
 "rAGkkATB1JQ",
 "ENaas_QGPlM",
@@ -240395,7 +240426,7 @@
 },
 "UCmAnVjYdyYaC3FMi3YJ8Yww": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-26T01:23:59Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "done": [
 "bgbkkWl0ljg",
 "OvuZ9LpZq6A",
@@ -241103,7 +241134,7 @@
 },
 "UCmLSgrqNG38HAk6a1RqmTmg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-26T03:00:55Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "done": [
 "Yx0smXqJNks",
 "YS_PyKhEPzI",
@@ -241655,7 +241686,7 @@
 },
 "UCmTBi1hF8lq9B6OVIS0BVdQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-26T03:00:55Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "done": [
 "3LL8yxr9ad4",
 "wCDbpWWd1Fs",
@@ -241706,7 +241737,7 @@
 },
 "UCmTb5RW9oL26s9j01y7DaLQ": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-26T03:00:55Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "done": [
 "Os_y4zA02D0",
 "deo5kIderV8",
@@ -241942,7 +241973,7 @@
 },
 "UCmZ0JML6FvgkWZn3fUQ3Lnw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-26T03:00:55Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "done": [
 "t99Yr35vnnA",
 "RI06rXXW5RA",
@@ -242436,7 +242467,7 @@
 },
 "UCmf2-vsMMgaugqUuQ4AsDIg": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-26T01:23:59Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "done": [],
 "first_seen": "2026-11-30T05:00:52Z",
 "icon": "https://yt3.ggpht.com/ML0aCeXWOwbQwrQ_cd7wqkGaTDDeucFrwamVzZunWcbMs7O_K9bcKzUlBI_bhOxh5q5DNiwB_Q=s240-c-k-c0x00ffffff-no-rj",
@@ -242493,7 +242524,7 @@
 },
 "UCmfgRjWRlK-Dabk-cJPKgbw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-26T03:00:55Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "done": [
 "x08xN6UQvaU",
 "XKuXHMuqa_E",
@@ -242517,7 +242548,7 @@
 },
 "UCmgBhKwyLM1glcWmeB0oaqw": {
 "counts_at": null,
-"counts_attempt_at": "2026-12-26T03:00:55Z",
+"counts_attempt_at": "2027-01-02T07:00:33Z",
 "done": [
 "zMz2oBvHVn4",
 "2taKRS07TXU",

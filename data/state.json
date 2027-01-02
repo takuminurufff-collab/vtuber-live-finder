@@ -7185,12 +7185,12 @@
   "青海一星baseballchannel": "UCRnydni5CyoYYIw6adezS6g",
   "館西智也": "UCPoQSF-TIxpeadADLdW-aHg"
  },
- "last_run": "2027-01-02T06:00:37Z",
+ "last_run": "2027-01-02T07:00:33Z",
  "live_plan_index": 15,
- "low_quota_live_next": false,
+ "low_quota_live_next": true,
  "quota": {
   "day": "2027-01-01",
-  "used": 8908
+  "used": 9299
  },
  "rejected": {
   "UC--PJqRdDcM4RpSonMCkp9w": "2026-11-08T08:00:45Z",
@@ -14987,7 +14987,7 @@
   "UC7i4Q58FK3DkGIo5sLfvk4w": "2027-01-01T21:00:40Z",
   "UC7iNRBfZXlyiX4lbfEnqwsQ": "2026-12-28T13:00:51Z",
   "UC7iRgvkz69BsRuFNhQlLS5g": "2026-12-20T18:38:41Z",
-  "UC7jMxlwjRB7ok4FVv4li6xw": "2026-12-19T06:31:36Z",
+  "UC7jMxlwjRB7ok4FVv4li6xw": "2027-01-02T07:00:33Z",
   "UC7kXfaraudV0W8J96E0-JmQ": "2026-12-24T18:59:07Z",
   "UC7l5DmI8XSVZmO0UtSZ8zpg": "2026-12-25T14:00:56Z",
   "UC7lSh-s1kw8zWM9VI7eMoQQ": "2026-12-22T19:01:10Z",
@@ -16935,7 +16935,7 @@
   "UCPJOLHiWf27Auzbd81PBkdg": "2026-12-26T19:00:39Z",
   "UCPJWav6gWH5ynec0WZSibpg": "2026-12-22T04:00:41Z",
   "UCPKOsbIbd2hRsd7CpgbAoeA": "2026-12-19T08:00:41Z",
-  "UCPKUqCYfOx6Tiwd_u2Se1KA": "2026-12-19T06:31:36Z",
+  "UCPKUqCYfOx6Tiwd_u2Se1KA": "2027-01-02T07:00:33Z",
   "UCPKbVouzvWhHeVvy0UbsRCQ": "2026-12-25T16:00:48Z",
   "UCPLRqMnhjiIwo66XVdDCwgg": "2026-12-28T22:00:38Z",
   "UCPLtel4_uIyVcTskmqyClGQ": "2026-12-31T23:00:34Z",
@@ -19321,7 +19321,7 @@
   "UCkfn_yaaFy-HRTENB8wcB5w": "2026-12-25T02:00:41Z",
   "UCkfvcLK7XVsnZRBUUadKFog": "2026-12-25T02:00:41Z",
   "UCkhTDRIcOkoATee0uel59sg": "2026-12-25T02:00:41Z",
-  "UCkhoJHOMokMV8f7i31nIG4A": "2026-12-19T06:31:36Z",
+  "UCkhoJHOMokMV8f7i31nIG4A": "2027-01-02T07:00:33Z",
   "UCkhr7dK5NeNUUlhPljHrqaA": "2026-12-27T09:00:36Z",
   "UCkieJGn3pgJikVW8gmMXE2w": "2026-12-25T06:32:26Z",
   "UCkj4l-Qs1ULgXhFM52MQdeQ": "2026-12-25T02:00:41Z",
@@ -19769,7 +19769,7 @@
   "UCp4LHNfvkZzokDHnFt3WwuA": "2026-12-26T01:23:59Z",
   "UCp5aK0RIwkdl033fvbVllnA": "2026-12-28T08:00:56Z",
   "UCp6W3R69u2McP-JpXcF4NjA": "2026-12-29T06:01:02Z",
-  "UCp6c8axXxNNNDCUz0fXqXpA": "2026-12-19T06:31:36Z",
+  "UCp6c8axXxNNNDCUz0fXqXpA": "2027-01-02T07:00:33Z",
   "UCp6zHavo0Vhu1ecHdUFMK0g": "2026-12-24T08:00:42Z",
   "UCp7HdcGvpj09XLqYUOmCxyQ": "2026-12-28T14:00:40Z",
   "UCp9RCMeifGD8cRhQXE2rqcA": "2026-12-29T04:00:37Z",
@@ -20967,8 +20967,8 @@
  "sweep_blocked": {},
  "sweep_pending": {
   "#新人Vtuber": {
-   "next_page": "CKwCEAA",
-   "pages": 6,
+   "next_page": "CN4CEAA",
+   "pages": 7,
    "start": "2026-12-31T18:50:36Z",
    "stop": "2027-01-01T18:50:36Z"
   }
